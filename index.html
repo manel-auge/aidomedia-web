@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AIDO MEDIA. Productora de videopodcast y reels</title>
-<meta name="description" content="Productora de videopodcast y reels en España. Tú grabas; nosotros editamos el episodio y hacemos los títulos, las miniaturas y los reels. 29,1M de visualizaciones con nuestros reels en 6 semanas.">
+<meta name="description" content="Productora de videopodcast y reels en España. Tú grabas y nosotros editamos el episodio y hacemos los títulos, las miniaturas y los reels. 29,1M de visualizaciones con nuestros reels en 6 semanas.">
 <link rel="canonical" href="https://aidomedia.com/">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
@@ -19,8 +19,6 @@
 <meta name="twitter:image:alt" content="AIDO MEDIA, productora de videopodcast">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111111'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff453a'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://calendly.com">
-<link rel="preconnect" href="https://assets.calendly.com" crossorigin>
 <style>
 /* ============ AIDO MEDIA · estilo producto ============
    Tipografía del sistema: San Francisco en iPhone y Mac, Segoe en Windows, Roboto en Android.
@@ -543,10 +541,9 @@ footer{background:var(--bg-2);padding:28px var(--pad) calc(100px + env(safe-area
 .thumbs,.titles,.seo,.chart,.cams{padding-bottom:30px}
 .reels3 figure{position:relative;width:31%;aspect-ratio:9/16;border-radius:18px 18px 0 0;overflow:hidden}
 .reels3 figure img{width:100%;height:100%;object-fit:cover;border-radius:0}
-/* 20/11: los reels suben, pegados al texto y enteros; el subtítulo de clientes, centrado */
+/* 20/11: los reels suben, pegados al texto y enteros */
 .tile-viz.viz-up{margin-top:0;padding:24px 0 30px;align-items:flex-start}
 .viz-up .reels3 figure{border-radius:16px}
-.clients .lead{margin-left:auto;margin-right:auto;text-align:center}
 .reels3 figure b{position:absolute;left:0;right:0;bottom:0;padding:30px 10px 10px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-size:18px;font-weight:600;letter-spacing:-.02em}
 .nets span{padding:0 18px 0 14px}
 .nets svg{width:22px;height:22px}
@@ -565,8 +562,170 @@ footer{background:var(--bg-2);padding:28px var(--pad) calc(100px + env(safe-area
 /* 19/11: el nombre no se sale de la ficha; si no cabe, acaba en puntos */
 .cl-grid .chip{min-width:0;padding-right:8px;column-gap:8px}
 .cl-grid .chip b{max-width:100%;overflow:hidden;text-overflow:ellipsis}
+
+/* 16/11: todo centrado (Manel). Los textos y los bloques van al centro; solo quedan a la izquierda
+   las maquetas que imitan una pantalla (la mesa de la portada y el resultado de búsqueda). */
+main,footer{text-align:center}
+.lead{margin-left:auto;margin-right:auto}
+.cl-grid{display:flex;flex-wrap:wrap;justify-content:center;text-align:center}
+.cl-grid .chip{flex:0 0 calc(50% - 5px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:16px 10px;text-align:center}
+.cl-grid .chip img{grid-row:auto;margin-bottom:4px}
+.cl-grid .chip b,.cl-grid .chip>span{align-self:center}
+.pack-h{flex-direction:column;justify-content:center;gap:10px}
+.pk-seo{justify-content:center}
+.titles,.chart{text-align:center}
+.seo-q{justify-content:center}
+.seo-r{text-align:left}
+.case{align-items:center}
+.case-bars{align-self:stretch}
+.wk{flex-direction:column;align-items:center;gap:12px}
+.v-m{flex-direction:column;align-items:center;gap:8px}
+.offer{grid-template-columns:1fr;justify-items:center}
+.offer p{max-width:560px;margin-left:auto;margin-right:auto}
+.checks{justify-items:center}
+.checks li{text-align:left}
+.plan{align-items:center}
+.plan ul{justify-items:center}
+.plan li{display:block}
+.plan li::before{display:none}
+.plan-p{align-self:stretch}
+.faq summary{position:relative;justify-content:center;text-align:center;padding:22px 34px}
+.faq summary i{position:absolute;right:4px;top:50%;margin-top:-7px}
+.faq p{margin:0 auto}
+.book-grid{grid-template-columns:1fr;justify-items:center;gap:40px}
+.book-grid>div{width:100%}
+.steps{max-width:900px;margin:0 auto}
+.st{flex-direction:column;align-items:center;gap:10px}
+.who{max-width:560px;margin-left:auto;margin-right:auto}
+.alt-row{justify-content:center}
+.cal{max-width:820px;margin:0 auto}
+.ftr nav{justify-content:center}
+@media(min-width:734px){
+  .cl-grid .chip{flex-basis:calc(33.333% - 8px)}
+  .steps{grid-template-columns:repeat(3,1fr);gap:28px}
+}
+@media(min-width:1024px){.cl-grid .chip{flex-basis:calc(20% - 10px)}}
+/* ===== 18/11: portada con prueba y auditoría en vídeo ===== */
+.h1-l{text-wrap:balance;max-width:15em;margin-left:auto;margin-right:auto}
+.hero-proof{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 12px;font-size:15px;color:var(--ink-2);letter-spacing:-.01em}
+.hero-proof b{color:var(--ink);font-weight:600}
+.hp-caras{display:flex}
+.hp-caras img{width:30px;height:30px;border-radius:50%;border:2px solid var(--bg);object-fit:cover;margin-left:-9px;background:var(--bg-2)}
+.hp-caras img:first-child{margin-left:0}
+.aud-sec{padding-top:0;scroll-margin-top:72px}
+.aud{background:var(--dark);color:var(--on-dark);border-radius:28px;padding:44px 24px;display:grid;gap:30px;text-align:center}
+.aud .h2{font-size:32px}
+.aud-txt p{margin:14px auto 0;max-width:30em;font-size:19px;line-height:1.42;color:var(--on-dark-2)}
+.aud-txt .aud-who{font-size:15px}
+.aud-form,.aud-ok{width:100%;max-width:420px;margin:0 auto;display:grid;gap:14px;text-align:left}
+.aud-f{display:grid;gap:6px}
+.aud-f[hidden],.aud-form[hidden],.aud-ok[hidden],.aud-err[hidden]{display:none}
+.aud-f label{font-size:14px;color:var(--on-dark-2)}
+.aud-f input{width:100%;min-height:52px;padding:0 16px;border-radius:14px;border:1px solid #424245;background:var(--dark-2);color:#fff;font:inherit;font-size:17px;letter-spacing:-.01em}
+.aud-f input::placeholder{color:#6e6e73}
+.aud-f input:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-color:transparent}
+.aud-f input[aria-invalid="true"]{border-color:var(--rec)}
+.aud-err{font-size:15px;color:#ff8a82}
+.aud-form .btn{width:100%;border:0;cursor:pointer;font-family:inherit}
+.aud-mail{justify-self:center;font-size:15px;color:#2997ff}
+.aud-mail:hover{text-decoration:underline}
+.aud-ok{text-align:center}
+.aud-ok h3{font-size:24px;line-height:1.15;font-weight:600;letter-spacing:-.02em}
+.aud-ok p{color:var(--on-dark-2)}
+.aud-ok:focus{outline:none}
+@media(max-width:733px){
+  .h1.h1-l{font-size:38px;line-height:1.08}
+  .hero-cta{flex-direction:column;gap:10px}
+  .hero-cta .btn,.hero-cta .btn-out{width:100%;max-width:340px}
+}
+@media(min-width:900px){
+  .aud{grid-template-columns:1.1fr 1fr;align-items:center;gap:56px;padding:64px 56px;text-align:left}
+  .aud .h2{font-size:40px}
+  .aud-txt p{margin-left:0}
+  .aud-form,.aud-ok{margin:0;justify-self:end}
+}
+
+/* 19/11: servicios sueltos (en móvil, cada grupo se pliega) */
+.srv-list{margin-top:48px;display:grid;gap:40px}
+.srv-g{display:grid;gap:20px}
+.srv-g-h h3{font-size:28px;line-height:1.14;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.srv-g-h p{margin-top:8px;font-size:17px;line-height:1.47;color:var(--ink-2)}
+.srv-t{appearance:none;background:none;border:0;padding:0;margin:0;font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:12px;text-align:inherit}
+.srv-t:focus-visible{outline:2px solid var(--blue);outline-offset:6px;border-radius:6px}
+.srv-t i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--bg-2);position:relative;transition:transform .25s}
+.srv-t i::before,.srv-t i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;background:var(--ink);border-radius:2px}
+.srv-t i::after{transform:rotate(90deg)}
+.srv-g.open .srv-t i{transform:rotate(45deg)}
+.srv-rows{list-style:none;margin:0;padding:0;border-top:1px solid rgba(0,0,0,.12)}
+.srv-rows li{padding:20px 0;border-bottom:1px solid rgba(0,0,0,.12);display:grid;gap:6px}
+.srv-rows b{font-size:19px;line-height:1.26;font-weight:600;letter-spacing:-.01em;color:var(--ink)}
+.srv-rows span{font-size:17px;line-height:1.47;color:var(--ink-2)}
+.srv-js .srv-g:not(.open) .srv-rows{display:none}
+.srv-end{margin-top:48px;text-align:center}
+.srv-end p{font-size:17px;line-height:1.47;color:var(--ink-2);margin-bottom:20px}
+@media(min-width:900px){
+  .srv-list{margin-top:56px;gap:56px}
+  .srv-g{grid-template-columns:300px 1fr;gap:48px;align-items:start;text-align:left}
+  .srv-g-h{position:sticky;top:96px}
+  .srv-t{pointer-events:none;cursor:default}
+  .srv-t i{display:none}
+  .srv-js .srv-g:not(.open) .srv-rows{display:block}
+  .srv-rows li{grid-template-columns:260px 1fr;gap:32px;align-items:baseline;padding:22px 0}
+}
+@media(prefers-reduced-motion:reduce){.srv-t i{transition:none}}
+/* 02/12: formulario antes de la llamada (como thesellingsystem.es, en versión podcast). Todos los botones lo abren. */
+.hero-link{font-size:17px;color:var(--link)}
+.hero-link:hover{text-decoration:underline}
+.book-go{margin-top:36px}
+.fpop{position:fixed;inset:0;z-index:-1;display:grid;padding:24px;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;overflow-y:auto;overscroll-behavior:contain;transition:opacity .2s ease,z-index 0s linear .2s}
+.fpop.open{z-index:210;opacity:1;pointer-events:auto;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:opacity .2s ease}
+.fpop-box{position:relative;width:min(480px,100%);margin:auto;border-radius:24px;background:#fff;color:var(--ink);padding:40px 32px 32px;box-shadow:0 40px 100px rgba(0,0,0,.35);text-align:left;transform:translateY(10px);transition:transform .25s ease-out}
+.fpop.open .fpop-box{transform:none}
+.fpop-x{position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--bg-2);color:var(--ink-2)}
+.fpop-x:hover{background:#e8e8ed}
+.fpop-t{font-size:28px;line-height:1.12;font-weight:600;letter-spacing:-.02em;padding-right:36px}
+.fpop-s{margin-top:8px;font-size:17px;line-height:1.42;color:var(--ink-2)}
+#leadForm{display:grid;gap:16px;margin-top:24px}
+#lfIn[hidden],.fpop-ok[hidden],.ff-err[hidden]{display:none}
+.ff{display:grid;gap:6px;border:0;padding:0;margin:0;min-width:0}
+.ff label,.ff legend{padding:0;font-size:14px;font-weight:500;color:var(--ink-2)}
+.ff>input{width:100%;min-height:50px;padding:0 16px;border-radius:12px;border:1px solid #d2d2d7;background:#fff;color:var(--ink);font:inherit;font-size:17px;letter-spacing:-.01em}
+.ff>input::placeholder{color:#a1a1a6}
+.ff>input:focus-visible{outline:2px solid var(--blue);outline-offset:1px;border-color:transparent;border-radius:12px}
+.ff>input[aria-invalid="true"]{border-color:var(--rec)}
+.ff-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.ff-opts label{position:relative;display:block;cursor:pointer}
+.ff-opts input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ff-opts span{display:grid;place-items:center;min-height:46px;padding:4px 10px;border-radius:12px;border:1px solid #d2d2d7;font-size:15px;font-weight:500;line-height:1.2;color:var(--ink);text-align:center;transition:border-color .2s,background .2s,color .2s}
+.ff-opts input:checked+span{border-color:var(--blue);background:rgba(0,113,227,.08);color:var(--blue)}
+.ff-opts input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
+.ff-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ff-c{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.45;color:var(--ink-2);cursor:pointer}
+.ff-c input{flex-shrink:0;width:18px;height:18px;margin:1px 0 0;accent-color:var(--blue)}
+.ff-c input[aria-invalid="true"]{outline:2px solid var(--rec);outline-offset:2px}
+.ff-c a,.ff-err a{color:var(--link);text-decoration:underline}
+.ff-err{font-size:14px;line-height:1.4;color:#d70015}
+#leadForm .btn{width:100%;font-family:inherit}
+#leadForm .btn[disabled]{opacity:.6;cursor:default}
+.fpop-ok{text-align:center;padding:8px 0 4px}
+.fpop-ok:focus{outline:none}
+.fpop-ok .fpop-t{padding-right:0}
+.fpop-ok .fpop-s2{margin-top:28px;font-size:15px;color:var(--ink-2)}
+.fpop-ok .btn-out{margin-top:12px}
+.pill{position:fixed;left:50%;bottom:22px;z-index:55;display:none;align-items:center;gap:10px;padding:10px 18px 10px 14px;border-radius:980px;background:rgba(29,29,31,.86);color:#fff;font-size:14px;letter-spacing:-.01em;-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);box-shadow:0 8px 30px rgba(0,0,0,.18);transform:translate(-50%,calc(100% + 30px));transition:transform .3s ease-out}
+.pill.show{transform:translate(-50%,0)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#30d158}
+.pill b{font-weight:600}
+html.calpop-on .pill{visibility:hidden}
+@media(min-width:734px){.pill{display:inline-flex}}
+@media(max-width:733px){
+  .fpop{padding:0}
+  .fpop-box{width:100%;min-height:100%;margin:0;border-radius:0;box-shadow:none;padding:calc(60px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom))}
+  .fpop-x{top:calc(12px + env(safe-area-inset-top))}
+}
+@media(prefers-reduced-motion:reduce){.fpop,.fpop-box,.pill,.ff-opts span{transition:none}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aidomedia.com/#org","name":"Aido Media","url":"https://aidomedia.com/","logo":"https://aidomedia.com/og.png","email":"manel@aidomedia.com","areaServed":"ES","description":"Productora de videopodcast y reels en España: edición del episodio, reels para Instagram, TikTok y YouTube Shorts, miniaturas, títulos y publicación. Produce Búscate la Vida, Sin Jaulas (Joan Zorrilla), DURALAVITA y los canales de Eric Ponce, Marc Farriol y Rostick.","knowsAbout":["producción de podcast","videopodcast","reels","clips verticales","miniaturas de YouTube","marca personal en YouTube"],"slogan":"El pack completo para tu podcast."},{"@type":"Service","name":"Producción de videopodcast","serviceType":"Producción, edición y distribución de videopodcast","provider":{"@id":"https://aidomedia.com/#org"},"areaServed":"ES","description":"Edición del episodio completo, clips verticales, miniaturas, títulos, copys y publicación en YouTube, Spotify, Instagram y TikTok para empresarios, marcas y creadores."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué es AIDO Media?","acceptedAnswer":{"@type":"Answer","text":"Una productora de videopodcast y reels de España. Producimos pódcast y canales de marca personal como Búscate la Vida y Sin Jaulas: edición del episodio, reels para Instagram y TikTok, miniaturas, títulos y publicación. Desde septiembre, los reels que hemos hecho suman más de 29 millones de visualizaciones."}},{"@type":"Question","name":"¿Hacéis solo pódcast?","acceptedAnswer":{"@type":"Answer","text":"No. También producimos canales de YouTube de marca personal (vlogs, entrevistas, formación) y sus reels, con el mismo sistema: tú grabas y nosotros hacemos el resto."}},{"@type":"Question","name":"¿Cuántos reels sacáis de cada episodio?","acceptedAnswer":{"@type":"Answer","text":"Entre 3 y 15 por episodio según el plan, cortados a la emoción, con subtítulos de tu marca y publicados en el mejor horario de cada red."}},{"@type":"Question","name":"¿Cuánto cuesta?","acceptedAnswer":{"@type":"Answer","text":"Puedes empezar por una auditoría con 3 reels hechos con tu propio material, que te descontamos del primer mes si entras en un plan. Los planes mensuales se ajustan a tu volumen (episodios, clips y canales) y salen por bastante menos que la nómina de un solo editor senior. En la llamada sales con un presupuesto cerrado."}},{"@type":"Question","name":"¿Qué necesito aportar yo?","acceptedAnswer":{"@type":"Answer","text":"Solo la conversación: los brutos de cámara y los audios. De la sincronización, la edición, los clips, las miniaturas, los copys y la publicación nos ocupamos nosotros."}},{"@type":"Question","name":"Ya tengo editor, ¿qué cambia?","acceptedAnswer":{"@type":"Answer","text":"Un editor monta el episodio. Nosotros añadimos lo que hace que funcione: títulos y miniaturas pensados para el clic, clips para cada red, calendario de publicación y lectura de datos episodio a episodio."}},{"@type":"Question","name":"¿Cuánto tardáis por episodio?","acceptedAnswer":{"@type":"Answer","text":"Trabajamos en lote y por adelantado: grabas varios episodios en una sesión y los tienes editados, con sus reels, antes de su fecha. Siempre vas con semanas de margen, así nunca se publica tarde."}},{"@type":"Question","name":"¿Puedo revisar antes de publicar?","acceptedAnswer":{"@type":"Answer","text":"Siempre. Cada episodio pasa por tu OK antes de publicarse. Ajustamos lo que haga falta hasta que esté a tu nivel."}},{"@type":"Question","name":"¿De quién es el material?","acceptedAnswer":{"@type":"Answer","text":"Tuyo, siempre. Brutos, másters y clips te pertenecen al 100%, trabajes con nosotros un mes o tres años."}},{"@type":"Question","name":"¿Dónde y cómo se graba?","acceptedAnswer":{"@type":"Answer","text":"Donde ya grabas: nos adaptamos a tu set actual. Si todavía no tienes set o podcast, te ayudamos a definir el concepto, la identidad y el equipo para lanzarlo."}},{"@type":"Question","name":"¿Qué pasa después de la llamada si encajamos?","acceptedAnswer":{"@type":"Answer","text":"La primera semana planificamos contigo el mes: identidad, temas y calendario. La segunda grabas los episodios del mes de una vez, y a partir de ahí sale todo a su hora. De cero a publicado: unos 15 días."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aidomedia.com/#org","name":"Aido Media","url":"https://aidomedia.com/","logo":"https://aidomedia.com/og.png","email":"manel@aidomedia.com","areaServed":"ES","description":"Productora de videopodcast y reels en España: edición del episodio, reels para Instagram, TikTok y YouTube Shorts, miniaturas, títulos y publicación. Produce Búscate la Vida, Sin Jaulas (Joan Zorrilla), DURALAVITA y los canales de Eric Ponce, Marc Farriol y Rostick.","knowsAbout":["producción de podcast","videopodcast","reels","clips verticales","miniaturas de YouTube","marca personal en YouTube"],"slogan":"El pack completo para tu podcast."},{"@type":"Service","name":"Producción de videopodcast","serviceType":"Producción, edición y distribución de videopodcast","provider":{"@id":"https://aidomedia.com/#org"},"areaServed":"ES","description":"Edición del episodio completo, clips verticales, miniaturas, títulos, copys y publicación en YouTube, Spotify, Instagram y TikTok para empresarios, marcas y creadores."},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué es AIDO Media?","acceptedAnswer":{"@type":"Answer","text":"Somos una productora de videopodcast y reels de España. Editamos el episodio, sacamos los reels para Instagram y TikTok, hacemos la miniatura y el título, y lo publicamos. Hemos producido podcasts como Búscate la Vida y Sin Jaulas. Desde septiembre, nuestros reels suman más de 29 millones de visualizaciones."}},{"@type":"Question","name":"¿Qué es el vídeo gratis?","acceptedAnswer":{"@type":"Answer","text":"Manel mira tu canal y graba cinco minutos con lo que cambiaríamos en tus títulos, tus miniaturas y tus reels. Te llega en 48 horas por WhatsApp y es tuyo, trabajemos juntos o no. Si todavía no has empezado, el vídeo va de cómo lo plantearíamos."}},{"@type":"Question","name":"¿Solo hacéis podcasts?","acceptedAnswer":{"@type":"Answer","text":"No. También llevamos canales de YouTube de marca personal, con vlogs, entrevistas o formación, y sus reels. Funciona igual: tú grabas y nosotros nos encargamos de lo demás."}},{"@type":"Question","name":"¿Cuántos reels sacáis de cada episodio?","acceptedAnswer":{"@type":"Answer","text":"Entre 3 y 15, depende del plan. Llevan los subtítulos de tu marca y los publicamos a la hora en que mejor funciona cada red."}},{"@type":"Question","name":"¿Cuánto cuesta?","acceptedAnswer":{"@type":"Answer","text":"Depende de cuántos episodios y reels quieras al mes, así que el precio te lo damos cerrado en la llamada. Para que te hagas una idea, un plan sale por bastante menos que el sueldo de un editor con experiencia."}},{"@type":"Question","name":"¿Qué tengo que poner yo?","acceptedAnswer":{"@type":"Answer","text":"La grabación: los archivos de las cámaras y el audio. La sincronización, la edición, los reels, las miniaturas, los textos y la publicación son cosa nuestra."}},{"@type":"Question","name":"Ya tengo editor, ¿qué cambia?","acceptedAnswer":{"@type":"Answer","text":"Un editor te monta el episodio. Nosotros además hacemos el título y la miniatura, sacamos los reels, lo publicamos todo y miramos los datos de cada episodio para mejorar el siguiente."}},{"@type":"Question","name":"¿Cuánto tardáis por episodio?","acceptedAnswer":{"@type":"Answer","text":"Trabajamos por adelantado. Grabas varios episodios en una sesión y los tienes editados, con sus reels, antes de la fecha en que tocan. Así siempre vas con semanas de margen."}},{"@type":"Question","name":"¿Puedo revisar antes de publicar?","acceptedAnswer":{"@type":"Answer","text":"Sí. No se publica nada hasta que lo apruebas, y si quieres cambiar algo lo cambiamos."}},{"@type":"Question","name":"¿De quién es el material?","acceptedAnswer":{"@type":"Answer","text":"Tuyo. Las grabaciones originales, los episodios terminados y los reels son tuyos, también si un día dejas de trabajar con nosotros."}},{"@type":"Question","name":"¿Dónde se graba?","acceptedAnswer":{"@type":"Answer","text":"Donde ya grabas ahora. Si todavía no tienes sitio o ni siquiera has empezado el podcast, te ayudamos a decidir el formato y el equipo que hace falta."}},{"@type":"Question","name":"¿Qué pasa después de la llamada si encajamos?","acceptedAnswer":{"@type":"Answer","text":"La primera semana planificamos el mes contigo. La segunda grabas los episodios de una vez. Desde ahí se va publicando todo en su fecha. Entre que empezamos y sale el primer episodio pasan unos 15 días."}}]}]}</script>
 <!-- ============ META PIXEL: pega tu Pixel ID y se activa solo ============ -->
 <script>
 window.AIDO_META_PIXEL='939380198950383';  /* ← pega aquí tu Pixel ID de Meta (solo el número, p.ej. '1234567890123456') */
@@ -593,6 +752,8 @@ window.AIDO_OPENAI_PIXEL='XXQLuWcGPq2hdiELH5b3LY';
 <script>
 /* ============ CONTACTO: WhatsApp con prefijo, sin + ni espacios (p.ej. '34600111222') y aparecen los botones ============ */
 window.AIDO_WHATSAPP='34622061899';
+/* Formulario (02/12): dirección que recibe las peticiones (POST con JSON, función `lead` de ops). Vacía = el formulario abre WhatsApp con el mensaje escrito. */
+window.AIDO_LEAD_URL='https://jwywpsemnrezddbtzucn.supabase.co/functions/v1/lead';
 window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
 </script>
 </head>
@@ -609,7 +770,7 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
       <a href="#precio">Planes</a>
       <a href="#faq">Preguntas</a>
     </nav>
-    <a href="#reserva" data-book class="hdr-btn">Reservar llamada</a>
+    <a href="#reserva" data-form class="hdr-btn">Pedir mi vídeo</a>
   </div>
 </header>
 
@@ -617,14 +778,15 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
 <!-- ============ PORTADA ============ -->
 <section class="hero">
   <div class="wrap">
-    <span class="kicker">Productora de videopodcast</span>
-    <h1 class="h1">El pack completo.</h1>
-    <p class="hero-sub">Tú grabas. Nosotros editamos el episodio y hacemos los <b>títulos</b>, las <b>miniaturas</b> y los <b>reels</b> para que sea lo más viral posible.</p>
+    <span class="kicker">Para empresas y creadores con podcast o canal de YouTube</span>
+    <h1 class="h1 h1-l">Tú grabas.<br>Del resto nos ocupamos nosotros.</h1>
+    <p class="hero-sub">Editamos el episodio, hacemos los <b>títulos</b>, las <b>miniaturas</b> y los <b>reels</b>, y lo publicamos todo a su hora.</p>
     <div class="hero-cta">
-      <a href="#reserva" data-book class="btn">Reservar llamada gratis</a>
-      <a href="#resultados" class="more">Ver resultados</a>
+      <a href="#reserva" data-form class="btn">Pedir mi vídeo gratis</a>
+      <a href="#como" class="hero-link">Ver cómo funciona ›</a>
     </div>
-    <p class="hero-note">30 minutos, gratis y sin compromiso.</p>
+    <p class="hero-note">Manel mira tu canal y te manda un vídeo de 5 minutos con lo que cambiaríamos.</p>
+    <p class="hero-proof"><span class="hp-caras"><img src="/img/logo-jz.webp" alt="" width="30" height="30"><img src="/img/logo-epr.webp" alt="" width="30" height="30"><img src="/img/logo-rostick.webp" alt="" width="30" height="30"></span><span>Producimos <b>Sin Jaulas</b>, <b>Eric Ponce</b> y <b>Rostick</b></span></p>
   </div>
   <div class="studio-wrap"><div class="studio rv" aria-label="Así se ve un pack: edición, miniatura, título, reels y resultados de Sin Jaulas con José Mosquera">
     <div class="st-main">
@@ -675,8 +837,8 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
 <!-- ============ CLIENTES ============ -->
 <section class="clients" id="clientes" aria-labelledby="cl-h">
   <div class="wrap">
-    <h2 class="h2 cl-h rv" id="cl-h">Confían en nosotros.</h2>
-    <p class="lead rv">Pódcast y canales de YouTube que ya producimos cada mes.</p>
+    <h2 class="h2 cl-h rv" id="cl-h">Con quién hemos trabajado.</h2>
+    <p class="lead rv">Podcasts y canales de YouTube que hemos producido.</p>
     <div class="cl-grid rv">
       <a class="chip" href="https://www.youtube.com/@blvpodcast" target="_blank" rel="noopener"><img src="/img/logo-blv.webp" alt="" width="34" height="34" loading="lazy"><b>Búscate la Vida</b><span><i data-stat="blv.subs">173K</i> suscriptores</span></a>
       <a class="chip" href="https://www.youtube.com/@JoanZorrillaa" target="_blank" rel="noopener"><img src="/img/logo-jz.webp" alt="" width="34" height="34" loading="lazy"><b>Sin Jaulas</b><span>Joan Zorrilla</span></a>
@@ -708,15 +870,15 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
   <div class="wrap wide">
     <div class="center">
       <span class="kicker rv">Packs reales</span>
-      <h2 class="h2 rv">Un episodio. Un&nbsp;pack.<br>Millones de visualizaciones.</h2>
-      <p class="lead rv">Así queda un pódcast cuando hay un sistema detrás. Todo lo que ves lo hemos hecho nosotros.</p>
+      <h2 class="h2 rv">Lo que sale de un solo&nbsp;episodio.</h2>
+      <p class="lead rv">Son tres episodios de tres podcasts distintos. La edición, la miniatura, el título y los reels los hicimos nosotros.</p>
     </div>
 
     <article class="pack rv">
-      <header class="pack-h"><img src="/img/logo-blv.webp" alt="" width="48" height="48"><div><b>Búscate la Vida</b><span>Pódcast semanal, producido por nosotros de principio a fin</span></div></header>
+      <header class="pack-h"><img src="/img/logo-blv.webp" alt="" width="48" height="48"><div><b>Búscate la Vida</b><span>Podcast semanal, episodio 148</span></div></header>
       <div class="pack-eq">
         <div class="pk pk-yt">
-          <span class="pk-l">Episodio, miniatura y título</span>
+          <span class="pk-l">El episodio en YouTube</span>
           <a class="pk-th" href="https://www.youtube.com/watch?v=eqOOXcAyk-c" target="_blank" rel="noopener"><img src="/img/yt-eqOOXcAyk-c.webp" alt="Miniatura del episodio 148 de Búscate la Vida" width="960" height="540" loading="lazy"><small>1:44:23</small></a>
           <p class="pk-t">La ganadera que le paró los pies a José Elías (Marta García) | Ep 148</p>
           <p class="pk-m"><b>118K</b> visualizaciones en 3 días</p>
@@ -743,10 +905,10 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
     </article>
 
     <article class="pack rv">
-      <header class="pack-h"><img src="/img/logo-jz.webp" alt="" width="48" height="48"><div><b>Sin Jaulas con José Mosquera</b><span>Pódcast de Joan Zorrilla, episodio 1</span></div></header>
+      <header class="pack-h"><img src="/img/logo-jz.webp" alt="" width="48" height="48"><div><b>Sin Jaulas con José Mosquera</b><span>Podcast de Joan Zorrilla, episodio 1</span></div></header>
       <div class="pack-eq">
         <div class="pk pk-yt">
-          <span class="pk-l">Episodio, miniatura y título</span>
+          <span class="pk-l">El episodio en YouTube</span>
           <a class="pk-th" href="https://www.youtube.com/watch?v=rczYXd2yD_I" target="_blank" rel="noopener"><img src="/img/yt-rczYXd2yD_I.webp" alt="Miniatura del episodio de Sin Jaulas con José Mosquera" width="960" height="540" loading="lazy"><small>1:37:53</small></a>
           <p class="pk-t">El mundo del y0nky explicado desde dentro | SIN JAULAS #1</p>
           <p class="pk-m"><b>100K</b> visualizaciones en YouTube</p>
@@ -773,10 +935,10 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
     </article>
 
     <article class="pack rv">
-      <header class="pack-h"><img src="/img/logo-msag.webp" alt="" width="48" height="48"><div><b>Me Sabe a Gloria con Pedro Buerbaum</b><span>Pódcast de Elena Robeni, episodio 1</span></div></header>
+      <header class="pack-h"><img src="/img/logo-msag.webp" alt="" width="48" height="48"><div><b>Me Sabe a Gloria con Pedro Buerbaum</b><span>Podcast de Elena Robeni, episodio 1</span></div></header>
       <div class="pack-eq">
         <div class="pk pk-yt">
-          <span class="pk-l">Episodio, miniatura y título</span>
+          <span class="pk-l">El episodio en YouTube</span>
           <a class="pk-th" href="https://www.youtube.com/watch?v=rRpyTX04Cd8" target="_blank" rel="noopener"><img src="/img/yt-rRpyTX04Cd8.webp" alt="Miniatura del episodio de Me Sabe a Gloria con Pedro Buerbaum" width="960" height="540" loading="lazy"><small>55:08</small></a>
           <p class="pk-t">"Prefiero un ama de casa a una empresaria" (Pedro Buerbaum) | Me sabe a gloria #1</p>
           <p class="pk-m"><b>210K</b> visualizaciones en YouTube</p>
@@ -797,7 +959,7 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
           <span class="pk-l">Resultado</span>
           <b class="pk-big">5,5M</b>
           <p>visualizaciones con los reels de un solo episodio</p>
-          <ul><li><b>2</b> reels por encima del millón</li><li><b>+210K</b> en el episodio de YouTube</li><li>Primer episodio del pódcast</li></ul>
+          <ul><li><b>2</b> reels por encima del millón</li><li><b>+210K</b> en el episodio de YouTube</li><li>Era el primer episodio del podcast</li></ul>
         </div>
       </div>
     </article>
@@ -808,16 +970,16 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
 <section class="sec alt" id="pack">
   <div class="wrap center">
     <span class="kicker rv">El pack</span>
-    <h2 class="h2 rv">Todo lo que necesita tu episodio.<br>En un solo equipo.</h2>
-    <p class="lead rv">Sin freelancers sueltos ni calidad que cambia cada semana. Un sistema que se encarga de todo, de la grabación a la publicación.</p>
+    <h2 class="h2 rv">Todo lo que lleva un episodio<br>lo hace el mismo equipo.</h2>
+    <p class="lead rv">No tienes que coordinar a un editor por un lado y a un diseñador por otro. Nos mandas la grabación y nos encargamos nosotros hasta que está publicado.</p>
   </div>
   <div class="wrap">
     <div class="tiles">
       <article class="tile rv">
         <h3>Edición del episodio.</h3>
-        <p>Tres cámaras, sonido de estudio y color. Cortamos todo lo que sobra para que nadie se vaya.</p>
+        <p>Montamos con las tres cámaras y dejamos el sonido limpio. Si un trozo aburre, se queda fuera.</p>
         <div class="tile-viz"><div class="cams">
-          <figure><img src="/img/cam2.webp" alt="Plano general del pódcast" width="640" height="360" loading="lazy"><figcaption>Cám 2</figcaption></figure>
+          <figure><img src="/img/cam2.webp" alt="Plano general del podcast" width="640" height="360" loading="lazy"><figcaption>Cám 2</figcaption></figure>
           <figure><img src="/img/cam1.webp" alt="Plano del invitado" width="640" height="360" loading="lazy"><figcaption>Cám 1</figcaption></figure>
           <figure><img src="/img/cam3.webp" alt="Plano del presentador" width="640" height="360" loading="lazy"><figcaption>Cám 3</figcaption></figure>
           <div class="cams-out"><video src="/img/edit-jm.mp4" poster="/img/edit-jm-poster.webp" muted autoplay loop playsinline preload="none" aria-hidden="true"></video><span>Montaje final</span></div>
@@ -825,7 +987,7 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
       </article>
       <article class="tile rv">
         <h3>Miniaturas.</h3>
-        <p>Caras reales, nunca IA. Pensadas para destacar entre todas las demás.</p>
+        <p>Salen de fotogramas de tu grabación, con tu cara de verdad. Hacemos dos versiones y nos quedamos con la que más clics tiene.</p>
         <div class="tile-viz"><div class="thumbs">
           <img src="/img/yt-rczYXd2yD_I.webp" alt="Miniatura de Sin Jaulas con José Mosquera" width="960" height="540" loading="lazy">
           <img src="/img/yt-rRpyTX04Cd8.webp" alt="Miniatura de Me Sabe a Gloria con Pedro Buerbaum" width="960" height="540" loading="lazy">
@@ -837,28 +999,28 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
       </article>
       <article class="tile rv">
         <h3>Títulos.</h3>
-        <p>Escritos para el clic, no para el archivo.</p>
+        <p>El título decide si alguien entra o pasa de largo. Este es el mismo episodio con dos títulos.</p>
         <div class="tile-viz"><div class="titles">
-          <div class="tt no"><small>Título de archivo</small><p>Episodio 29 con Eric Ayala</p></div>
-          <div class="tt yes"><small>Título para el clic</small><p>Creó una Estrategia ÚNICA de Marketing para Vender Cualquier Producto</p><em><b data-vviews="wrr4LCFPErA">524K</b> visualizaciones en Búscate la Vida</em></div>
+          <div class="tt no"><small>Título sin trabajar</small><p>Episodio 29 con Eric Ayala</p></div>
+          <div class="tt yes"><small>Título trabajado</small><p>Creó una Estrategia ÚNICA de Marketing para Vender Cualquier Producto</p><em><b data-vviews="wrr4LCFPErA">524K</b> visualizaciones en Búscate la Vida</em></div>
         </div></div>
       </article>
       <article class="tile rv">
         <h3>Posicionamiento SEO.</h3>
-        <p>Capítulos, descripción y palabras clave para que YouTube y Google sepan de qué va tu episodio.</p>
+        <p>Ponemos capítulos y una descripción bien escrita para que YouTube y Google entiendan de qué va el episodio y se lo enseñen a quien lo busca.</p>
         <div class="tile-viz"><div class="seo">
-          <div class="seo-q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>josé mosquera pódcast</div>
+          <div class="seo-q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>josé mosquera podcast</div>
           <div class="seo-r"><img src="/img/yt-rczYXd2yD_I.webp" alt="" width="960" height="540" loading="lazy"><div><b>El mundo del y0nky explicado desde dentro | SIN JAULAS #1</b><span>Joan Zorrilla</span><ol><li><i>01:54</i>Quién es José Mosquera</li><li><i>17:42</i>La coraza</li><li><i>27:42</i>Su nieto</li></ol></div></div>
         </div></div>
       </article>
       <article class="tile rv">
         <h3>Reels.</h3>
-        <p>Cortados a la emoción, con tus subtítulos y publicados a su hora.</p>
+        <p>Elegimos los momentos más fuertes del episodio y les ponemos los subtítulos de tu marca. Los publicamos nosotros.</p>
         <div class="tile-viz viz-up"><div class="reels3"><figure><img src="/img/reel-jmc1.webp" alt="Reel de Sin Jaulas" width="360" height="640" loading="lazy"><b>2,1M</b></figure><figure><img src="/img/reel-blv1.webp" alt="Reel de Búscate la Vida" width="360" height="640" loading="lazy"><b>439K</b></figure><figure><img src="/img/reel-n06.webp" alt="Reel de Eric Ponce" width="360" height="640" loading="lazy"><b>896K</b></figure></div></div>
       </article>
       <article class="tile rv">
         <h3>Gráficos y datos.</h3>
-        <p>Medimos cada episodio y cada reel. Repetimos lo que funciona y cortamos lo que no.</p>
+        <p>Miramos los números de cada episodio y de cada reel. Lo que funciona se repite el mes siguiente.</p>
         <div class="tile-viz"><div class="chart">
           <div class="chart-h"><span>Visualizaciones de los reels de Joan Zorrilla</span><b>11,3M</b><em>en septiembre, el primer mes con nosotros</em></div>
           <div class="chart-b" role="img" aria-label="Visualizaciones por mes: abril 50K, mayo 43K, junio 762K, julio 66K, agosto 434K, septiembre 11,3M"><i style="--h:2%"><span>abr</span></i><i style="--h:2%"><span>may</span></i><i style="--h:7%"><span>jun</span></i><i style="--h:2%"><span>jul</span></i><i style="--h:4%"><span>ago</span></i><i class="on" style="--h:100%"><span>sep</span></i></div>
@@ -866,7 +1028,7 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
       </article>
       <article class="tile dark full rv">
         <h3>Publicado en todas partes.</h3>
-        <p>Copys, descripciones y calendario. Tú no tocas nada.</p>
+        <p>Lo subimos nosotros a cada plataforma, con su texto y a su hora.</p>
         <div class="tile-viz"><div class="nets">
           <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 7.8v8.4l7-4.2z" fill="#fff"/><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" fill="#ff0000"/></svg>YouTube</span>
           <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z" fill="#1ed760"/></svg>Spotify</span>
@@ -875,6 +1037,50 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
           <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.34 0A5.328 5.328 0 000 5.34v13.32A5.328 5.328 0 005.34 24h13.32A5.328 5.328 0 0024 18.66V5.34A5.328 5.328 0 0018.66 0zm6.525 2.568c2.336 0 4.448.902 6.056 2.587 1.224 1.272 1.912 2.619 2.264 4.392.12.59.12 2.2.007 2.864a8.506 8.506 0 01-3.24 5.296c-.608.46-2.096 1.261-2.336 1.261-.088 0-.096-.091-.056-.46.072-.592.144-.715.48-.856.536-.224 1.448-.874 2.008-1.435a7.644 7.644 0 002.008-3.536c.208-.824.184-2.656-.048-3.504-.728-2.696-2.928-4.792-5.624-5.352-.784-.16-2.208-.16-3 0-2.728.56-4.984 2.76-5.672 5.528-.184.752-.184 2.584 0 3.336.456 1.832 1.64 3.512 3.192 4.512.304.2.672.408.824.472.336.144.408.264.472.856.04.36.03.464-.056.464-.056 0-.464-.176-.896-.384l-.04-.03c-2.472-1.216-4.056-3.274-4.632-6.012-.144-.706-.168-2.392-.03-3.04.36-1.74 1.048-3.1 2.192-4.304 1.648-1.737 3.768-2.656 6.128-2.656zm.134 2.81c.409.004.803.04 1.106.106 2.784.62 4.76 3.408 4.376 6.174-.152 1.114-.536 2.03-1.216 2.88-.336.43-1.152 1.15-1.296 1.15-.023 0-.048-.272-.048-.603v-.605l.416-.496c1.568-1.878 1.456-4.502-.256-6.224-.664-.67-1.432-1.064-2.424-1.246-.64-.118-.776-.118-1.448-.008-1.02.167-1.81.562-2.512 1.256-1.72 1.704-1.832 4.342-.264 6.222l.413.496v.608c0 .336-.027.608-.06.608-.03 0-.264-.16-.512-.36l-.034-.011c-.832-.664-1.568-1.842-1.872-2.997-.184-.698-.184-2.024.008-2.72.504-1.878 1.888-3.335 3.808-4.019.41-.145 1.133-.22 1.814-.211zm-.13 2.99c.31 0 .62.06.844.178.488.253.888.745 1.04 1.259.464 1.578-1.208 2.96-2.72 2.254h-.015c-.712-.331-1.096-.956-1.104-1.77 0-.733.408-1.371 1.112-1.745.224-.117.534-.176.844-.176zm-.011 4.728c.988-.004 1.706.349 1.97.97.198.464.124 1.932-.218 4.302-.232 1.656-.36 2.074-.68 2.356-.44.39-1.064.498-1.656.288h-.003c-.716-.257-.87-.605-1.164-2.644-.341-2.37-.416-3.838-.218-4.302.262-.616.974-.966 1.97-.97z" fill="#a651f5"/></svg>Apple Podcasts</span>
         </div></div>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICIOS ============ -->
+<section class="sec" id="servicios" aria-labelledby="srv-h">
+  <div class="wrap center">
+    <span class="kicker rv">Servicios</span>
+    <h2 class="h2 rv" id="srv-h">También puedes pedirnos solo una&nbsp;parte.</h2>
+    <p class="lead rv">Si ya tienes editor o solo te falta una pieza, la hacemos suelta.</p>
+  </div>
+  <div class="wrap">
+    <div class="srv-list" id="srvList">
+      <div class="srv-g rv open">
+        <div class="srv-g-h"><h3><button type="button" class="srv-t" aria-expanded="true" aria-controls="srv-1">Si ya tienes editor.<i aria-hidden="true"></i></button></h3><p>Piezas sueltas, sin cambiar cómo trabajas ahora.</p></div>
+        <ul class="srv-rows" id="srv-1">
+          <li><b>Reels de tus episodios</b><span>Sacamos reels verticales de los episodios que ya tienes publicados, con los subtítulos de tu marca.</span></li>
+          <li><b>Títulos y miniaturas</b><span>Varios títulos y dos miniaturas por vídeo, y probamos cuál funciona mejor.</span></li>
+          <li><b>Publicación y calendario</b><span>Subimos el episodio a YouTube y a Spotify con su descripción y sus capítulos, y dejamos los reels programados.</span></li>
+          <li><b>Edición por vídeo</b><span>Nos mandas la grabación y te devolvemos el vídeo montado. Pagas por vídeo, sin cuota mensual.</span></li>
+        </ul>
+      </div>
+      <div class="srv-g rv">
+        <div class="srv-g-h"><h3><button type="button" class="srv-t" aria-expanded="false" aria-controls="srv-2">Si quieres crecer.<i aria-hidden="true"></i></button></h3><p>Para saber qué falla y sacar más de lo que ya tienes.</p></div>
+        <ul class="srv-rows" id="srv-2">
+          <li><b>Auditoría completa del canal</b><span>Un informe con lo que falla en tus títulos, tus miniaturas y tus primeros 30 segundos, y un plan para 90 días.</span></li>
+          <li><b>Rescate de episodios antiguos</b><span>Rehacemos los títulos, las miniaturas y las descripciones de lo que ya publicaste y sacamos reels nuevos. No tienes que grabar nada.</span></li>
+          <li><b>Informe mensual</b><span>Cada mes te contamos qué ha funcionado, qué no y qué te conviene grabar.</span></li>
+          <li><b>Preparación de episodios</b><span>Investigamos al invitado y te pasamos los temas y la pauta de preguntas.</span></li>
+        </ul>
+      </div>
+      <div class="srv-g rv">
+        <div class="srv-g-h"><h3><button type="button" class="srv-t" aria-expanded="false" aria-controls="srv-3">Si quieres vender.<i aria-hidden="true"></i></button></h3><p>Para que la audiencia acabe en lo que vendes.</p></div>
+        <ul class="srv-rows" id="srv-3">
+          <li><b>Web del podcast</b><span>Una página para el programa, con cada episodio y un formulario para recoger correos.</span></li>
+          <li><b>Asistente de mensajes</b><span>Un asistente que contesta los mensajes directos con tu tono y acompaña a quien pregunta hasta tu enlace de venta.</span></li>
+          <li><b>Anuncios con tus mejores reels</b><span>Ponemos en Instagram y Facebook los cortes que mejor han ido, para llevar gente a lo que vendes.</span></li>
+          <li><b>Precio ligado a resultados</b><span>Una parte fija más baja y un extra cuando los vídeos pasan de las visitas acordadas.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="srv-end rv">
+      <p>Dinos cuál es tu canal y te decimos qué parte te haría falta.</p>
+      <a href="#reserva" data-form class="btn">Pedir mi vídeo gratis</a>
     </div>
   </div>
 </section>
@@ -895,9 +1101,9 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
   <div class="wrap">
     <div class="center">
       <span class="kicker rv">Casos</span>
-      <h2 class="h2 rv">Lo que pasa cuando<br>hay un sistema detrás.</h2>
+      <h2 class="h2 rv">Qué pasó en tres cuentas.</h2>
     </div>
-    <div class="cases"><article class="case rv"><p class="case-who">Joan Zorrilla, pódcast Sin Jaulas</p><p class="case-big">×26</p><p class="case-txt">De <b>434K</b> al mes en agosto, antes de nosotros, a <b>11,3M</b> en septiembre, el primer mes con nuestros reels: <b>10M</b> salieron de los que hicimos nosotros.</p><div class="case-bars" role="img" aria-label="Visualizaciones de los reels de la cuenta por mes"><i style="--h:2%" title="abr: 50K"><span>abr</span></i><i style="--h:2%" title="may: 43K"><span>may</span></i><i style="--h:7%" title="jun: 762K"><span>jun</span></i><i style="--h:2%" title="jul: 66K"><span>jul</span></i><i style="--h:4%" title="ago: 434K"><span>ago</span></i><i style="--h:100%" title="sep: 11,3M"><span>sep</span></i><i style="--h:28%" title="oct: 3,2M"><span>oct</span></i></div></article><article class="case rv"><p class="case-who">Búscate la Vida</p><p class="case-big">8,8M</p><p class="case-txt">en 6 semanas con nuestros reels: <b>128 publicaciones</b> en Instagram y TikTok desde septiembre, a más de 4M cada mes.</p><div class="case-bars two" role="img" aria-label="Visualizaciones de nuestros reels por mes"><i style="--h:94%" title="sep: 4,2M"><span>sep</span></i><i style="--h:100%" title="oct: 4,5M"><span>oct</span></i></div></article><article class="case rv"><p class="case-who">Eric Ponce</p><p class="case-big">896K</p><p class="case-txt">con <b>un solo reel</b> del vlog «24 horas en una clínica estética»: el gancho y el corte, nuestros.</p><a class="case-reel" href="https://www.instagram.com/reel/Debw4UigsXB/" target="_blank" rel="noopener">Verlo en Instagram</a></article></div>
+    <div class="cases"><article class="case rv"><p class="case-who">Joan Zorrilla, podcast Sin Jaulas</p><p class="case-big">×26</p><p class="case-txt">En agosto, antes de empezar con nosotros, su cuenta hizo <b>434K</b>. En septiembre hizo <b>11,3M</b>, y <b>10M</b> salieron de nuestros reels.</p><div class="case-bars" role="img" aria-label="Visualizaciones de los reels de la cuenta por mes"><i style="--h:2%" title="abr: 50K"><span>abr</span></i><i style="--h:2%" title="may: 43K"><span>may</span></i><i style="--h:7%" title="jun: 762K"><span>jun</span></i><i style="--h:2%" title="jul: 66K"><span>jul</span></i><i style="--h:4%" title="ago: 434K"><span>ago</span></i><i style="--h:100%" title="sep: 11,3M"><span>sep</span></i><i style="--h:28%" title="oct: 3,2M"><span>oct</span></i></div></article><article class="case rv"><p class="case-who">Búscate la Vida</p><p class="case-big">8,8M</p><p class="case-txt">en 6 semanas con nuestros reels. Fueron <b>128 publicaciones</b> entre Instagram y TikTok, y cada mes pasaron de 4M.</p><div class="case-bars two" role="img" aria-label="Visualizaciones de nuestros reels por mes"><i style="--h:94%" title="sep: 4,2M"><span>sep</span></i><i style="--h:100%" title="oct: 4,5M"><span>oct</span></i></div></article><article class="case rv"><p class="case-who">Eric Ponce</p><p class="case-big">896K</p><p class="case-txt">con <b>un solo reel</b> de su vlog de 24 horas en una clínica estética. El gancho y el corte son nuestros.</p><a class="case-reel" href="https://www.instagram.com/reel/Debw4UigsXB/" target="_blank" rel="noopener">Verlo en Instagram</a></article></div>
   </div>
 </section>
 
@@ -906,15 +1112,15 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
   <div class="wrap">
     <div class="center">
       <span class="kicker rv">Cómo funciona</span>
-      <h2 class="h2 rv">Un día de grabación.<br>Un mes de contenido.</h2>
-      <p class="lead rv">Trabajamos en lote y por adelantado. Grabas varios episodios de una vez y siempre tienes semanas de margen: nada se publica tarde, ni cuando viajas ni cuando tienes un mes complicado.</p>
+      <h2 class="h2 rv">Grabas un día y tienes contenido para todo el&nbsp;mes.</h2>
+      <p class="lead rv">Grabas varios episodios seguidos y nosotros los vamos sacando semana a semana. Como siempre hay episodios hechos de sobra, si un mes viajas o vas hasta arriba se sigue publicando igual.</p>
     </div>
     <div class="week">
-      <div class="wk rv"><span class="wk-d">1</span><div><b>Planificamos el mes</b><span>Invitados, temas y calendario contigo.</span></div></div>
-      <div class="wk you rv"><span class="wk-d">2</span><div><b>Grabas en lote</b><span>Varios episodios en una sola sesión, donde ya grabas.</span></div></div>
-      <div class="wk rv"><span class="wk-d">3</span><div><b>Lo producimos todo</b><span>Episodios, reels, títulos y miniaturas a la vez.</span></div></div>
-      <div class="wk rv"><span class="wk-d">4</span><div><b>Tu visto bueno</b><span>Lo revisas en un clic. Nada sale sin tu OK.</span></div></div>
-      <div class="wk pub rv"><span class="wk-d">5</span><div><b>Publicado todo el mes</b><span>YouTube, Spotify, Instagram y TikTok, cada uno a su hora.</span></div></div>
+      <div class="wk rv"><span class="wk-d">1</span><div><b>Planificamos el mes</b><span>Decidimos contigo los invitados y las fechas.</span></div></div>
+      <div class="wk you rv"><span class="wk-d">2</span><div><b>Grabas varios episodios</b><span>En una sola sesión y en el sitio donde ya grabas.</span></div></div>
+      <div class="wk rv"><span class="wk-d">3</span><div><b>Lo editamos</b><span>Los episodios y sus reels, con el título y la miniatura.</span></div></div>
+      <div class="wk rv"><span class="wk-d">4</span><div><b>Lo revisas</b><span>Te mandamos un enlace y nos dices si cambiarías algo.</span></div></div>
+      <div class="wk pub rv"><span class="wk-d">5</span><div><b>Se publica</b><span>En YouTube, Spotify, Instagram y TikTok, repartido a lo largo del mes.</span></div></div>
     </div>
   </div>
 </section>
@@ -924,8 +1130,8 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
   <div class="wrap wide">
     <div class="center">
       <span class="kicker rv">En YouTube</span>
-      <h2 class="h2 rv">Y los episodios largos, también.</h2>
-      <p class="lead rv">Los más vistos de los canales que producimos. Las visualizaciones se actualizan cada día.</p>
+      <h2 class="h2 rv">Los episodios largos también se ven.</h2>
+      <p class="lead rv">Estos son los más vistos de los canales con los que hemos trabajado. Las cifras se actualizan solas cada día.</p>
     </div>
     <div class="vids" id="vids">
       <a class="v rv" href="https://www.youtube.com/watch?v=wrr4LCFPErA" target="_blank" rel="noopener"><span class="v-th"><img src="/img/yt-wrr4LCFPErA.webp" alt="Creó una Estrategia ÚNICA de Marketing para Vender Cualquier Producto (Eric Ayala Pizzaiolo) | Ep 29" width="560" height="315" loading="lazy"><small>3:06:15</small></span><span class="v-m"><img src="/img/logo-blv.webp" alt="" width="34" height="34" loading="lazy"><span><span class="v-t">Creó una Estrategia ÚNICA de Marketing para Vender Cualquier Producto (Eric Ayala Pizzaiolo) | Ep 29</span><span class="v-c">Búscate la Vida<br><i data-vviews="wrr4LCFPErA">524K</i> visualizaciones</span></span></span></a>
@@ -949,73 +1155,77 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
   </div>
 </section>
 
-<!-- ============ PRECIO ============ -->
-<section class="sec alt" id="precio">
+<!-- ============ PRIMER PASO: EL VÍDEO ============ -->
+<section class="sec" id="primer-paso" style="padding-top:0">
   <div class="wrap">
     <div class="center">
       <span class="kicker rv">Primer paso</span>
-      <h2 class="h2 rv">Pruébalo primero.<br>Con tu propio material.</h2>
+      <h2 class="h2 rv">Empieza con un vídeo de 5&nbsp;minutos.</h2>
     </div>
     <div class="offer rv">
       <div>
         <span class="offer-k">Para empezar</span>
-        <h3>Auditoría y 3 reels hechos con tu material.</h3>
-        <p>Antes de comprometerte a nada, te enseñamos la diferencia con tu propio contenido.</p>
-        <ul class="checks">
-          <li>Auditoría grabada de tu canal, con tus números</li>
-          <li>3 reels verticales terminados</li>
-          <li>1 miniatura mejorada</li>
-          <li>Llamada de 20 minutos</li>
-        </ul>
+        <h3>Miramos tu canal y te lo contamos en vídeo.</h3>
+        <p>Tus títulos, tus miniaturas y tus reels, con lo que cambiaríamos en cada uno. Te llega en 48&nbsp;horas.</p>
       </div>
       <div>
-        <p class="price-note">Si después entras en un plan, te la descontamos del primer mes.</p>
-        <a href="#reserva" data-book class="btn">Quiero mi auditoría</a>
+        <p class="price-note">Es gratis y sin compromiso.</p>
+        <a href="#reserva" data-form class="btn">Pedir mi vídeo gratis</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRECIO ============ -->
+<section class="sec alt" id="precio">
+  <div class="wrap">
+    <div class="center">
+      <span class="kicker rv">Planes</span>
+      <h2 class="h2 rv">Tres planes, según cuánto quieras&nbsp;publicar.</h2>
     </div>
     <div class="plans">
       <div class="plan rv">
         <span class="plan-k">Plan 1</span>
-        <h3>Tu podcast, resuelto.</h3>
-        <p>Para quien quiere su podcast bien hecho cada semana, sin tocar nada.</p>
+        <h3>Podcast semanal.</h3>
+        <p>Para quien quiere publicar cada semana sin ocuparse de la edición.</p>
         <ul>
-          <li>4 episodios al mes, en vídeo y audio</li>
+          <li>4 episodios al mes, en vídeo y en audio</li>
           <li>3 reels por episodio</li>
-          <li>Miniatura con dos versiones para probar</li>
-          <li>Títulos, descripción y copys</li>
+          <li>Dos miniaturas por episodio para probar cuál va mejor</li>
+          <li>Título y descripción de cada publicación</li>
         </ul>
-        <div class="plan-p">A medida<small>Te damos un precio cerrado en la llamada.</small></div>
-        <a href="#reserva" data-book class="more">Pedir propuesta</a>
+        <div class="plan-p">Precio a medida<small>Te lo damos cerrado en la llamada.</small></div>
+        <a href="#reserva" data-form class="more">Pedir mi vídeo gratis</a>
       </div>
       <div class="plan feat rv">
-        <span class="plan-k">Plan 2. El más elegido</span>
-        <h3>Autoridad.</h3>
-        <p>Para quien quiere ser la referencia de su sector, no solo tener un podcast.</p>
+        <span class="plan-k">Plan 2. El que más recomendamos</span>
+        <h3>Podcast y marca personal.</h3>
+        <p>Para quien quiere que su nombre suene en su sector y estar en redes todos los días.</p>
         <ul>
           <li>Todo lo del plan 1</li>
           <li>De 10 a 15 reels por episodio</li>
-          <li>Notas del episodio con SEO y newsletter</li>
-          <li>Tu marca personal en LinkedIn y vídeo</li>
+          <li>Notas del episodio para la web y la newsletter</li>
+          <li>Publicaciones para tu LinkedIn</li>
           <li>Versiones en otros idiomas</li>
         </ul>
-        <div class="plan-p">A medida<small>Te damos un precio cerrado en la llamada.</small></div>
-        <a href="#reserva" data-book class="more">Pedir propuesta</a>
+        <div class="plan-p">Precio a medida<small>Te lo damos cerrado en la llamada.</small></div>
+        <a href="#reserva" data-form class="more">Pedir mi vídeo gratis</a>
       </div>
       <div class="plan rv">
         <span class="plan-k">Plan 3</span>
-        <h3>Motor de clientes.</h3>
-        <p>Para quien quiere que el contenido le traiga clientes, no solo visualizaciones.</p>
+        <h3>Podcast para captar clientes.</h3>
+        <p>Para quien quiere que del contenido salgan reuniones y ventas.</p>
         <ul>
           <li>Todo lo del plan 2</li>
-          <li>Estrategia de contenido y crecimiento</li>
-          <li>Qué pieza trae cada reunión</li>
-          <li>Campañas sobre lo que ya funciona</li>
+          <li>Plan de contenido pensado para vender</li>
+          <li>Seguimiento de qué vídeo trae cada reunión</li>
+          <li>Anuncios con los vídeos que mejor han ido</li>
         </ul>
-        <div class="plan-p">A medida<small>Cuéntanos tu caso y vemos si encaja.</small></div>
-        <a href="#reserva" data-book class="more">Hablar con nosotros</a>
+        <div class="plan-p">Precio a medida<small>Cuéntanos tu caso y vemos si encaja.</small></div>
+        <a href="#reserva" data-form class="more">Pedir mi vídeo gratis</a>
       </div>
     </div>
-    <div class="promise rv"><span>Sin permanencia</span><span>Entrega cada semana</span><span>Nada sale sin tu OK</span><span>El material es tuyo</span></div>
+    <div class="promise rv"><span>Sin permanencia</span><span>Entrega cada semana</span><span>Tú apruebas todo antes de publicar</span><span>El material es tuyo</span></div>
   </div>
 </section>
 
@@ -1024,47 +1234,43 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
   <div class="wrap" style="max-width:860px">
     <h2 class="h2 rv center">Preguntas frecuentes.</h2>
     <div class="faqs rv">
-<details class="faq"><summary>¿Qué es AIDO Media?<i aria-hidden="true"></i></summary><p>Una productora de <b>videopodcast y reels</b> de España. Producimos pódcast y canales de marca personal como Búscate la Vida y Sin Jaulas: edición del episodio, reels para Instagram y TikTok, miniaturas, títulos y publicación. Desde septiembre, los reels que hemos hecho suman más de 29 millones de visualizaciones.</p></details>
-      <details class="faq"><summary>¿Hacéis solo pódcast?<i aria-hidden="true"></i></summary><p>No. También producimos <b>canales de YouTube de marca personal</b> (vlogs, entrevistas, formación) y sus reels, con el mismo sistema: tú grabas y nosotros hacemos el resto.</p></details>
-      <details class="faq"><summary>¿Cuántos reels sacáis de cada episodio?<i aria-hidden="true"></i></summary><p>Entre 3 y 15 por episodio según el plan, cortados a la emoción, con subtítulos de tu marca y publicados en el mejor horario de cada red.</p></details>
-      <details class="faq"><summary>¿Cuánto cuesta?<i aria-hidden="true"></i></summary><p>Puedes empezar por una <b>auditoría con 3 reels hechos con tu propio material</b>, que te descontamos del primer mes si entras en un plan. Los planes mensuales se ajustan a tu volumen (episodios, clips y canales) y salen por bastante menos que la nómina de un solo editor senior. En la llamada sales con un presupuesto cerrado, sin letra pequeña.</p></details>
-      <details class="faq"><summary>¿Qué necesito aportar yo?<i aria-hidden="true"></i></summary><p>Solo la conversación: los brutos de cámara y los audios. De la sincronización, la edición, los clips, las miniaturas, los copys y la publicación nos ocupamos nosotros.</p></details>
-      <details class="faq"><summary>Ya tengo editor, ¿qué cambia?<i aria-hidden="true"></i></summary><p>Un editor monta el episodio. Nosotros añadimos lo que hace que funcione: títulos y miniaturas pensados para el clic, clips para cada red, calendario de publicación y lectura de datos episodio a episodio.</p></details>
-      <details class="faq"><summary>¿Cuánto tardáis por episodio?<i aria-hidden="true"></i></summary><p>Trabajamos en lote y por adelantado: grabas varios episodios en una sesión y los tienes editados, con sus reels, antes de su fecha. Siempre vas con semanas de margen, así nunca se publica tarde.</p></details>
-      <details class="faq"><summary>¿Puedo revisar antes de publicar?<i aria-hidden="true"></i></summary><p>Siempre. Cada episodio pasa por tu OK antes de publicarse. Ajustamos lo que haga falta hasta que esté a tu nivel.</p></details>
-      <details class="faq"><summary>¿De quién es el material?<i aria-hidden="true"></i></summary><p>Tuyo, siempre. Brutos, másters y clips te pertenecen al 100%, trabajes con nosotros un mes o tres años.</p></details>
-      <details class="faq"><summary>¿Dónde y cómo se graba?<i aria-hidden="true"></i></summary><p>Donde ya grabas: nos adaptamos a tu set. Si todavía no tienes set o podcast, te ayudamos a definir el concepto, la identidad y el equipo para lanzarlo.</p></details>
-      <details class="faq"><summary>¿Qué pasa después de la llamada si encajamos?<i aria-hidden="true"></i></summary><p>La primera semana planificamos contigo el mes: identidad, temas y calendario. La segunda grabas los episodios del mes de una vez, y a partir de ahí sale todo a su hora. De cero a publicado: unos 15 días.</p></details>
+<details class="faq"><summary>¿Qué es AIDO Media?<i aria-hidden="true"></i></summary><p>Somos una productora de <b>videopodcast y reels</b> de España. Editamos el episodio, sacamos los reels para Instagram y TikTok, hacemos la miniatura y el título, y lo publicamos. Hemos producido podcasts como Búscate la Vida y Sin Jaulas. Desde septiembre, nuestros reels suman más de 29 millones de visualizaciones.</p></details>
+      <details class="faq"><summary>¿Qué es el vídeo gratis?<i aria-hidden="true"></i></summary><p>Manel mira tu canal y graba cinco minutos con lo que cambiaríamos en tus <b>títulos</b>, tus <b>miniaturas</b> y tus <b>reels</b>. Te llega en 48 horas por WhatsApp y es tuyo, trabajemos juntos o no. Si todavía no has empezado, el vídeo va de cómo lo plantearíamos.</p></details>
+      <details class="faq"><summary>¿Solo hacéis podcasts?<i aria-hidden="true"></i></summary><p>No. También llevamos <b>canales de YouTube de marca personal</b>, con vlogs, entrevistas o formación, y sus reels. Funciona igual: tú grabas y nosotros nos encargamos de lo demás.</p></details>
+      <details class="faq"><summary>¿Cuántos reels sacáis de cada episodio?<i aria-hidden="true"></i></summary><p>Entre 3 y 15, depende del plan. Llevan los subtítulos de tu marca y los publicamos a la hora en que mejor funciona cada red.</p></details>
+      <details class="faq"><summary>¿Cuánto cuesta?<i aria-hidden="true"></i></summary><p>Depende de cuántos episodios y reels quieras al mes, así que el precio te lo damos cerrado en la llamada. Para que te hagas una idea, un plan sale por bastante menos que el sueldo de un editor con experiencia.</p></details>
+      <details class="faq"><summary>¿Qué tengo que poner yo?<i aria-hidden="true"></i></summary><p>La grabación: los archivos de las cámaras y el audio. La sincronización, la edición, los reels, las miniaturas, los textos y la publicación son cosa nuestra.</p></details>
+      <details class="faq"><summary>Ya tengo editor, ¿qué cambia?<i aria-hidden="true"></i></summary><p>Un editor te monta el episodio. Nosotros además hacemos el título y la miniatura, sacamos los reels, lo publicamos todo y miramos los datos de cada episodio para mejorar el siguiente.</p></details>
+      <details class="faq"><summary>¿Cuánto tardáis por episodio?<i aria-hidden="true"></i></summary><p>Trabajamos por adelantado. Grabas varios episodios en una sesión y los tienes editados, con sus reels, antes de la fecha en que tocan. Así siempre vas con semanas de margen.</p></details>
+      <details class="faq"><summary>¿Puedo revisar antes de publicar?<i aria-hidden="true"></i></summary><p>Sí. No se publica nada hasta que lo apruebas, y si quieres cambiar algo lo cambiamos.</p></details>
+      <details class="faq"><summary>¿De quién es el material?<i aria-hidden="true"></i></summary><p>Tuyo. Las grabaciones originales, los episodios terminados y los reels son tuyos, también si un día dejas de trabajar con nosotros.</p></details>
+      <details class="faq"><summary>¿Dónde se graba?<i aria-hidden="true"></i></summary><p>Donde ya grabas ahora. Si todavía no tienes sitio o ni siquiera has empezado el podcast, te ayudamos a decidir el formato y el equipo que hace falta.</p></details>
+      <details class="faq"><summary>¿Qué pasa después de la llamada si encajamos?<i aria-hidden="true"></i></summary><p>La primera semana planificamos el mes contigo. La segunda grabas los episodios de una vez. Desde ahí se va publicando todo en su fecha. Entre que empezamos y sale el primer episodio pasan unos 15 días.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ============ RESERVA ============ -->
+<!-- ============ ÚLTIMO PASO: EL FORMULARIO (02/12: antes era el calendario) ============ -->
 <section class="book alt" id="reserva">
   <div class="wrap">
     <div class="center">
-      <h2 class="h2 rv">Hablemos 30 minutos.</h2>
-      <p class="lead rv">Elige un hueco. Sales con un plan para tu podcast, trabajemos juntos o no.</p>
+      <h2 class="h2 rv">Te lo enseñamos en tu canal.</h2>
+      <p class="lead rv">Déjanos el enlace y en 48 horas tienes un vídeo de 5 minutos con lo que cambiaríamos. Es tuyo aunque luego no trabajemos juntos.</p>
     </div>
     <div class="book-grid">
       <div class="rv">
         <div class="steps">
-          <div class="st"><span>1</span><div><b>Auditamos tu contenido</b><p>Qué está frenando tu crecimiento y por qué.</p></div></div>
-          <div class="st"><span>2</span><div><b>Diseñamos tu sistema</b><p>Episodios, reels y redes para tu caso concreto.</p></div></div>
-          <div class="st"><span>3</span><div><b>Te llevas el plan</b><p>Por escrito. Tuyo, decidas lo que decidas.</p></div></div>
+          <div class="st"><span>1</span><div><b>Nos dejas tu canal</b><p>El formulario se rellena en un minuto.</p></div></div>
+          <div class="st"><span>2</span><div><b>Te mandamos el vídeo</b><p>Tus títulos, tus miniaturas y tus reels, con lo que cambiaríamos.</p></div></div>
+          <div class="st"><span>3</span><div><b>Si te encaja, hablamos</b><p>Una llamada de 30 minutos y el precio cerrado.</p></div></div>
         </div>
-        <p class="who">Hablas directamente con <b>Manel</b>, que dirige la producción de Búscate la Vida y Sin Jaulas. Sin comerciales ni guiones de venta.</p>
-        <p class="scarce"><span class="live"></span>Solo aceptamos 2 producciones nuevas al mes.</p>
+        <div class="book-go"><a href="#reserva" data-form class="btn">Pedir mi vídeo gratis</a></div>
+        <p class="who">El vídeo lo graba <b>Manel</b>, que lleva la producción de Sin Jaulas y ha llevado la de Búscate la Vida. No hay comerciales de por medio.</p>
         <div class="alt-row">
           <a href="#" data-wa class="wa">Escribir por WhatsApp</a>
           <a href="mailto:manel@aidomedia.com?subject=Quiero%20mi%20plan%20de%20podcast">manel@aidomedia.com</a>
+          <a href="https://calendly.com/aidomedia/consulta-gratuita?utm_source=landing&utm_medium=web&utm_campaign=podcast_premium" data-book target="_blank" rel="noopener">Prefiero reservar una llamada</a>
         </div>
-      </div>
-      <div class="cal rv">
-        <div class="cal-inline" id="calInline" data-url="https://calendly.com/aidomedia/consulta-gratuita?hide_gdpr_banner=1&background_color=ffffff&text_color=1d1d1f&primary_color=0071e3&utm_source=landing&utm_medium=web&utm_campaign=podcast_premium">
-          <div class="cal-ph">Cargando el calendario<a class="btn" data-book href="https://calendly.com/aidomedia/consulta-gratuita?utm_source=landing&utm_medium=web&utm_campaign=podcast_premium_fallback" target="_blank" rel="noopener">Ver huecos disponibles</a></div>
-        </div>
-        <p class="cal-alt">¿No carga? <a href="https://calendly.com/aidomedia/consulta-gratuita?utm_source=landing&utm_medium=web&utm_campaign=podcast_premium_fallback" target="_blank" rel="noopener">Ábrelo en una pestaña nueva</a></p>
       </div>
     </div>
   </div>
@@ -1079,8 +1285,42 @@ window.AIDO_CALENDLY='https://calendly.com/aidomedia/consulta-gratuita';
 </footer>
 
 <div class="mbar" id="mbar">
-  <a href="#reserva" data-book class="btn">Reservar llamada gratis</a>
+  <a href="#reserva" data-form class="btn">Pedir mi vídeo gratis</a>
   <a href="#" data-wa class="wa-sq wa" aria-label="WhatsApp"><svg class="wa-ico" style="width:24px;height:24px" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+</div>
+
+<a class="pill" id="pill" href="#resultados"><i aria-hidden="true"></i><span><b id="pillN">29M</b> de visualizaciones con nuestros reels</span></a>
+
+<div class="fpop" id="fpop" role="dialog" aria-modal="true" aria-labelledby="fpopT" aria-hidden="true" inert>
+  <div class="fpop-box">
+    <button class="fpop-x" type="button" aria-label="Cerrar el formulario"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div id="lfIn">
+      <h2 class="fpop-t" id="fpopT">Pide tu vídeo.</h2>
+      <p class="fpop-s">Manel mira tu canal y te manda 5 minutos con lo que cambiaríamos. Es gratis.</p>
+      <form id="leadForm" novalidate>
+        <div class="ff"><label for="lfNombre">Nombre</label><input id="lfNombre" name="nombre" type="text" autocomplete="name" maxlength="80"></div>
+        <div class="ff"><label for="lfCorreo">Correo</label><input id="lfCorreo" name="correo" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="120" placeholder="tu@correo.com"></div>
+        <div class="ff"><label for="lfTel">WhatsApp</label><input id="lfTel" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="600 000 000"></div>
+        <fieldset class="ff"><legend>¿En qué punto estás?</legend>
+          <div class="ff-opts">
+            <label><input type="radio" name="punto" value="publico" checked><span>Ya publico episodios</span></label>
+            <label><input type="radio" name="punto" value="empiezo"><span>Voy a empezar</span></label>
+          </div>
+        </fieldset>
+        <div class="ff"><label for="lfEnlace" id="lfEnlaceL">Enlace de tu podcast o canal</label><input id="lfEnlace" name="enlace" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" maxlength="300" placeholder="youtube.com/@tucanal"></div>
+        <div class="ff-hp" aria-hidden="true"><label for="lfWeb">No rellenes este campo</label><input id="lfWeb" name="aido_extra" type="text" tabindex="-1" autocomplete="off"></div>
+        <label class="ff-c"><input type="checkbox" id="lfOk" name="acepto"><span>He leído la <a href="/privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y acepto que AIDO MEDIA use estos datos para preparar el vídeo y escribirme sobre esta petición.</span></label>
+        <p class="ff-err" id="lfErr" role="alert" hidden></p>
+        <button class="btn" type="submit" id="lfBtn">Pedir mi vídeo</button>
+      </form>
+    </div>
+    <div class="fpop-ok" id="lfDone" tabindex="-1" hidden>
+      <h2 class="fpop-t" id="lfDoneT"></h2>
+      <p class="fpop-s" id="lfDoneP"></p>
+      <p class="fpop-s2">Si prefieres hablar ya, elige un hueco.</p>
+      <a href="https://calendly.com/aidomedia/consulta-gratuita?utm_source=landing&utm_medium=web&utm_campaign=podcast_premium_formulario" data-book target="_blank" rel="noopener" class="btn-out">Reservar llamada</a>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -1130,6 +1370,92 @@ function aidoTrack(ev,params){
   });
 })();
 
+/* ============ FORMULARIO ANTES DE LA LLAMADA (02/12) ============
+   Todos los botones [data-form] abren el mismo formulario corto. Al enviarlo, la petición va a la función `lead` de ops
+   (window.AIDO_LEAD_URL): queda guardada y avisa a Manel por Telegram. Si no hay dirección o falla la red, se ofrece WhatsApp
+   con el mensaje ya escrito. A los píxeles solo va el evento (Lead), nunca los datos de la persona. */
+(function(){
+  const pop=document.getElementById('fpop');if(!pop)return;
+  const f=document.getElementById('leadForm'),dentro=document.getElementById('lfIn'),ok=document.getElementById('lfDone'),
+        err=document.getElementById('lfErr'),btn=document.getElementById('lfBtn'),lab=document.getElementById('lfEnlaceL');
+  const c={nombre:f.elements.nombre,correo:f.elements.correo,tel:f.elements.whatsapp,enlace:f.elements.enlace,acepto:f.elements.acepto,web:f.elements.aido_extra};
+  const api=window.AIDO_LEAD_URL||'',wa=(window.AIDO_WHATSAPP||'').replace(/\D/g,'');
+  let last=null,t0=0,cta='';
+  const punto=()=>(f.querySelector('input[name="punto"]:checked')||{}).value||'publico';
+  function open(desde){
+    last=document.activeElement;cta=desde||'';t0=Date.now();
+    pop.inert=false;pop.removeAttribute('aria-hidden');pop.classList.add('open');document.documentElement.classList.add('calpop-on');
+    aidoTrack('formulario_abierto',{cta});
+    window.aidoCalWarm&&setTimeout(window.aidoCalWarm,1500);   /* el calendario se va cargando por si después quiere la llamada */
+    if(!ok.hidden)ok.focus({preventScroll:true});else if(matchMedia('(min-width:734px)').matches)c.nombre.focus({preventScroll:true});else pop.querySelector('.fpop-x').focus({preventScroll:true});
+  }
+  function close(){
+    if(!pop.classList.contains('open'))return;
+    pop.classList.remove('open');pop.inert=true;pop.setAttribute('aria-hidden','true');document.documentElement.classList.remove('calpop-on');
+    last&&last.focus&&last.focus({preventScroll:true});
+  }
+  window.aidoForm={open,close};
+  /* aidomedia.com/#formulario abre el formulario directamente: sirve de destino para un anuncio o un mensaje */
+  if(location.hash==='#formulario')setTimeout(()=>open('enlace directo'),400);
+  document.querySelectorAll('[data-form]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();aidoTrack('cta_click',{cta:a.textContent.trim().slice(0,40)});open(a.textContent.trim().slice(0,40))}));
+  pop.addEventListener('click',e=>{if(e.target===pop||e.target.closest('.fpop-x'))close()});
+  addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+  /* «Reservar llamada» de la pantalla final: se cierra el formulario y el calendario se abre encima (su código va después) */
+  ok.querySelectorAll('[data-book]').forEach(a=>a.addEventListener('click',close));
+  f.querySelectorAll('input[name="punto"]').forEach(r=>r.addEventListener('change',()=>{
+    const e=punto()==='empiezo';
+    lab.textContent=e?'Tu web o tu Instagram, si tienes':'Enlace de tu podcast o canal';
+    c.enlace.placeholder=e?'instagram.com/tunombre':'youtube.com/@tucanal';
+  }));
+  const quita=()=>{err.hidden=true;Object.values(c).forEach(i=>i.removeAttribute&&i.removeAttribute('aria-invalid'))};
+  f.addEventListener('input',quita);
+  const falla=(campo,txt,html)=>{quita();if(html)err.innerHTML=txt;else err.textContent=txt;err.hidden=false;if(campo){campo.setAttribute('aria-invalid','true');campo.focus()}};
+  const telefono=v=>{let d=v.replace(/[^\d+]/g,'');if(d.startsWith('00'))d='+'+d.slice(2);if(!d.startsWith('+')&&/^[6789]\d{8}$/.test(d))d='+34'+d;const n=d.replace(/\D/g,'');return n.length>=9&&n.length<=15?(d.startsWith('+')?d:'+'+n):''};
+  const hecho=(nombre,frase)=>{
+    document.getElementById('lfDoneT').textContent='Recibido, '+nombre.split(' ')[0]+'.';
+    document.getElementById('lfDoneP').textContent=frase;
+    dentro.hidden=true;ok.hidden=false;ok.focus({preventScroll:true});pop.scrollTop=0;
+  };
+  const medir=via=>{aidoTrack('formulario_enviado',{via,punto:punto(),cta});window.gtag&&gtag('event','generate_lead',{method:'formulario'});window.fbq&&fbq('track','Lead');window.oaiq&&oaiq('measure','lead_created',{type:'customer_action'})};
+  const porWa=(nombre,enlace)=>'https://wa.me/'+wa+'?text='+encodeURIComponent('Hola, Manel. Soy '+nombre+' y quiero el vídeo de mi canal'+(enlace?': '+enlace:'.'));
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const nombre=c.nombre.value.trim().replace(/\s+/g,' '),correo=c.correo.value.trim(),tel=telefono(c.tel.value),enlace=c.enlace.value.trim(),p=punto();
+    if(nombre.length<2)return falla(c.nombre,'Escribe tu nombre.');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(correo))return falla(c.correo,'Ese correo no parece correcto.');
+    if(!tel)return falla(c.tel,'Escribe tu WhatsApp. Si no es de España, con el prefijo.');
+    if(p==='publico'&&(enlace.length<4||/\s/.test(enlace)||!/[.@]/.test(enlace)))return falla(c.enlace,'Pega el enlace de tu podcast o de tu canal. Por ejemplo, youtube.com/@tucanal.');
+    if(!c.acepto.checked)return falla(c.acepto,'Marca la casilla para poder enviarlo.');
+    if(!api){   /* sin servidor: WhatsApp con el mensaje escrito */
+      if(!wa)return falla(null,'Ahora mismo no se puede enviar. Escríbenos a manel@aidomedia.com.');
+      medir('whatsapp');window.open(porWa(nombre,enlace),'_blank','noopener');
+      return hecho(nombre,'Te hemos abierto WhatsApp con el mensaje escrito. Envíalo y en 48 horas tienes el vídeo.');
+    }
+    btn.disabled=true;btn.textContent='Enviando';
+    try{
+      let utm={};try{utm=JSON.parse(sessionStorage.getItem('aidoUtm')||'{}')}catch(_){}
+      const r=await fetch(api,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({nombre,correo,whatsapp:tel,enlace,punto:p,acepto:true,web:c.web.value,ms:Date.now()-t0,cta,origen:'aidomedia.com',utm})});
+      if(r.status===422){const d=await r.json().catch(()=>({}));btn.disabled=false;btn.textContent='Pedir mi vídeo';return falla(null,d.error||'Revisa los datos y prueba otra vez.')}
+      if(!r.ok)throw 0;
+      medir('formulario');
+      hecho(nombre,'En 48 horas te llega el vídeo por WhatsApp.');
+    }catch(_){
+      btn.disabled=false;btn.textContent='Pedir mi vídeo';
+      falla(null,'No se ha podido enviar. Prueba otra vez'+(wa?' o <a href="'+porWa(nombre,enlace)+'" target="_blank" rel="noopener">pídelo por WhatsApp</a>.':'.'),true);
+    }
+  });
+})();
+
+/* ============ CIFRA FLOTANTE (02/12): la misma cifra de «Resultados», a mano mientras se baja por la página ============ */
+(function(){
+  const p=document.getElementById('pill');if(!p)return;
+  const n=document.querySelector('.nums [data-count]');
+  if(n)document.getElementById('pillN').textContent=n.dataset.count+(n.dataset.suf||'');
+  const fin=document.getElementById('reserva');
+  const on=()=>{const y=scrollY,tope=fin?fin.getBoundingClientRect().top+y-innerHeight*.6:1e9;p.classList.toggle('show',y>700&&y<tope)};
+  addEventListener('scroll',on,{passive:true});on();
+})();
+
 /* ============ UTM DEL ANUNCIO → CALENDLY (la reserva queda atribuida a su campaña) ============ */
 window.aidoUtm=function(url){
   const K=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
@@ -1174,8 +1500,7 @@ document.querySelectorAll('a[href^="https://calendly.com"]').forEach(a=>a.href=a
   /* precarga: nada más pintarse la web (sin esperar a que bajen todas las imágenes) o al primer gesto, si es antes.
      Calendly tarda varios segundos en estar listo; así casi siempre lo está cuando llega el clic */
   const warm=()=>{if(!ov)build()};
-  ['pointerdown','pointermove','touchstart','scroll','keydown'].forEach(t=>addEventListener(t,warm,{once:true,passive:true}));
-  setTimeout(warm,300);
+  window.aidoCalWarm=warm;   /* 02/12: la llamada va después del formulario; el calendario se carga cuando alguien lo abre */
   /* el calendario integrado de abajo se carga al acercarse a la reserva */
   const inline=document.getElementById('calInline');
   if(inline){
@@ -1276,6 +1601,12 @@ window.AIDO_GA4='G-4BZ2RZ05YY';  /* ← p.ej. 'G-XXXXXXXXXX' */
   window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
   gtag('js',new Date());gtag('config',window.AIDO_GA4);
 })();
+</script>
+<script>
+/* SERVICIOS: en móvil cada grupo se abre y se cierra */
+(function(){var l=document.getElementById('srvList');if(!l)return;l.classList.add('srv-js');
+l.addEventListener('click',function(e){var b=e.target.closest('.srv-t');if(!b)return;var g=b.closest('.srv-g');var o=g.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');
+if(o&&window.aidoTrack)try{aidoTrack('servicios_grupo',{grupo:b.textContent.trim()})}catch(_){}});})();
 </script>
 </body>
 </html>
