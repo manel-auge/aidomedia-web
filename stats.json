@@ -1,61 +1,61 @@
 {
- "updated": "2026-12-13T21:00:40Z",
- "total_subs": 1636430,
- "total_views": 443577540,
+ "updated": "2026-12-15T00:50:44Z",
+ "total_subs": 1636520,
+ "total_views": 444166338,
  "channels": {
   "zzen": {
    "name": "ZZEN",
    "subs": 539000,
-   "views": 92856989,
-   "videos": 1334
+   "views": 92954455,
+   "videos": 1335
   },
   "jose": {
    "name": "José Elías",
    "subs": 477000,
-   "views": 198702021,
-   "videos": 1416
+   "views": 198910899,
+   "videos": 1417
   },
   "mediapower": {
    "name": "Media Power",
    "subs": 184000,
-   "views": 11195637,
+   "views": 11198553,
    "videos": 1231
   },
   "blv": {
    "name": "Búscate la Vida",
    "subs": 182000,
-   "views": 76261691,
-   "videos": 1643
+   "views": 76458808,
+   "videos": 1645
   },
   "duralavita": {
    "name": "DURALAVITA",
    "subs": 155000,
-   "views": 46315482,
-   "videos": 1252
+   "views": 46327599,
+   "videos": 1256
   },
   "epr": {
    "name": "Eric Ponce",
    "subs": 81100,
-   "views": 14971478,
-   "videos": 543
+   "views": 14986941,
+   "videos": 546
   },
   "marc": {
    "name": "Marc Farriol",
    "subs": 9310,
-   "views": 462602,
-   "videos": 68
+   "views": 464075,
+   "videos": 69
   },
   "rostick": {
    "name": "Rostick",
-   "subs": 9020,
-   "views": 2811640,
-   "videos": 191
+   "subs": 9110,
+   "views": 2865008,
+   "videos": 192
   },
   "selva": {
    "name": "La Selva de Cemento",
-   "subs": 21300,
-   "views": 3198137,
-   "videos": 252
+   "subs": 21400,
+   "views": 3215394,
+   "videos": 254
   }
  },
  "videos": {
@@ -66,7 +66,7 @@
   "KMxAodF5-qs": 381000,
   "Lfp3iiASVHI": 289000,
   "SPJKo8vxD98": 156000,
-  "TPyBIPZUpuE": 258000,
+  "TPyBIPZUpuE": 259000,
   "XUQ1RXBarOs": 359000,
   "YBngwZOim7E": 498000,
   "ayYcLm1Pncs": 391000,
