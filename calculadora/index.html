@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>¿Cuántas visitas pierde tu pódcast? Calculadora de AIDO MEDIA</title>
-<meta name="description" content="Responde 8 preguntas sobre tu pódcast y mira cuántas visitas dejas de ganar cada mes, en qué fase se te escapan y cuánto dinero te supone.">
+<meta name="description" content="Responde 8 preguntas sobre tu pódcast y mira cuántas visitas y cuántas ventas dejas de ganar cada mes, en qué fase se te escapan y cuánto dinero te supone.">
 <link rel="canonical" href="https://aidomedia.com/calculadora/">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aidomedia.com/calculadora/">
 <meta property="og:title" content="¿Cuántas visitas pierde tu pódcast?">
-<meta property="og:description" content="8 preguntas y sabrás en qué fase se te escapan las visitas y cuánto dinero te supone.">
+<meta property="og:description" content="8 preguntas y sabrás cuántas visitas y ventas pierdes, en qué fase se te escapan y cuánto dinero te supone.">
 <meta property="og:image" content="https://aidomedia.com/og.png">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
@@ -69,6 +69,21 @@ h2{font-size:26px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
 .money{margin-top:26px;background:var(--bg-2);border-radius:16px;padding:20px 22px}
 .money b{font-size:30px;letter-spacing:-.02em;display:block}
 .money p{font-size:15px;color:var(--ink-2);margin-top:4px}
+.big .u{font-size:.42em;letter-spacing:-.02em}
+.big{font-size:46px}
+@media(min-width:700px){.big{font-size:72px}}
+.head{font-size:22px;line-height:1.2;letter-spacing:-.02em;font-weight:700;color:var(--ink-2)}
+.est{font-size:14px;color:var(--ink-3);margin-top:12px;line-height:1.45}
+.range{margin-top:14px;font-size:16px;font-weight:600;color:var(--ink)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.stats .stat:last-child{grid-column:1/-1}
+@media(min-width:560px){.stats{grid-template-columns:repeat(3,1fr)}.stats .stat:last-child{grid-column:auto}}
+.stat{background:var(--bg-2);border-radius:16px;padding:16px 18px}
+.stat b{display:block;font-size:24px;letter-spacing:-.02em;line-height:1.1}
+.stat span{display:block;font-size:14px;color:var(--ink-2);margin-top:6px}
+.stat small{display:block;font-size:12px;color:var(--ink-3);margin-top:4px}
+.note{font-size:13px;color:var(--mid);margin-top:12px}
+.cta.cta2{margin-top:32px}
 .sec{margin-top:40px}
 .ph{display:grid;gap:14px;margin-top:18px}
 .ph-r{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center}
@@ -96,6 +111,9 @@ h2{font-size:26px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
 details{margin-top:34px;font-size:14px;color:var(--ink-2)}
 details summary{cursor:pointer;font-weight:600;color:var(--ink)}
 details p{margin-top:10px}
+details .tb{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
+details .tb th,details .tb td{border-bottom:1px solid var(--bg-2);padding:7px 6px;text-align:left;vertical-align:top}
+details .src{margin:8px 0 0 18px;display:grid;gap:6px}
 /* FORMULARIO */
 .fpop{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
 .fpop.on{display:flex}
@@ -125,11 +143,11 @@ window.AIDO_META_PIXEL='989737860485454';
   <!-- INICIO -->
   <section class="card" id="sIni">
     <h1>¿Cuántas visitas pierde tu pódcast cada mes?</h1>
-    <p class="lead">Responde 8 preguntas sobre cómo lo haces ahora. En dos minutos sabrás en qué fase se te escapan las visitas y cuánto dinero te cuesta.</p>
+    <p class="lead">Responde 8 preguntas sobre cómo lo haces ahora. En dos minutos sabrás cuántas visitas y cuántas ventas pierdes, en qué fase se te escapan y cuánto dinero te cuesta.</p>
     <ul class="pts">
       <li><b>1</b>Una nota del 0 al 10 en cada una de las 6 fases del pódcast, de la grabación a la venta.</li>
       <li><b>2</b>Las visitas que dejas de ganar cada mes, fase por fase.</li>
-      <li><b>3</b>Lo que eso supone en ventas con el precio de lo que vendes.</li>
+      <li><b>3</b>Las ventas y los euros que eso supone con el precio de lo que vendes, de la cifra prudente a la del mejor escenario.</li>
     </ul>
     <button class="btn full" id="go" type="button">Empezar</button>
     <p class="small">No te pedimos el correo para ver el resultado.</p>
@@ -150,12 +168,16 @@ window.AIDO_META_PIXEL='989737860485454';
 
   <!-- RESULTADO -->
   <section class="card hide" id="sR">
-    <h2>Tu pódcast deja de ganar cada mes</h2>
-    <div class="big" id="rVis"></div>
-    <p class="bigs">visitas que podrías sumar con lo que ya grabas.</p>
-    <div class="money" id="rMoneyBox">
-      <b id="rMoney"></b>
-      <p id="rMoneyTxt"></p>
+    <div class="head" id="rHead"></div>
+    <div class="big" id="rBig"></div>
+    <p class="est" id="rEst"></p>
+    <p class="range" id="rRange"></p>
+    <p class="note hide" id="rNote"></p>
+
+    <div class="stats" id="rStats">
+      <div class="stat"><b id="rVis"></b><span>visitas que dejas de ganar al mes</span></div>
+      <div class="stat"><b id="rVen"></b><span id="rVenT">ventas perdidas al mes</span><small id="rVenS"></small></div>
+      <div class="stat"><b id="rYear"></b><span>al año, en el mejor escenario</span><small id="rYearS"></small></div>
     </div>
 
     <div class="cb" id="rCb">
@@ -163,6 +185,13 @@ window.AIDO_META_PIXEL='989737860485454';
       <p id="cbP"></p>
       <p class="fix" id="cbFix"></p>
       <div class="vid hide" id="cbVid"></div>
+    </div>
+
+    <div class="cta cta2">
+      <h3>Lo miramos con tu canal delante</h3>
+      <p>Déjanos tu canal y te decimos qué cambiaríamos primero.</p>
+      <button class="btn full" id="ctaForm" type="button">Quiero que lo miréis</button>
+      <p class="small"><a id="ctaCal" href="https://link.thesellingapp.com/widget/bookings/consulta-gratuita-aido-media?utm_source=calculadora&utm_medium=web&utm_campaign=lead_magnet" target="_blank" rel="noopener">Prefiero reservar una llamada</a></p>
     </div>
 
     <div class="sec">
@@ -175,18 +204,20 @@ window.AIDO_META_PIXEL='989737860485454';
       <div class="lost" id="rLost"></div>
     </div>
 
-    <div class="cta">
-      <h3>Lo miramos con tu canal delante</h3>
-      <p>Déjanos tu canal y te decimos qué cambiaríamos primero.</p>
-      <button class="btn full" id="ctaForm" type="button">Quiero que lo miréis</button>
-      <p class="small"><a id="ctaCal" href="https://link.thesellingapp.com/widget/bookings/consulta-gratuita-aido-media?utm_source=calculadora&utm_medium=web&utm_campaign=lead_magnet" target="_blank" rel="noopener">Prefiero reservar una llamada</a></p>
-    </div>
-
-    <details>
+    <details id="como">
       <summary>Cómo lo calculamos</summary>
-      <p>Comparamos tus respuestas con lo que hacemos con nuestros pódcast: 4 episodios al mes, 10 reels por episodio publicados en Instagram, TikTok y YouTube Shorts, y miniaturas probadas con el test de YouTube. La diferencia, con tus propias vistas medias, son las visitas que dejas de ganar.</p>
-      <p>Si no haces reels, contamos cada reel con 1.000 vistas o la mitad de lo que hace tu episodio, lo que sea mayor. Una miniatura sin probar se queda con un 15% menos de clics, y el fotograma automático con un 30% menos.</p>
-      <p>Para el dinero suponemos que 1 de cada 1.000 personas que te ven te deja el contacto y que 1 de cada 20 de esas te compra. Es una estimación para que veas el orden de magnitud, no una promesa.</p>
+      <p><b>Las visitas.</b> Comparamos tus respuestas con lo que hacemos con nuestros pódcast: 4 episodios al mes, 10 reels por episodio publicados en Instagram, TikTok y YouTube Shorts, y miniaturas probadas con el test de YouTube. La diferencia, con tus propias vistas medias, son las visitas que dejas de ganar. Si no haces reels, contamos cada reel con 1.000 vistas o la mitad de lo que hace tu episodio, lo que sea mayor. Una miniatura sin probar se queda con un 15% menos de clics, y el fotograma automático con un 30% menos.</p>
+      <p><b>De visitas a ventas.</b> Esto es lo que suponemos en cada escenario. El prudente es el cálculo de siempre. El mejor escenario suma cuatro pasos, y sale de multiplicar sus tasas.</p>
+      <table class="tb">
+        <tr><th>Paso</th><th>Prudente</th><th>Mejor escenario</th></tr>
+        <tr><td>De visita a contacto</td><td id="tbC1"></td><td id="tbC2"></td></tr>
+        <tr><td>De contacto a venta</td><td id="tbV1"></td><td id="tbV2"></td></tr>
+        <tr><td><b>Ventas por cada 1.000 visitas</b></td><td id="tbT1"></td><td id="tbT2"></td></tr>
+      </table>
+      <p><b>De dónde sale cada número.</b></p>
+      <ul class="src" id="srcL"></ul>
+      <p><b>Los topes.</b> El dinero se calcula con un máximo de 50 ventas al mes y con un precio de hasta 100.000€. Esas tasas salen de pódcast y negocios pequeños o medianos. Con audiencias de cientos de miles de vistas no se mantienen, y vender 50 al mes ya depende más de tu equipo que del vídeo. Si te sale más, te lo avisamos en el resultado.</p>
+      <p><b>Qué es y qué no.</b> Es una estimación para que veas el orden de magnitud, no una promesa. La cifra alta es el mejor escenario con todo bien hecho, no lo que ocurrirá. Aún no tenemos datos propios de conversión de pódcast a venta.</p>
     </details>
     <p style="text-align:center;margin-top:20px"><button class="lnk" id="again" type="button">Volver a empezar</button></p>
   </section>
@@ -213,6 +244,11 @@ function utm(url){
   return u.toString();
 }
 const fmt=n=>Math.round(n).toLocaleString('es-ES',{useGrouping:'always'});
+const fl=n=>Math.floor(n+1e-9);
+/* Euros hacia abajo: a centenas desde 1.000, a decenas desde 100. Nunca redondeamos hacia arriba una cifra de «hasta». */
+function eur(n){if(n<1)return'menos de 1€';const r=n>=1000?fl(n/100)*100:n>=100?fl(n/10)*10:fl(n);return fmt(r)+'€'}
+function ventas(n){if(n<1)return'menos de 1';if(n<10)return(fl(n*10)/10).toLocaleString('es-ES',{minimumFractionDigits:0,maximumFractionDigits:1});return fmt(fl(n))}
+const pct=(x,d)=>(x*100).toLocaleString('es-ES',{maximumFractionDigits:d===undefined?1:d})+'%';
 
 /* ============ LAS 8 PREGUNTAS ============ */
 const Q=[
@@ -271,6 +307,18 @@ const FASES={
   publicacion:{n:'Publicación',t:'No estás en todas las redes donde está tu público',p:'El mismo reel puede funcionar en las tres redes de vídeo corto. Si solo lo subes a una, las otras dos audiencias no te ven.',f:'Lo primero: publicar cada reel también en las redes que te faltan, a la hora en que mejor funciona cada una.'},
   conversion:{n:'Conversión',t:'Tus reels no llevan gente al pódcast',p:'Los reels tienen vistas, pero muy pocas de esas personas acaban viendo el episodio o comprándote.',f:'Lo primero: que cada reel deje claro de qué episodio sale y por qué verlo entero, y que el episodio tenga una llamada clara a lo que vendes.'}
 };
+/* ============ SUPUESTOS DEL DINERO (los mismos que se enseñan en «Cómo lo calculamos») ============ */
+const SUP={
+  prud:{contacto:0.001,venta:0.05},                       /* el cálculo de siempre: 1 de cada 1.000 visitas deja contacto y 1 de cada 20 contactos compra */
+  alto:{clic:0.02,landing:0.14,llamada:0.5,cierre:0.2},  /* ven la oferta (criterio nuestro) · dejan contacto (criterio nuestro, algo más del doble de la mediana de Unbounce) · reservan llamada y compran (criterio nuestro) */
+  topeVentas:50,                                          /* ventas al mes máximas que contamos */
+  topePrecio:100000                                       /* precio máximo que usamos, en euros */
+};
+const TASA={
+  contacto:{prud:SUP.prud.contacto,alto:SUP.alto.clic*SUP.alto.landing},
+  venta:{prud:SUP.prud.venta,alto:SUP.alto.llamada*SUP.alto.cierre}
+};
+TASA.visita={prud:TASA.contacto.prud*TASA.venta.prud,alto:TASA.contacto.alto*TASA.venta.alto};
 function clamp(x,a,b){return Math.max(a,Math.min(b,x))}
 function calc(){
   const eps=A.eps,dur=A.dur,reels=A.reels,epv=A.epv||0,rv=A.rv||0,redes=A.redes||[],mini=A.mini,precio=A.precio||0;
@@ -294,19 +342,50 @@ function calc(){
     conversion:0
   };
   const total=Object.values(L).reduce((a,b)=>a+b,0);
-  const dinero=total*0.001*0.05*precio;
+  const precioUsado=Math.min(precio,SUP.topePrecio);
+  const vAlto=total*TASA.visita.alto,vPrud=total*TASA.visita.prud;
+  const ventasAlto=Math.min(vAlto,SUP.topeVentas);
+  const ventasPrud=Math.min(vPrud,ventasAlto);
+  const dineroAlto=ventasAlto*precioUsado,dineroPrud=ventasPrud*precioUsado;
   const peor=Object.keys(s).sort((a,b)=>s[a]-s[b]||L[b]-L[a])[0];
-  return {s,L,total,dinero,peor,rvSupuesto:!(reels>0&&rv>0)};
+  return {s,L,total,ventasAlto,ventasPrud,dineroAlto,dineroPrud,
+    topeVentas:vAlto>SUP.topeVentas,topePrecio:precio>SUP.topePrecio,precio,
+    peor,rvSupuesto:!(reels>0&&rv>0)};
 }
 function result(){
   $('qBar').style.width='100%';
   const r=calc();
+  const perfecto=r.total<1,hayEuros=A.precio>0&&r.dineroAlto>=1;
   $('rVis').textContent=fmt(r.total);
-  if(A.precio>0&&r.dinero>=1){
-    $('rMoneyBox').classList.remove('hide');
-    $('rMoney').textContent=fmt(r.dinero)+'€ al mes';
-    $('rMoneyTxt').textContent='Es lo que podrías estar facturando con esas visitas, vendiendo a '+fmt(A.precio)+'€. Al año, '+fmt(r.dinero*12)+'€.';
-  }else $('rMoneyBox').classList.add('hide');
+  $('rStats').classList.toggle('hide',perfecto);
+  $('rRange').classList.toggle('hide',!hayEuros||eur(r.dineroPrud)===eur(r.dineroAlto));
+  $('rNote').classList.add('hide');
+  const notas=[];
+  if(r.topeVentas)notas.push('Hemos limitado el cálculo a '+SUP.topeVentas+' ventas al mes: a partir de ahí depende de tu equipo, no del vídeo.');
+  if(r.topePrecio)notas.push('Hemos calculado con '+fmt(SUP.topePrecio)+'€ como precio máximo.');
+  if(notas.length){$('rNote').textContent=notas.join(' ');$('rNote').classList.remove('hide')}
+  if(perfecto){
+    $('rHead').textContent='Tu resultado';
+    $('rBig').textContent='Lo tienes muy bien montado';$('rBig').style.fontSize='34px';
+    $('rEst').textContent='Con lo que nos cuentas apenas pierdes visitas. Aun así, mira abajo qué mejorarías primero.';
+  }else if(hayEuros){
+    $('rBig').style.fontSize='';
+    $('rHead').textContent='Estás perdiendo hasta';
+    $('rBig').textContent=eur(r.dineroAlto);{const u=document.createElement('span');u.className='u';u.textContent=' al mes';$('rBig').append(u)}
+    $('rEst').textContent='Es una estimación del mejor escenario, no una promesa. Está calculada con tus respuestas y los supuestos de «Cómo lo calculamos», abajo del todo.';
+    $('rRange').textContent='Entre '+eur(r.dineroPrud)+' y hasta '+eur(r.dineroAlto)+' al mes, según vaya lo prudente o lo mejor que pueda pasar.';
+  }else{
+    $('rBig').style.fontSize='';
+    $('rHead').textContent='Estás dejando de ganar';
+    $('rBig').textContent=fmt(r.total);{const u=document.createElement('span');u.className='u';u.textContent=' visitas al mes';$('rBig').append(u)}
+    $('rEst').textContent=(A.precio>0?'Con tu precio, el dinero que supone es menos de 1€ al mes.':'No nos has dicho el precio, así que no te sacamos euros.')+' Las ventas de abajo son una estimación del mejor escenario, no una promesa.';
+  }
+  const alto=r.ventasAlto,prud=r.ventasPrud;
+  $('rVen').textContent=(alto<1?'':'hasta ')+ventas(alto);
+  $('rVenT').textContent=alto<1?'ventas al mes':'ventas perdidas al mes';
+  $('rVenS').textContent=alto<1?'Unas '+ventas(alto*12)+' al año como mucho. Con lo prudente, '+(prud*12<1?'menos de 1 al año':'unas '+ventas(prud*12)+' al año')+'.':'Con lo prudente, '+(prud<1?'menos de 1':'unas '+ventas(prud))+'.';
+  $('rYear').textContent=hayEuros?'hasta '+eur(r.dineroAlto*12):'hasta '+ventas(alto*12)+' ventas';
+  $('rYearS').textContent=hayEuros?'Con lo prudente, '+eur(r.dineroPrud*12)+'.':'Pon el precio y te lo pasamos a euros.';
   const F=FASES[r.peor];
   $('cbT').innerHTML='';$('cbT').append(document.createTextNode('Tu cuello de botella: '+F.n));
   $('cbP').textContent=F.t+'. '+F.p;$('cbFix').textContent=F.f;
@@ -329,11 +408,33 @@ function result(){
   });
   if(!lo.children.length){const d=document.createElement('div');d.textContent='Con lo que nos cuentas, apenas pierdes visitas. Lo tienes muy bien montado.';lo.append(d)}
   show('sR');
-  const res={visitas_perdidas:Math.round(r.total),dinero_mes:Math.round(r.dinero),cuello:r.peor};
+  const res={visitas_perdidas:Math.round(r.total),dinero_mes:Math.round(r.dineroPrud),dinero_mes_alto:Math.round(r.dineroAlto),ventas_mes_alto:Math.round(r.ventasAlto*10)/10,cuello:r.peor};
   try{sessionStorage.setItem('aidoCalc',JSON.stringify({respuestas:A,resultado:res}))}catch(e){}
   aidoTrack('calculadora_resultado',res);
   window.fbq&&fbq('trackCustom','CalculadoraResultado',res);
 }
+
+/* ============ TABLA «CÓMO LO CALCULAMOS» (sale de SUP, nunca a mano) ============ */
+(function(){
+  const T=(id,t)=>{$(id).textContent=t};
+  const P=SUP.prud,H=SUP.alto;
+  T('tbC1',pct(P.contacto));
+  T('tbC2',pct(TASA.contacto.alto,2)+', porque '+pct(H.clic,0)+' ven tu oferta y '+pct(H.landing)+' de ellos dejan su contacto');
+  T('tbV1',pct(P.venta,0));
+  T('tbV2',pct(TASA.venta.alto,0)+', porque '+pct(H.llamada,0)+' reservan llamada y '+pct(H.cierre,0)+' de ellos compran');
+  T('tbT1',(TASA.visita.prud*1000).toLocaleString('es-ES',{maximumFractionDigits:2}));
+  T('tbT2',(TASA.visita.alto*1000).toLocaleString('es-ES',{maximumFractionDigits:2}));
+  const L=[
+    'Prudente, 0,1% de visita a contacto: criterio nuestro, el de la primera versión de esta calculadora. Es algo menos que lo que saldría de 2 de cada 100 viendo tu oferta y la mediana de 6,1% de Unbounce que dejan su contacto (0,12%).',
+    'Prudente, 5% de contacto a venta: criterio nuestro. Compra 1 de cada 20 personas que dejan su contacto.',
+    'Mejor escenario, 2% ven tu oferta: criterio nuestro. No hemos encontrado ningún dato público fiable de cuánta gente de un vídeo hace clic en un enlace. Supone un comentario fijado y una llamada a la acción dicha en el episodio.',
+    'Mejor escenario, 14% dejan su contacto: criterio nuestro. Es algo más del doble de la mediana de las páginas de servicios profesionales, que es 6,1% según el Conversion Benchmark Report de Unbounce.',
+    'Mejor escenario, 50% reservan llamada: criterio nuestro. Supone que vienen de tu propia audiencia y ya te conocen.',
+    'Mejor escenario, 20% compran tras la llamada: criterio nuestro. Compra 1 de cada 5.',
+    'Las visitas perdidas y los topes (50 ventas, 100.000€) son cálculo y criterio nuestros.'
+  ];
+  L.forEach(t=>{const li=document.createElement('li');li.textContent=t;$('srcL').append(li)});
+})();
 
 /* ============ FORMULARIO (GoHighLevel) ============ */
 function abrirForm(){
