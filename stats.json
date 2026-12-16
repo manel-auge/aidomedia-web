@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-15T00:50:44Z",
- "total_subs": 1636520,
- "total_views": 444166338,
+ "updated": "2026-12-16T01:59:28Z",
+ "total_subs": 1637610,
+ "total_views": 445081189,
  "channels": {
   "zzen": {
    "name": "ZZEN",
    "subs": 539000,
-   "views": 92954455,
-   "videos": 1335
+   "views": 93094091,
+   "videos": 1336
   },
   "jose": {
    "name": "José Elías",
    "subs": 477000,
-   "views": 198910899,
-   "videos": 1417
+   "views": 199082457,
+   "videos": 1419
   },
   "mediapower": {
    "name": "Media Power",
    "subs": 184000,
-   "views": 11198553,
+   "views": 11201871,
    "videos": 1231
   },
   "blv": {
    "name": "Búscate la Vida",
    "subs": 182000,
-   "views": 76458808,
+   "views": 76620266,
    "videos": 1645
   },
   "duralavita": {
    "name": "DURALAVITA",
-   "subs": 155000,
-   "views": 46327599,
-   "videos": 1256
+   "subs": 156000,
+   "views": 46698442,
+   "videos": 1260
   },
   "epr": {
    "name": "Eric Ponce",
    "subs": 81100,
-   "views": 14986941,
-   "videos": 546
+   "views": 15007624,
+   "videos": 548
   },
   "marc": {
    "name": "Marc Farriol",
-   "subs": 9310,
-   "views": 464075,
-   "videos": 69
+   "subs": 9320,
+   "views": 468900,
+   "videos": 70
   },
   "rostick": {
    "name": "Rostick",
-   "subs": 9110,
-   "views": 2865008,
-   "videos": 192
+   "subs": 9190,
+   "views": 2907538,
+   "videos": 193
   },
   "selva": {
    "name": "La Selva de Cemento",
-   "subs": 21400,
-   "views": 3215394,
-   "videos": 254
+   "subs": 21500,
+   "views": 3233178,
+   "videos": 256
   }
  },
  "videos": {
-  "2OVNSIU1jQo": 381000,
+  "2OVNSIU1jQo": 382000,
   "AqzTzuvzetk": 264000,
   "EQp5wCfD70s": 272000,
   "GenC4Y7qegA": 358000,
@@ -68,19 +68,19 @@
   "SPJKo8vxD98": 156000,
   "TPyBIPZUpuE": 259000,
   "XUQ1RXBarOs": 359000,
-  "YBngwZOim7E": 498000,
+  "YBngwZOim7E": 499000,
   "ayYcLm1Pncs": 391000,
   "coFeBFktw2k": 313000,
   "hRjm04Jghno": 316000,
   "jUYPomznW9c": 28000,
   "mUf741niUW4": 457000,
   "o-3fq02pJlg": 337000,
-  "okhwRCJbwfE": 338000,
-  "qTfa4vuGrBM": 136000,
-  "rFZcj8Z6h34": 79000,
+  "okhwRCJbwfE": 339000,
+  "qTfa4vuGrBM": 137000,
+  "rFZcj8Z6h34": 80000,
   "t0HZyY8rkRg": 86000,
   "t6egclZxzk4": 57000,
-  "wrr4LCFPErA": 537000,
+  "wrr4LCFPErA": 538000,
   "y-x3YF4y7yQ": 263000
  }
 }
