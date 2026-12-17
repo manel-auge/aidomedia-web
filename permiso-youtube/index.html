@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Permiso de YouTube | Aido Media</title>
+<meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<style>
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,sans-serif;background:#081232;color:#f4f7ff;margin:0;padding:72px 24px;line-height:1.6}
+main{max-width:520px;margin:0 auto}
+h1{font-size:30px;line-height:1.2;letter-spacing:-.02em;margin:0 0 16px}
+p{color:#b4c1e6;font-size:17px;margin:0 0 20px}
+button{font:inherit;font-size:17px;font-weight:600;background:#f4f7ff;color:#081232;border:0;border-radius:12px;padding:16px 24px;width:100%;cursor:pointer}
+button:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #8ab4ff;outline-offset:3px}
+textarea{box-sizing:border-box;width:100%;height:120px;margin-top:20px;background:#0e1b45;color:#f4f7ff;border:1px solid #2b3c78;border-radius:12px;padding:12px;font-size:14px}
+#aviso{min-height:28px;margin-top:16px;color:#f4f7ff}
+a{color:#8ab4ff}[hidden]{display:none}
+</style></head><body><main>
+<section id="bien" hidden>
+<h1>Google ha dado el permiso. Falta un paso</h1>
+<p>Pulsa el botón y pega lo copiado en el chat que tienes con nosotros. Así conectamos tu canal.</p>
+<button id="copiar" type="button">Copiar la respuesta</button>
+<p id="aviso" role="status"></p>
+<textarea id="texto" readonly hidden aria-label="Respuesta de Google para copiar"></textarea>
+<p>Pégala solo en nuestro chat. Sirve una vez y caduca pronto, así que hazlo ahora. No lleva tu contraseña.</p>
+</section>
+<section id="no" hidden>
+<h1>No se ha dado el permiso</h1>
+<p>No pasa nada: no tenemos acceso a tu canal. Si ha sido sin querer, abre otra vez el enlace que te mandamos y acepta.</p>
+</section>
+<section id="nada">
+<h1>Permiso de YouTube</h1>
+<p>Aquí se llega desde el enlace que te mandamos para conectar tu canal. Si lo has perdido, pídenoslo por el chat.</p>
+</section>
+<p>Puedes quitar el permiso cuando quieras desde tu <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer">cuenta de Google</a>. <a href="/privacidad.html">Cómo tratamos los datos</a>.</p>
+</main>
+<script>
+// La respuesta de Google no sale de este navegador: ni se envía ni se guarda. La persona la copia y la pega en el chat.
+(function(){
+  var q=new URLSearchParams(location.search), url=location.href, $=function(i){return document.getElementById(i)};
+  var ver=q.get('code')&&q.get('state')?'bien':(q.get('error')?'no':'nada');
+  ['bien','no','nada'].forEach(function(i){$(i).hidden=i!==ver});
+  if(ver!=='nada') history.replaceState(null,'',location.pathname);   // fuera del historial y de la barra
+  $('copiar').addEventListener('click',function(){
+    var mano=function(){var t=$('texto');t.hidden=false;t.value=url;t.focus();t.select();
+      $('aviso').textContent='Copia este texto y pégalo en nuestro chat.'};
+    if(!navigator.clipboard) return mano();
+    navigator.clipboard.writeText(url).then(function(){$('aviso').textContent='Copiado. Ahora pégalo en nuestro chat.'},mano);
+  });
+})();
+</script></body></html>
