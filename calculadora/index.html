@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>¿Cuántas visitas pierde tu podcast? Calculadora de AIDO MEDIA</title>
-<meta name="description" content="Responde 8 preguntas sobre tu podcast y mira cuántas visitas y cuántas ventas dejas de ganar cada mes, en qué fase se te escapan y cuánto dinero te supone.">
+<meta name="description" content="Responde unas preguntas sobre tu podcast y mira cuántas visitas y cuántas ventas dejas de ganar, en qué fase se te escapan y cuánto dinero te supone.">
 <link rel="canonical" href="https://aidomedia.com/calculadora/">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aidomedia.com/calculadora/">
 <meta property="og:title" content="¿Cuántas visitas pierde tu podcast?">
-<meta property="og:description" content="8 preguntas y sabrás cuántas visitas y ventas pierdes, en qué fase se te escapan y cuánto dinero te supone.">
+<meta property="og:description" content="Dos minutos y sabrás cuántas visitas y ventas pierdes, en qué fase se te escapan y cuánto dinero te supone.">
 <meta property="og:image" content="https://aidomedia.com/og.png">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
@@ -61,6 +61,12 @@ h2{font-size:26px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
 .num:focus-within{border-color:var(--ink)}
 .num input{flex:1;border:0;outline:0;font:600 28px var(--font);padding:10px 0;width:100%;color:var(--ink);background:transparent}
 .num span{font-size:17px;color:var(--ink-3)}
+.grp{display:grid;gap:18px;margin-top:24px}
+.grp label{display:block;font-size:16px;font-weight:600}
+.grp em{font-style:normal;font-weight:400;color:var(--ink-2)}
+.grp .num{margin-top:8px;padding:2px 16px}
+.grp .num input{font-size:20px;min-width:0}
+.grp .num input.tx{font-size:17px;font-weight:500}
 .nav{display:flex;justify-content:space-between;align-items:center;margin-top:28px}
 /* RESULTADO */
 .big{font-size:56px;line-height:1;letter-spacing:-.035em;font-weight:700;margin-top:18px;color:var(--rec)}
@@ -82,6 +88,7 @@ h2{font-size:26px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
 .stat b{display:block;font-size:24px;letter-spacing:-.02em;line-height:1.1}
 .stat span{display:block;font-size:14px;color:var(--ink-2);margin-top:6px}
 .stat small{display:block;font-size:12px;color:var(--ink-3);margin-top:4px}
+.dolor{margin-top:14px;font-size:17px;line-height:1.45;color:var(--ink)}
 .note{font-size:13px;color:var(--mid);margin-top:12px}
 .cta.cta2{margin-top:32px}
 .sec{margin-top:40px}
@@ -104,7 +111,9 @@ h2{font-size:26px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .lost{margin-top:18px;display:grid;gap:8px}
 .lost div{display:flex;justify-content:space-between;font-size:15px;border-bottom:1px solid var(--bg-2);padding:8px 0}
-.lost div b{font-weight:600}
+.lost div b{font-weight:600;white-space:nowrap}
+.lost div{flex-wrap:wrap;gap:4px 12px}
+.lost div p{flex:1 0 100%;font-size:14px;line-height:1.45;color:var(--ink-2)}
 .cta{margin-top:40px;text-align:center}
 .cta h3{font-size:22px;letter-spacing:-.015em}
 .cta p{color:var(--ink-2);margin:10px 0 22px}
@@ -114,17 +123,31 @@ details p{margin-top:10px}
 details .tb{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px}
 details .tb th,details .tb td{border-bottom:1px solid var(--bg-2);padding:7px 6px;text-align:left;vertical-align:top}
 details .src{margin:8px 0 0 18px;display:grid;gap:6px}
-/* FORMULARIO */
-.fpop{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;z-index:50;padding:16px}
-.fpop.on{display:flex}
-.fpop-box{background:#fff;border-radius:20px;width:100%;max-width:560px;max-height:92vh;overflow:auto;position:relative}
-.fpop-x{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:var(--bg-2);cursor:pointer;z-index:2;font-size:18px}
-.fpop iframe{display:block;width:100%;height:760px;border:0}
+/* DESGLOSE A CAMBIO DEL CONTACTO */
+.otra{margin-top:26px;text-align:center;font-size:16px;color:var(--ink-2)}
+.btn.sec2{margin-top:12px;background:var(--bg-2);color:var(--ink)}
+.btn.sec2:hover{background:var(--line)}
+.gate{margin-top:36px;border:2px solid var(--ink);border-radius:18px;padding:26px 22px}
+.gate h3{font-size:23px;line-height:1.2;letter-spacing:-.015em}
+.gate>p{font-size:16px;color:var(--ink-2);margin-top:8px}
+.gate ul{list-style:none;margin:16px 0 22px;display:grid;gap:8px}
+.gate li{font-size:16px;padding-left:24px;position:relative}
+.gate li:before{content:'';position:absolute;left:2px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--rec)}
+.fld{display:block;margin-top:14px;font-size:14px;font-weight:600}
+.fld input{display:block;width:100%;margin-top:6px;font:500 17px var(--font);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:14px 15px}
+.fld input:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.fld input[aria-invalid=true]{border-color:var(--rec)}
+.fld em{font-style:normal;font-weight:400;color:var(--ink-2)}
+.ok{display:flex;gap:10px;align-items:flex-start;margin:18px 0;font-size:14px;color:var(--ink-2)}
+.ok input{flex:0 0 20px;width:20px;height:20px;margin-top:1px}
+.err{color:#c9251b;font-size:15px;font-weight:500;margin-bottom:14px}
+.prueba{background:#fff4d6;color:#5c4300;font-size:14px;text-align:center;padding:10px 16px}
 .hide{display:none!important}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script>
-window.AIDO_META_PIXEL='989737860485454';
+window.AIDO_REAL=/(^|\.)aidomedia\.com$/.test(location.hostname);
+window.AIDO_META_PIXEL=window.AIDO_REAL?'989737860485454':'';
 (function(){
   if(!window.AIDO_META_PIXEL)return;
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -134,6 +157,7 @@ window.AIDO_META_PIXEL='989737860485454';
 </script>
 </head>
 <body>
+<div class="prueba hide" id="prueba">Versión de prueba en el Mac. Si dejas tus datos, se envían de verdad.</div>
 <header class="top">
   <a class="logo" href="/"><i></i>AIDO MEDIA</a>
 </header>
@@ -143,14 +167,14 @@ window.AIDO_META_PIXEL='989737860485454';
   <!-- INICIO -->
   <section class="card" id="sIni">
     <h1>¿Cuántas visitas pierde tu podcast cada mes?</h1>
-    <p class="lead">Responde 8 preguntas sobre cómo lo haces ahora. En dos minutos sabrás cuántas visitas y cuántas ventas pierdes, en qué fase se te escapan y cuánto dinero te cuesta.</p>
+    <p class="lead">Cuéntanos qué vendes y cómo haces el podcast ahora. En dos minutos sabrás cuántas visitas y cuántas ventas pierdes, más o menos, y en qué fase se te escapan.</p>
     <ul class="pts">
-      <li><b>1</b>Una nota del 0 al 10 en cada una de las 6 fases del podcast, de la grabación a la venta.</li>
+      <li><b>1</b>Una nota del 0 al 10 en cada fase del podcast, de la grabación a la venta.</li>
       <li><b>2</b>Las visitas que dejas de ganar cada mes, fase por fase.</li>
-      <li><b>3</b>Las ventas y los euros que eso supone con el precio de lo que vendes, de la cifra prudente a la del mejor escenario.</li>
+      <li><b>3</b>Las ventas y los euros que eso supone según lo que vendas: un servicio, un curso, entradas o productos de tu tienda.</li>
     </ul>
     <button class="btn full" id="go" type="button">Empezar</button>
-    <p class="small">No te pedimos el correo para ver el resultado.</p>
+    <p class="small">La cifra la ves sin dejar ningún dato. Para ver el desglose por fases te pedimos nombre, correo y WhatsApp.</p>
   </section>
 
   <!-- PREGUNTAS -->
@@ -172,26 +196,40 @@ window.AIDO_META_PIXEL='989737860485454';
     <div class="big" id="rBig"></div>
     <p class="est" id="rEst"></p>
     <p class="range" id="rRange"></p>
+    <p class="dolor" id="rDol"></p>
     <p class="note hide" id="rNote"></p>
 
     <div class="stats" id="rStats">
-      <div class="stat"><b id="rVis"></b><span>visitas que dejas de ganar al mes</span></div>
+      <div class="stat"><b id="rVis"></b><span id="rVisT"></span><small id="rVisS"></small></div>
       <div class="stat"><b id="rVen"></b><span id="rVenT">ventas perdidas al mes</span><small id="rVenS"></small></div>
-      <div class="stat"><b id="rYear"></b><span>al año, en el mejor escenario</span><small id="rYearS"></small></div>
+      <div class="stat"><b id="rYear"></b><span id="rYearT"></span><small id="rYearS"></small></div>
     </div>
 
+    <form class="gate" id="gate" novalidate>
+      <h3 id="gT">Mira en qué fase se te escapan</h3>
+      <p>Dinos dónde escribirte y te enseñamos el desglose aquí mismo.</p>
+      <ul>
+        <li>Tu cuello de botella y qué cambiar primero</li>
+        <li>Tu nota del 0 al 10 en cada fase</li>
+        <li>Las visitas que pierdes en cada una y por qué</li>
+      </ul>
+      <label class="fld">Nombre<input id="fNom" name="nombre" type="text" autocomplete="name" maxlength="80"></label>
+      <label class="fld">Correo<input id="fCor" name="correo" type="email" autocomplete="email" inputmode="email" maxlength="120"></label>
+      <label class="fld">WhatsApp<input id="fWa" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" maxlength="24"></label>
+      <label class="fld">Enlace de tu podcast <em>(si ya lo tienes)</em><input id="fCan" name="enlace" type="text" inputmode="url" autocapitalize="none" maxlength="200"></label>
+      <label class="ok"><input id="fOk" type="checkbox"><span>He leído la <a href="/privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y acepto que me escribáis por correo o WhatsApp sobre este resultado.</span></label>
+      <p class="err hide" id="fErr" role="alert"></p>
+      <button class="btn full" id="fGo" type="submit">Ver mi desglose</button>
+    </form>
+
+    <p class="otra" id="otra">¿Prefieres que lo veamos contigo?<a class="btn sec2 full" id="ctaCal2" href="https://link.thesellingapp.com/widget/bookings/consulta-gratuita-aido-media" target="_blank" rel="noopener">Reservar una llamada</a></p>
+
+    <div id="desg" class="hide" tabindex="-1" style="outline:0">
     <div class="cb" id="rCb">
       <h3 id="cbT"></h3>
       <p id="cbP"></p>
       <p class="fix" id="cbFix"></p>
       <div class="vid hide" id="cbVid"></div>
-    </div>
-
-    <div class="cta cta2">
-      <h3>Lo miramos con tu canal delante</h3>
-      <p>Déjanos tu canal y te decimos qué cambiaríamos primero.</p>
-      <button class="btn full" id="ctaForm" type="button">Quiero que lo miréis</button>
-      <p class="small"><a id="ctaCal" href="https://link.thesellingapp.com/widget/bookings/consulta-gratuita-aido-media?utm_source=calculadora&utm_medium=web&utm_campaign=lead_magnet" target="_blank" rel="noopener">Prefiero reservar una llamada</a></p>
     </div>
 
     <div class="sec">
@@ -204,36 +242,34 @@ window.AIDO_META_PIXEL='989737860485454';
       <div class="lost" id="rLost"></div>
     </div>
 
+    <div class="cta cta2">
+      <h3 id="ctaT"></h3>
+      <p id="ctaP"></p>
+      <a class="btn full" id="ctaCal" href="https://link.thesellingapp.com/widget/bookings/consulta-gratuita-aido-media?utm_source=calculadora&utm_medium=web&utm_campaign=lead_magnet" target="_blank" rel="noopener">Reservar la llamada</a>
+    </div>
+    </div>
+
     <details id="como">
       <summary>Cómo lo calculamos</summary>
-      <p><b>Las visitas.</b> Comparamos tus respuestas con lo que hacemos con nuestros podcasts: 4 episodios al mes, 10 reels por episodio publicados en Instagram, TikTok y YouTube Shorts, y miniaturas probadas con el test de YouTube. La diferencia, con tus propias vistas medias, son las visitas que dejas de ganar. Si no haces reels, contamos cada reel con 1.000 vistas o la mitad de lo que hace tu episodio, lo que sea mayor. Una miniatura sin probar se queda con un 15% menos de clics, y el fotograma automático con un 30% menos.</p>
-      <p><b>De visitas a ventas.</b> Esto es lo que suponemos en cada escenario. El prudente es el cálculo de siempre. El mejor escenario suma cuatro pasos, y sale de multiplicar sus tasas.</p>
-      <table class="tb">
-        <tr><th>Paso</th><th>Prudente</th><th>Mejor escenario</th></tr>
-        <tr><td>De visita a contacto</td><td id="tbC1"></td><td id="tbC2"></td></tr>
-        <tr><td>De contacto a venta</td><td id="tbV1"></td><td id="tbV2"></td></tr>
-        <tr><td><b>Ventas por cada 1.000 visitas</b></td><td id="tbT1"></td><td id="tbT2"></td></tr>
-      </table>
+      <p><b>Las visitas.</b> Son aproximadas. Comparamos tus respuestas con lo que hacemos en nuestros podcasts: 4 episodios al mes con gancho al principio, 10 reels por episodio en Instagram, TikTok y YouTube Shorts, y miniaturas probadas con el test de YouTube. La diferencia, con tus propias vistas medias, son las visitas que dejas de ganar. Si no haces reels, contamos cada uno con 1.000 vistas o la mitad de lo que hace tu episodio, lo que sea mayor.</p>
+      <p><b>Edición y miniaturas.</b> Estos porcentajes son criterio nuestro y se aplican solo a las vistas de tus episodios en YouTube. Edición: 10% menos si no hay gancho y 20% si sale casi como se graba. Miniaturas: 15% menos si haces una sin probarla, 25% si es una plantilla o una imagen genérica de IA, y 30% si dejas el fotograma automático.</p>
+      <p><b>Las notas.</b> El verde empieza en el 9, que es hacer lo mismo que hacemos con nuestros podcasts.</p>
+      <p><b>De visitas a ventas.</b> <span id="comoV"></span></p>
+      <table class="tb"><thead><tr><th>Paso</th><th>Prudente</th><th>Mejor escenario</th></tr></thead><tbody id="tbB"></tbody></table>
       <p><b>De dónde sale cada número.</b></p>
       <ul class="src" id="srcL"></ul>
-      <p><b>Los topes.</b> El dinero se calcula con un máximo de 50 ventas al mes y con un precio de hasta 100.000€. Esas tasas salen de podcasts y negocios pequeños o medianos. Con audiencias de cientos de miles de vistas no se mantienen, y vender 50 al mes ya depende más de tu equipo que del vídeo. Si te sale más, te lo avisamos en el resultado.</p>
+      <p><b>Los topes.</b> <span id="comoT"></span></p>
       <p><b>Qué es y qué no.</b> Es una estimación para que veas el orden de magnitud, no una promesa. La cifra alta es el mejor escenario con todo bien hecho, no lo que ocurrirá. Aún no tenemos datos propios de conversión de podcast a venta.</p>
     </details>
     <p style="text-align:center;margin-top:20px"><button class="lnk" id="again" type="button">Volver a empezar</button></p>
   </section>
 </main>
 
-<div class="fpop" id="fpop" role="dialog" aria-modal="true" aria-label="Formulario de AIDO MEDIA">
-  <div class="fpop-box">
-    <button class="fpop-x" id="fpopX" type="button" aria-label="Cerrar el formulario">✕</button>
-    <div id="fpopFr"></div>
-  </div>
-</div>
-
 <script>
 /* ============ VÍDEOS DE MANEL (3 min por fase). Vacío = no se enseña. Pega el enlace de inserción (YouTube embed o Loom embed). ============ */
 const VIDEOS={grabacion:'',edicion:'',miniaturas:'',verticales:'',publicacion:'',conversion:''};
-const FORM='https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3';
+/* A dónde va el contacto: función `calculadora` de Supabase, que lo pasa a GoHighLevel. Vacío = se simula. */
+const ENVIO='https://jwywpsemnrezddbtzucn.supabase.co/functions/v1/calculadora';
 
 function aidoTrack(ev,params){try{window.dataLayer=window.dataLayer||[];dataLayer.push(Object.assign({event:ev},params||{}));window.gtag&&gtag('event',ev,params||{})}catch(e){}}
 function utm(url){
@@ -247,38 +283,66 @@ const fmt=n=>Math.round(n).toLocaleString('es-ES',{useGrouping:'always'});
 const fl=n=>Math.floor(n+1e-9);
 /* Euros hacia abajo: a centenas desde 1.000, a decenas desde 100. Nunca redondeamos hacia arriba una cifra de «hasta». */
 function eur(n){if(n<1)return'menos de 1€';const r=n>=1000?fl(n/100)*100:n>=100?fl(n/10)*10:fl(n);return fmt(r)+'€'}
-function ventas(n){if(n<1)return'menos de 1';if(n<10)return(fl(n*10)/10).toLocaleString('es-ES',{minimumFractionDigits:0,maximumFractionDigits:1});return fmt(fl(n))}
+function ventas(n){if(n<1)return'menos de 1';return fmt(fl(n))}
+const hasta=t=>/^menos/.test(t)?t:'hasta '+t;
 const pct=(x,d)=>(x*100).toLocaleString('es-ES',{maximumFractionDigits:d===undefined?1:d})+'%';
 
-/* ============ LAS 8 PREGUNTAS ============ */
+/* Visitas siempre aproximadas: dos cifras significativas. */
+function ap(n){n=Math.round(n);if(n<10)return String(n);const m=Math.pow(10,Math.floor(Math.log10(n))-1);return fmt(Math.round(n/m)*m)}
+
+/* ============ LAS PREGUNTAS. `si` = solo sale si se cumple. Las del final cambian según lo que vende. ============ */
+const V=(...x)=>()=>x.includes(A.vende);
+const QUE=(ej)=>({k:'que',t:'Qué vendes exactamente',type:'text',ph:ej,opc:true});
 const Q=[
-  {k:'eps',t:'¿Cuántos episodios publicas al mes?',type:'opt',o:[['1',1],['2',2],['4, uno por semana',4],['8 o más',8]]},
-  {k:'dur',t:'¿Cuánto dura un episodio?',type:'opt',o:[['Menos de 30 minutos',25],['De 30 a 60 minutos',45],['De 60 a 90 minutos',75],['Más de 90 minutos',110]]},
+  {k:'vende',t:'¿Qué quieres vender con el podcast?',h:'Si son varias cosas, la que más te importa ahora.',type:'opt',o:[['Un servicio o una consultoría','servicio'],['Un curso, una formación o un programa','curso'],['Entradas para un teatro, un evento o un taller','evento'],['Productos de mi tienda online','tienda'],['Todavía nada, o solo patrocinios','nada']]},
+  {k:'eps',t:'¿Cuántos episodios publicas al mes?',type:'opt',o:[['1',1],['2 o 3',2],['4 o 5, uno por semana',4],['Más de uno por semana',8]]},
+  {k:'edi',t:'¿Cómo sale editado el episodio?',type:'opt',o:[['Empieza con un gancho, con cortes y grafismos','pro'],['Quito silencios y fallos, sin gancho al principio','basica'],['Casi como se graba','nada']]},
   {k:'reels',t:'¿Cuántos reels sacas de cada episodio?',h:'Reels, TikToks o Shorts: cada vídeo vertical cuenta una vez aunque lo subas a varias redes.',type:'opt',o:[['Ninguno',0],['1 o 2',2],['De 3 a 5',4],['De 6 a 9',8],['10 o más',10]]},
-  {k:'epv',t:'¿Cuántas vistas hace de media un episodio en YouTube?',h:'Las que tiene al mes de publicarlo. Si no lo sabes exacto, una cifra aproximada vale.',type:'num',u:'vistas'},
-  {k:'rv',t:'¿Y cuántas hace de media un reel?',h:'Si no haces reels, pon 0.',type:'num',u:'vistas'},
+  {k:'epv',t:'¿Cuántas vistas hace de media un episodio en YouTube?',h:'Las que tiene al mes de publicarlo. Una cifra aproximada vale. Si no estás en YouTube, pon 0.',type:'num',u:'vistas'},
+  {k:'rv',si:()=>A.reels!==0,t:'¿Y cuántas hace de media un reel?',h:'En una sola red. Una cifra aproximada vale.',type:'num',u:'vistas'},
   {k:'redes',t:'¿Dónde publicas?',h:'Marca todas las que uses.',type:'multi',o:[['YouTube','yt'],['Spotify','sp'],['Instagram','ig'],['TikTok','tt'],['YouTube Shorts','sh'],['LinkedIn','li'],['Facebook','fb']]},
-  {k:'mini',t:'¿Cómo haces las miniaturas?',type:'opt',o:[['Hago 2 o 3 y las pruebo con el test de YouTube',10],['Hago una a mano, sin probarla',5],['Dejo el fotograma que pone YouTube',1]]},
-  {k:'precio',t:'¿Cuánto cuesta lo que vendes con el podcast?',h:'Tu servicio, curso o producto principal. Si vendes varios, el que más te importa.',type:'num',u:'€'}
+  {k:'mini',t:'¿Cómo haces las miniaturas?',type:'opt',o:[['Varias por episodio, y las pruebo con el test de YouTube','test'],['Una a medida para cada episodio, sin probarla','una'],['Siempre la misma plantilla, cambio la foto y el nombre','plantilla'],['Las genero con IA y salen parecidas a las de otros','ia'],['Dejo el fotograma que pone YouTube','auto']]},
+  {k:'cta',si:()=>A.vende!=='nada',t:'¿Cómo llega a tu oferta quien ve el episodio?',type:'opt',o:[['Lo digo en el episodio y dejo el enlace en la descripción y el comentario fijado','todo'],['Solo hay un enlace en la descripción','enlace'],['No lo digo ni pongo enlace','nada']]},
+  {k:'servicio',si:V('servicio'),t:'Tu servicio',type:'grupo',f:[QUE('Consultoría para restaurantes'),{k:'precio',t:'Cuánto paga un cliente de media',u:'€'},{k:'cupo',t:'Cuántos clientes nuevos puedes atender al mes',u:'clientes'}]},
+  {k:'curso',si:V('curso'),t:'Tu curso o programa',type:'grupo',f:[QUE('Curso de fotografía'),{k:'precio',t:'Cuánto cuesta',u:'€'},{k:'cupo',t:'Cuántos alumnos nuevos puedes coger al mes',u:'alumnos'}]},
+  {k:'evento',si:V('evento'),t:'Tus entradas',type:'grupo',f:[QUE('Obra de teatro en Girona'),{k:'precio',t:'Precio medio de la entrada',u:'€'},{k:'aforo',t:'Cuánta gente cabe en cada fecha',u:'personas'},{k:'fechas',t:'Cuántas fechas vas a hacer',u:'fechas'},{k:'meses',t:'Durante cuántos meses vendes las entradas',u:'meses'}]},
+  {k:'lleno',si:V('evento'),t:'¿Cuánto sueles llenar?',type:'opt',o:[['Casi todo',90],['Unas tres cuartas partes',75],['Más o menos la mitad',50],['Una cuarta parte o menos',20],['Es la primera vez que lo hago',0]]},
+  {k:'tienda',si:V('tienda'),t:'Tu tienda online',type:'grupo',f:[QUE('Ropa de ciclismo'),{k:'precio',t:'Cuánto gasta de media cada pedido',u:'€'},{k:'cupo',t:'Cuántos pedidos más podrías servir al mes',u:'pedidos'}]}
 ];
+const act=()=>Q.filter(q=>!q.si||q.si());
 const A={};let i=0;
 const $=id=>document.getElementById(id);
 
 function show(id){['sIni','sQ','sR'].forEach(s=>$(s).classList.toggle('hide',s!==id));scrollTo({top:0,behavior:'smooth'})}
-function valid(q){const v=A[q.k];if(q.type==='multi')return Array.isArray(v)&&v.length>0;if(q.type==='num')return v!==undefined&&v!==''&&!isNaN(v)&&v>=0;return v!==undefined}
+const numOk=(v,min)=>typeof v==='number'&&!isNaN(v)&&v>=min;
+function valid(q){const v=A[q.k];if(q.type==='grupo')return q.f.every(f=>f.opc||numOk(A[f.k],1));if(q.type==='multi')return Array.isArray(v)&&v.length>0;if(q.type==='num')return numOk(v,0);return v!==undefined}
+function campo(f,q,ult){
+  const w=document.createElement('span');w.className='num';
+  const inp=document.createElement('input');inp.type='text';inp.autocomplete='off';
+  if(f.type==='text'){
+    inp.className='tx';inp.placeholder=f.ph;inp.maxLength=80;inp.value=A[f.k]||'';
+    inp.addEventListener('input',()=>{A[f.k]=inp.value.trim()||undefined});
+  }else{
+    inp.inputMode='numeric';inp.placeholder='0';inp.maxLength=11;
+    if(A[f.k]!==undefined)inp.value=fmt(A[f.k]);
+    inp.addEventListener('input',()=>{const d=inp.value.replace(/[^\d]/g,'');A[f.k]=d===''?undefined:parseInt(d,10);inp.value=d===''?'':fmt(A[f.k]);$('next').disabled=!valid(q)});
+  }
+  inp.addEventListener('keydown',e=>{if(e.key!=='Enter')return;const t=[...$('qBody').querySelectorAll('input')],n=t[t.indexOf(inp)+1];if(n)n.focus();else if(valid(q))nextQ()});
+  w.append(inp);if(f.u){const s=document.createElement('span');s.textContent=f.u;w.append(s)}
+  return w;
+}
 function render(){
-  const q=Q[i];
-  $('qBar').style.width=(i/Q.length*100)+'%';
-  $('qN').textContent='Pregunta '+(i+1)+' de '+Q.length;
+  const L=act(),q=L[i];
+  $('qBar').style.width=(i/L.length*100)+'%';
+  $('qN').textContent=i===0?'Primera pregunta':'Pregunta '+(i+1)+' de '+L.length;
   $('qT').textContent=q.t;$('qH').textContent=q.h||'';
   const b=$('qBody');b.innerHTML='';
   if(q.type==='num'){
-    const w=document.createElement('label');w.className='num';
-    const inp=document.createElement('input');inp.type='text';inp.inputMode='numeric';inp.autocomplete='off';inp.placeholder='0';
-    if(A[q.k]!==undefined)inp.value=fmt(A[q.k]);
-    inp.addEventListener('input',()=>{const d=inp.value.replace(/[^\d]/g,'');A[q.k]=d===''?undefined:parseInt(d,10);inp.value=d===''?'':fmt(A[q.k]);$('next').disabled=!valid(q)});
-    inp.addEventListener('keydown',e=>{if(e.key==='Enter'&&valid(q))nextQ()});
-    const s=document.createElement('span');s.textContent=q.u;w.append(inp,s);b.append(w);setTimeout(()=>inp.focus(),50);
+    const c=campo(q,q);c.querySelector('input').setAttribute('aria-label',q.t);b.append(c);setTimeout(()=>c.querySelector('input').focus(),50);
+  }else if(q.type==='grupo'){
+    const g=document.createElement('div');g.className='grp';
+    q.f.forEach(f=>{const l=document.createElement('label');l.append(document.createTextNode(f.t+' '));if(f.opc){const e=document.createElement('em');e.textContent='(opcional)';l.append(e)}l.append(campo(f,q));g.append(l)});
+    b.append(g);
   }else{
     const g=document.createElement('div');g.className='opts';
     q.o.forEach(([lab,val])=>{
@@ -286,169 +350,249 @@ function render(){
       const on=q.type==='multi'?(A[q.k]||[]).includes(val):A[q.k]===val;o.classList.toggle('on',on);
       o.addEventListener('click',()=>{
         if(q.type==='multi'){const a=A[q.k]||[];A[q.k]=a.includes(val)?a.filter(x=>x!==val):a.concat(val);o.classList.toggle('on');$('next').disabled=!valid(q)}
-        else{A[q.k]=val;g.querySelectorAll('.opt').forEach(x=>x.classList.remove('on'));o.classList.add('on');$('next').disabled=false;setTimeout(nextQ,220)}
+        else{
+          /* Si cambia lo que vende, fuera el precio y las plazas de lo anterior. */
+          if(q.k==='vende'&&A.vende!==val)['que','precio','cupo','aforo','fechas','meses','lleno'].forEach(k=>delete A[k]);
+          A[q.k]=val;g.querySelectorAll('.opt').forEach(x=>x.classList.remove('on'));o.classList.add('on');$('next').disabled=false;
+          const aqui=i;setTimeout(()=>{if(i===aqui)nextQ()},220);
+        }
       });
       g.append(o);
     });
     b.append(g);
   }
   $('next').disabled=!valid(q);
-  $('next').textContent=i===Q.length-1?'Ver mi resultado':'Siguiente';
+  $('next').textContent=i===L.length-1&&i>0?'Ver mi resultado':'Siguiente';
   $('back').style.visibility=i===0?'hidden':'visible';
 }
-function nextQ(){if(!valid(Q[i]))return;if(i<Q.length-1){i++;render()}else result()}
+function nextQ(){const L=act();if(!valid(L[i]))return;if(i<L.length-1){i++;render()}else result()}
 
 /* ============ EL CÁLCULO ============ */
 const FASES={
-  grabacion:{n:'Grabación',t:'Publicas pocos episodios',p:'YouTube y Spotify premian a quien publica cada semana. Con menos de 4 episodios al mes, el algoritmo no tiene suficiente para empujarte y tu audiencia se olvida de ti entre uno y otro.',f:'Lo primero: grabar 4 episodios en una sola sesión al mes. Así publicas cada semana sin que te quite más tiempo.'},
-  edicion:{n:'Edición',t:'Los episodios se hacen largos',p:'Pasados los 90 minutos, la mayoría de la gente se va antes de la mitad, y YouTube lo lee como que el vídeo no gusta.',f:'Lo primero: quitar los silencios y los temas que no aportan. Un episodio con ritmo retiene más, y YouTube lo recomienda más.'},
-  miniaturas:{n:'Miniaturas y títulos',t:'La miniatura no consigue el clic',p:'Si nadie hace clic, da igual lo bueno que sea el episodio. La miniatura y el título deciden si el vídeo se ve.',f:'Lo primero: hacer 2 o 3 miniaturas por episodio, con la cara real y una sola idea, y dejar que el test de YouTube elija la que más clics consigue.'},
-  verticales:{n:'Reels',t:'Sacas muy pocos reels de cada episodio',p:'En un episodio de una hora hay material para 10 reels o más. Cada uno es una puerta de entrada al podcast que no estás abriendo.',f:'Lo primero: sacar 10 reels por episodio, cada uno empezando por la frase más fuerte y acabando con la idea cerrada.'},
-  publicacion:{n:'Publicación',t:'No estás en todas las redes donde está tu público',p:'El mismo reel puede funcionar en las tres redes de vídeo corto. Si solo lo subes a una, las otras dos audiencias no te ven.',f:'Lo primero: publicar cada reel también en las redes que te faltan, a la hora en que mejor funciona cada una.'},
-  conversion:{n:'Conversión',t:'Tus reels no llevan gente al podcast',p:'Los reels tienen vistas, pero muy pocas de esas personas acaban viendo el episodio o comprándote.',f:'Lo primero: que cada reel deje claro de qué episodio sale y por qué verlo entero, y que el episodio tenga una llamada clara a lo que vendes.'}
+  grabacion:{n:'Grabación',t:'Publicas pocos episodios',p:'Con menos de 4 episodios al mes le das a YouTube y a Spotify muy poco que recomendar, y tu audiencia se olvida de ti entre uno y otro.',f:'Lo primero: grabar 4 episodios en una sola sesión al mes. Así publicas cada semana sin que te quite más tiempo.'},
+  edicion:{n:'Edición',t:'El episodio no engancha al empezar',p:'Quien entra decide en segundos si se queda. Sin un gancho al principio, mucha gente se va antes de llegar a lo bueno.',f:'Lo primero: abrir con la mejor frase del episodio y quitar los silencios y los temas que no aportan.'},
+  miniaturas:{n:'Miniaturas y títulos',t:'La miniatura no consigue el clic',p:'Si nadie hace clic, da igual lo bueno que sea el episodio. La miniatura y el título deciden si el vídeo se ve.',f:'Lo primero: hacer 2 o 3 miniaturas por episodio, con la cara real y una sola idea, y dejar que el test de YouTube elija.'},
+  verticales:{n:'Reels',t:'Sacas muy pocos reels de cada episodio',p:'En un episodio de una hora suele haber material para 10 reels. Cada uno que no sacas es gente que no llega a saber que existes.',f:'Lo primero: sacar 10 reels por episodio, cada uno empezando por la frase más fuerte y acabando con la idea cerrada.'},
+  publicacion:{n:'Publicación',t:'No estás en todas las redes donde está tu público',p:'Ya tienes el reel hecho. Si solo lo subes a una red, el trabajo es el mismo y te quedas sin las visitas de las otras.',f:'Lo primero: publicar cada reel también en las redes que te faltan, a la hora en que mejor funciona cada una.'},
+  conversion:{n:'Conversión',t:'Quien te ve no sabe qué vendes',p:'La gente ve el episodio y se va, porque nadie le dice cuál es el siguiente paso.',f:'Lo primero: decir tu oferta en el episodio y dejar el enlace en la descripción y en el comentario fijado.'}
 };
+/* Por qué se pierde esa cifra, con sus propios números. */
+function porque(k,r){
+  const e=A.eps,v=ap(A.eps*(A.epv||0));
+  if(k==='grabacion')return'Publicas '+(e===1?'1 episodio':'unos '+e)+' al mes. Faltan '+(4-e)+' para uno por semana, con las vistas y los reels de cada uno.';
+  if(k==='edicion')return'Sale de las vistas de tus episodios, unas '+v+' al mes. Calculamos que '+(A.edi==='nada'?'sin editar se pierde un 20%.':'sin gancho se pierde un 10%.');
+  if(k==='miniaturas')return'Solo cuenta las vistas de tus episodios en YouTube, unas '+v+' al mes, y por eso la cifra es más baja que la de los reels. '+({una:'Una miniatura sin probar se deja en torno al 15%.',plantilla:'Con la misma plantilla siempre, se deja en torno al 25%.',ia:'Una imagen genérica de IA se confunde con las de al lado y se deja en torno al 25%.',auto:'Con el fotograma automático, se deja en torno al 30%.'}[A.mini]||'')+' Si crecen tus vistas, crece esta pérdida.';
+  if(k==='verticales')return(A.reels?'Sacas unos '+A.reels:'No sacas ninguno')+' y caben 10 por episodio. Son '+((10-A.reels)*e)+' reels menos al mes, a unas '+ap(r.rvE)+' vistas cada uno.';
+  if(k==='publicacion')return'Te '+(3-r.core===1?'falta 1':'faltan '+(3-r.core))+' de las 3 redes de vídeo corto. Contamos que en cada una el reel haría la mitad de lo que hace ahora.';
+  return'';
+}
 /* ============ SUPUESTOS DEL DINERO (los mismos que se enseñan en «Cómo lo calculamos») ============ */
 const SUP={
-  prud:{contacto:0.001,venta:0.05},                       /* el cálculo de siempre: 1 de cada 1.000 visitas deja contacto y 1 de cada 20 contactos compra */
-  alto:{clic:0.02,landing:0.14,llamada:0.5,cierre:0.2},  /* ven la oferta (criterio nuestro) · dejan contacto (criterio nuestro, algo más del doble de la mediana de Unbounce) · reservan llamada y compran (criterio nuestro) */
-  topeVentas:50,                                          /* ventas al mes máximas que contamos */
-  topePrecio:100000                                       /* precio máximo que usamos, en euros */
+  llamada:{prud:{contacto:0.001,venta:0.05},alto:{clic:0.02,landing:0.14,llamada:0.5,cierre:0.2}}, /* servicio o curso desde 500€ */
+  directa:{prud:{clic:0.005,compra:0.01},alto:{clic:0.02,compra:0.03}},                             /* tienda, entradas o menos de 500€ */
+  puedeIr:0.5,          /* entradas: la mitad de quien te ve puede ir ese día y a ese sitio */
+  corteLlamada:500,     /* desde este precio contamos con una llamada antes de comprar */
+  tope:{llamada:50,directa:500}, /* ventas al mes máximas que contamos */
+  topePrecio:100000,
+  titularMin:500        /* por debajo, el titular son las visitas y los euros van en una casilla */
 };
 const TASA={
-  contacto:{prud:SUP.prud.contacto,alto:SUP.alto.clic*SUP.alto.landing},
-  venta:{prud:SUP.prud.venta,alto:SUP.alto.llamada*SUP.alto.cierre}
+  llamada:{prud:SUP.llamada.prud.contacto*SUP.llamada.prud.venta,alto:SUP.llamada.alto.clic*SUP.llamada.alto.landing*SUP.llamada.alto.llamada*SUP.llamada.alto.cierre},
+  directa:{prud:SUP.directa.prud.clic*SUP.directa.prud.compra,alto:SUP.directa.alto.clic*SUP.directa.alto.compra}
 };
-TASA.visita={prud:TASA.contacto.prud*TASA.venta.prud,alto:TASA.contacto.alto*TASA.venta.alto};
 function clamp(x,a,b){return Math.max(a,Math.min(b,x))}
 function calc(){
-  const eps=A.eps,dur=A.dur,reels=A.reels,epv=A.epv||0,rv=A.rv||0,redes=A.redes||[],mini=A.mini,precio=A.precio||0;
-  const rvE=reels>0&&rv>0?rv:Math.max(1000,epv*0.5);
+  const eps=A.eps,reels=A.reels,epv=A.epv||0,rv=reels>0?(A.rv||0):0,redes=A.redes||[],vende=A.vende;
+  const rvE=rv>0?rv:Math.max(1000,epv*0.5);
   const core=['ig','tt','sh'].filter(x=>redes.includes(x)).length;
   const largo=['yt','sp'].filter(x=>redes.includes(x)).length;
+  /* Notas: el 9 es hacer lo que hacemos en nuestros podcasts. */
   const s={
-    grabacion:{1:3,2:6,4:9,8:10}[eps],
-    edicion:{25:6,45:9,75:8,110:4}[dur],
-    miniaturas:clamp(mini-(epv<500?1:0),0,10),
-    verticales:{0:0,2:3,4:5,8:8,10:10}[reels],
-    publicacion:clamp(Math.round(10*(core/3*0.7+largo/2*0.3)),0,10),
-    conversion:reels===0||rv===0?3:clamp(Math.round(epv/(reels*rv)*50),1,10)
+    grabacion:{1:2,2:4,4:9,8:10}[eps],
+    edicion:{pro:9,basica:5,nada:2}[A.edi],
+    miniaturas:{test:9,una:5,plantilla:3,ia:3,auto:1}[A.mini],
+    verticales:{0:0,2:2,4:4,8:7,10:9}[reels],
+    publicacion:Math.min(reels===0?3:10,Math.round(9*(core/3*0.7+largo/2*0.3)))
   };
+  if(vende!=='nada')s.conversion={todo:9,enlace:4,nada:1}[A.cta];
   const L={
     grabacion:eps<4?(4-eps)*(epv+reels*rvE):0,
-    edicion:dur>=110?eps*epv*0.2:0,
-    miniaturas:eps*epv*(mini>=10?0:mini>=5?0.15:0.3),
+    edicion:eps*epv*{pro:0,basica:0.1,nada:0.2}[A.edi],
+    miniaturas:eps*epv*{test:0,una:0.15,plantilla:0.25,ia:0.25,auto:0.3}[A.mini],
     verticales:Math.max(0,10-reels)*eps*rvE,
-    publicacion:eps*reels*rvE*(3-core)*0.5,
-    conversion:0
+    publicacion:eps*reels*rvE*(3-core)*0.5
   };
   const total=Object.values(L).reduce((a,b)=>a+b,0);
-  const precioUsado=Math.min(precio,SUP.topePrecio);
-  const vAlto=total*TASA.visita.alto,vPrud=total*TASA.visita.prud;
-  const ventasAlto=Math.min(vAlto,SUP.topeVentas);
-  const ventasPrud=Math.min(vPrud,ventasAlto);
-  const dineroAlto=ventasAlto*precioUsado,dineroPrud=ventasPrud*precioUsado;
-  const peor=Object.keys(s).sort((a,b)=>s[a]-s[b]||L[b]-L[a])[0];
-  return {s,L,total,ventasAlto,ventasPrud,dineroAlto,dineroPrud,
-    topeVentas:vAlto>SUP.topeVentas,topePrecio:precio>SUP.topePrecio,precio,
-    peor,rvSupuesto:!(reels>0&&rv>0)};
+  /* Cuello de botella: la fase donde más visitas se pierden. Si no se pierde ninguna, la de nota más baja. */
+  const peor=Object.keys(s).sort((a,b)=>total>=1?((L[b]||0)-(L[a]||0)||s[a]-s[b]):s[a]-s[b])[0];
+  const r={s,L,total,peor,rvE,core,vende,ventasAlto:0,ventasPrud:0,dineroAlto:0,dineroPrud:0,meses:1};
+  if(vende==='nada')return r;
+  const precio=Math.min(A.precio,SUP.topePrecio),ev=vende==='evento';
+  r.ruta=(vende==='servicio'||vende==='curso')&&A.precio>=SUP.corteLlamada?'llamada':'directa';
+  r.topePrecio=A.precio>SUP.topePrecio;
+  const f=ev?SUP.puedeIr:1;
+  if(ev){r.meses=A.meses;r.vacias=Math.round(A.aforo*A.fechas*(1-A.lleno/100));r.valorVacias=r.vacias*precio}
+  /* Nunca más ventas de las que le caben: plazas, clientes o pedidos. En entradas, todo el tiempo que están a la venta. */
+  const cabe=ev?r.vacias:A.cupo,tope=SUP.tope[r.ruta]*r.meses,max=Math.min(cabe,tope);
+  const vA=total*TASA[r.ruta].alto*f*r.meses,vP=total*TASA[r.ruta].prud*f*r.meses;
+  r.ventasAlto=Math.min(vA,max);r.ventasPrud=Math.min(vP,max);
+  r.limCupo=vA>max&&cabe<=tope;r.limTope=vA>max&&cabe>tope;
+  r.dineroAlto=r.ventasAlto*precio;r.dineroPrud=r.ventasPrud*precio;
+  return r;
 }
+const NOM={servicio:['cliente','clientes'],curso:['alumno','alumnos'],evento:['entrada','entradas'],tienda:['pedido','pedidos']};
 function result(){
   $('qBar').style.width='100%';
   const r=calc();
-  const perfecto=r.total<1,hayEuros=A.precio>0&&r.dineroAlto>=1;
-  $('rVis').textContent=fmt(r.total);
-  $('rStats').classList.toggle('hide',perfecto);
-  $('rRange').classList.toggle('hide',!hayEuros||eur(r.dineroPrud)===eur(r.dineroAlto));
-  $('rNote').classList.add('hide');
+  const perfecto=r.total<1,hay=r.vende!=='nada'&&r.dineroAlto>=1,ev=r.vende==='evento';
+  const per=ev?(r.meses===1?' en 1 mes':' en '+r.meses+' meses'):' al mes';
+  const grande=(txt,u)=>{$('rBig').style.fontSize='';$('rBig').textContent=txt;const x=document.createElement('span');x.className='u';x.textContent=u;$('rBig').append(x)};
+  const pon=(k,b,t,m)=>{$(k).textContent=b;$(k+'T').textContent=t;$(k+'S').textContent=m||''};
+  const titEuros=hay&&r.dineroAlto/r.meses>=SUP.titularMin;
+  const visitas=ap(r.total);
+  $('rStats').classList.toggle('hide',perfecto||r.vende==='nada');
+  $('rDol').classList.toggle('hide',perfecto);
+  $('rRange').classList.toggle('hide',perfecto||!hay||eur(r.dineroPrud)===eur(r.dineroAlto));
   const notas=[];
-  if(r.topeVentas)notas.push('Hemos limitado el cálculo a '+SUP.topeVentas+' ventas al mes: a partir de ahí depende de tu equipo, no del vídeo.');
+  if(r.limCupo)notas.push(ev?'El cálculo se para en las entradas que te quedan por vender.':'El cálculo se para en lo que nos has dicho que puedes atender al mes.');
+  if(r.limTope)notas.push('Hemos limitado el cálculo a '+SUP.tope[r.ruta]+' ventas al mes: a partir de ahí depende de más cosas que el podcast.');
   if(r.topePrecio)notas.push('Hemos calculado con '+fmt(SUP.topePrecio)+'€ como precio máximo.');
-  if(notas.length){$('rNote').textContent=notas.join(' ');$('rNote').classList.remove('hide')}
+  $('rNote').textContent=notas.join(' ');$('rNote').classList.toggle('hide',perfecto||!notas.length);
   if(perfecto){
     $('rHead').textContent='Tu resultado';
     $('rBig').textContent='Lo tienes muy bien montado';$('rBig').style.fontSize='34px';
-    $('rEst').textContent='Con lo que nos cuentas apenas pierdes visitas. Aun así, mira abajo qué mejorarías primero.';
-  }else if(hayEuros){
-    $('rBig').style.fontSize='';
-    $('rHead').textContent='Estás perdiendo hasta';
-    $('rBig').textContent=eur(r.dineroAlto);{const u=document.createElement('span');u.className='u';u.textContent=' al mes';$('rBig').append(u)}
-    $('rEst').textContent='Es una estimación del mejor escenario, no una promesa. Está calculada con tus respuestas y los supuestos de «Cómo lo calculamos», abajo del todo.';
-    $('rRange').textContent='Entre '+eur(r.dineroPrud)+' y hasta '+eur(r.dineroAlto)+' al mes, según vaya lo prudente o lo mejor que pueda pasar.';
+    $('rEst').textContent='Con lo que nos cuentas apenas pierdes visitas. Lo que queda por mejorar está en el desglose.';
   }else{
-    $('rBig').style.fontSize='';
-    $('rHead').textContent='Estás dejando de ganar';
-    $('rBig').textContent=fmt(r.total);{const u=document.createElement('span');u.className='u';u.textContent=' visitas al mes';$('rBig').append(u)}
-    $('rEst').textContent=(A.precio>0?'Con tu precio, el dinero que supone es menos de 1€ al mes.':'No nos has dicho el precio, así que no te sacamos euros.')+' Las ventas de abajo son una estimación del mejor escenario, no una promesa.';
+    if(titEuros){$('rHead').textContent='Estás perdiendo hasta';grande(eur(r.dineroAlto),per)}
+    else{$('rHead').textContent='Estás perdiendo unas';grande(visitas,' visitas al mes')}
+    $('rEst').textContent='Es una estimación aproximada con tus respuestas, no una promesa. Abajo tienes cómo la calculamos.';
+    $('rRange').textContent='En dinero, entre '+eur(r.dineroPrud)+' y '+eur(r.dineroAlto)+per+', según lo bien que conviertan esas visitas.';
+    $('rDol').textContent=ev
+      ?'Se te quedan unas '+ap(r.vacias)+' entradas sin vender mientras unas '+visitas+' visitas al mes no llegan a saber que existes.'
+      :'Si todo sigue igual, en un año son unas '+ap(r.total*12)+' visitas de gente que no llega a saber que existes.';
   }
-  const alto=r.ventasAlto,prud=r.ventasPrud;
-  $('rVen').textContent=(alto<1?'':'hasta ')+ventas(alto);
-  $('rVenT').textContent=alto<1?'ventas al mes':'ventas perdidas al mes';
-  $('rVenS').textContent=alto<1?'Unas '+ventas(alto*12)+' al año como mucho. Con lo prudente, '+(prud*12<1?'menos de 1 al año':'unas '+ventas(prud*12)+' al año')+'.':'Con lo prudente, '+(prud<1?'menos de 1':'unas '+ventas(prud))+'.';
-  $('rYear').textContent=hayEuros?'hasta '+eur(r.dineroAlto*12):'hasta '+ventas(alto*12)+' ventas';
-  $('rYearS').textContent=hayEuros?'Con lo prudente, '+eur(r.dineroPrud*12)+'.':'Pon el precio y te lo pasamos a euros.';
+  if(r.vende!=='nada'){
+    const N=NOM[r.vende],al=r.ventasAlto,pr=r.ventasPrud;
+    if(titEuros)pon('rVis','unas '+visitas,'visitas que dejas de ganar al mes');
+    else pon('rVis',hasta(eur(r.dineroAlto)),'que dejas de ingresar'+per,'Con lo prudente, '+eur(r.dineroPrud)+'.');
+    if(al<1)pon('rVen',ev?'menos de 1':hasta(ventas(al*12)),ev?'entrada'+per:(al*12<2?N[0]:N[1])+' que pierdes al año');
+    else pon('rVen','hasta '+ventas(al),(fl(al)===1?N[0]:N[1])+' que pierdes'+per,'Con lo prudente, '+(pr<1?'menos de 1':'unas '+ventas(pr)).replace('unas',r.vende==='evento'?'unas':'unos')+'.');
+    if(ev)pon('rYear',eur(r.valorVacias),'valen las entradas que no vendes',ap(r.vacias)+' entradas a '+fmt(A.precio)+'€.');
+    else pon('rYear',hasta(eur(r.dineroAlto*12)),'al año, en el mejor escenario','Con lo prudente, '+eur(r.dineroPrud*12)+'.');
+  }
+  pintaComo(r);
+  $('ctaT').textContent=perfecto?'Lo miramos con tu canal delante':'Vamos a ver por qué se te escapan';
+  $('ctaP').textContent=perfecto?'En una llamada de 45 minutos miramos tu canal contigo y te decimos qué probaríamos ahora.'
+    :'Se te van unas '+visitas+' visitas al mes y donde más pierdes es en '+FASES[r.peor].n.toLowerCase()+'. En una llamada de 45 minutos lo miramos con tu canal delante y te decimos qué cambiar primero.';
+  $('rCb').classList.toggle('hide',r.s[r.peor]>=9);
   const F=FASES[r.peor];
   $('cbT').innerHTML='';$('cbT').append(document.createTextNode('Tu cuello de botella: '+F.n));
-  $('cbP').textContent=F.t+'. '+F.p;$('cbFix').textContent=F.f;
+  const tit=r.peor==='verticales'&&A.reels>=8?'Aún puedes sacar más reels de cada episodio':F.t;
+  $('cbP').textContent=tit+'. '+F.p;$('cbFix').textContent=F.f;
   const v=VIDEOS[r.peor],vb=$('cbVid');vb.innerHTML='';
   if(v){const f=document.createElement('iframe');f.src=v;f.title='Vídeo de Manel sobre '+F.n.toLowerCase();f.allow='autoplay; fullscreen; picture-in-picture';f.allowFullscreen=true;vb.append(f);vb.classList.remove('hide')}else vb.classList.add('hide');
   const ph=$('rPh');ph.innerHTML='';
-  Object.keys(FASES).forEach(k=>{
+  Object.keys(FASES).filter(k=>r.s[k]!==undefined).forEach(k=>{
     const sc=r.s[k],d=document.createElement('div');
-    d.className='ph-r '+(k===r.peor?'bad':sc>=8?'good':sc>=5?'mid':'bad');
+    d.className='ph-r '+(k===r.peor&&!perfecto?'bad':sc>=9?'good':sc>=5?'mid':'bad');
     d.innerHTML='<span></span><em></em><div class="tr"><i></i></div>';
     d.querySelector('span').textContent=FASES[k].n;
-    if(k===r.peor){const t=document.createElement('b');t.className='tag';t.textContent='Aquí';d.querySelector('span').append(t)}
+    if(k===r.peor&&!perfecto){const t=document.createElement('b');t.className='tag';t.textContent='Aquí';d.querySelector('span').append(t)}
     d.querySelector('em').textContent=sc+'/10';
     ph.append(d);setTimeout(()=>d.querySelector('.tr i').style.width=(sc*10)+'%',80);
   });
   const lo=$('rLost');lo.innerHTML='';
-  Object.keys(FASES).filter(k=>r.L[k]>=1).sort((a,b)=>r.L[b]-r.L[a]).forEach(k=>{
-    const d=document.createElement('div');d.innerHTML='<span></span><b></b>';
-    d.querySelector('span').textContent=FASES[k].n;d.querySelector('b').textContent=fmt(r.L[k])+' visitas';lo.append(d);
-  });
+  const linea=(n,b,p)=>{const d=document.createElement('div');d.innerHTML='<span></span><b></b><p></p>';d.querySelector('span').textContent=n;d.querySelector('b').textContent=b;d.querySelector('p').textContent=p;lo.append(d)};
+  Object.keys(FASES).filter(k=>r.L[k]>=1).sort((a,b)=>r.L[b]-r.L[a]).forEach(k=>linea(FASES[k].n,'unas '+ap(r.L[k])+' al mes',porque(k,r)));
+  if(r.s.conversion<9)linea('Conversión','pierdes ventas',A.cta==='nada'?'Aquí no se van visitas. Se van compradores: te ven y nadie les dice qué vendes ni dónde.':'Aquí no se van visitas. Se van compradores: quien no abre la descripción no se entera de lo que vendes.');
   if(!lo.children.length){const d=document.createElement('div');d.textContent='Con lo que nos cuentas, apenas pierdes visitas. Lo tienes muy bien montado.';lo.append(d)}
   show('sR');
-  const res={visitas_perdidas:Math.round(r.total),dinero_mes:Math.round(r.dineroPrud),dinero_mes_alto:Math.round(r.dineroAlto),ventas_mes_alto:Math.round(r.ventasAlto*10)/10,cuello:r.peor};
+  const res={visitas_perdidas:Math.round(r.total),dinero_prudente:Math.round(r.dineroPrud),dinero_alto:Math.round(r.dineroAlto),periodo_meses:r.meses,ventas_alto:Math.round(r.ventasAlto*10)/10,vende:r.vende,cuello:r.peor};
   try{sessionStorage.setItem('aidoCalc',JSON.stringify({respuestas:A,resultado:res}))}catch(e){}
+  RES=res;$('gT').textContent=perfecto?'Mira tu nota en cada fase':'Mira en qué fase se te escapan';pintaPuerta();
   aidoTrack('calculadora_resultado',res);
   window.fbq&&fbq('trackCustom','CalculadoraResultado',res);
 }
 
 /* ============ TABLA «CÓMO LO CALCULAMOS» (sale de SUP, nunca a mano) ============ */
-(function(){
-  const T=(id,t)=>{$(id).textContent=t};
-  const P=SUP.prud,H=SUP.alto;
-  T('tbC1',pct(P.contacto));
-  T('tbC2',pct(TASA.contacto.alto,2)+', porque '+pct(H.clic,0)+' ven tu oferta y '+pct(H.landing)+' de ellos dejan su contacto');
-  T('tbV1',pct(P.venta,0));
-  T('tbV2',pct(TASA.venta.alto,0)+', porque '+pct(H.llamada,0)+' reservan llamada y '+pct(H.cierre,0)+' de ellos compran');
-  T('tbT1',(TASA.visita.prud*1000).toLocaleString('es-ES',{maximumFractionDigits:2}));
-  T('tbT2',(TASA.visita.alto*1000).toLocaleString('es-ES',{maximumFractionDigits:2}));
-  const L=[
-    'Prudente, 0,1% de visita a contacto: criterio nuestro, el de la primera versión de esta calculadora. Es algo menos que lo que saldría de 2 de cada 100 viendo tu oferta y la mediana de 6,1% de Unbounce que dejan su contacto (0,12%).',
-    'Prudente, 5% de contacto a venta: criterio nuestro. Compra 1 de cada 20 personas que dejan su contacto.',
-    'Mejor escenario, 2% ven tu oferta: criterio nuestro. No hemos encontrado ningún dato público fiable de cuánta gente de un vídeo hace clic en un enlace. Supone un comentario fijado y una llamada a la acción dicha en el episodio.',
-    'Mejor escenario, 14% dejan su contacto: criterio nuestro. Es algo más del doble de la mediana de las páginas de servicios profesionales, que es 6,1% según el Conversion Benchmark Report de Unbounce.',
-    'Mejor escenario, 50% reservan llamada: criterio nuestro. Supone que vienen de tu propia audiencia y ya te conocen.',
-    'Mejor escenario, 20% compran tras la llamada: criterio nuestro. Compra 1 de cada 5.',
-    'Las visitas perdidas y los topes (50 ventas, 100.000€) son cálculo y criterio nuestros.'
-  ];
-  L.forEach(t=>{const li=document.createElement('li');li.textContent=t;$('srcL').append(li)});
-})();
-
-/* ============ FORMULARIO (GoHighLevel) ============ */
-function abrirForm(){
-  const fr=$('fpopFr');
-  if(!fr.querySelector('iframe')){const f=document.createElement('iframe');f.title='Formulario de AIDO MEDIA';f.src=utm(FORM);fr.append(f)}
-  $('fpop').classList.add('on');document.body.style.overflow='hidden';
-  aidoTrack('formulario_abierto',{cta:'calculadora'});
+function pintaComo(r){
+  const tb=$('tbB'),ul=$('srcL');tb.innerHTML='';ul.innerHTML='';
+  const n=r.vende==='nada';
+  tb.parentNode.classList.toggle('hide',n);
+  const fila=(...c)=>{const tr=document.createElement('tr');c.forEach(x=>{const td=document.createElement('td');td.textContent=x;tr.append(td)});tb.append(tr)};
+  const mil=x=>(x*1000).toLocaleString('es-ES',{maximumFractionDigits:2});
+  let L=[];
+  if(n){$('comoV').textContent='No vendes nada todavía, así que no calculamos ventas ni euros.';$('comoT').textContent='No hay: solo contamos visitas.'}
+  else if(r.ruta==='llamada'){
+    const P=SUP.llamada.prud,H=SUP.llamada.alto;
+    $('comoV').textContent='Por tu precio, contamos con que la gente habla contigo antes de comprar: ve la oferta, deja su contacto, reserva una llamada y compra.';
+    fila('De visita a contacto',pct(P.contacto),pct(H.clic*H.landing,2)+', porque '+pct(H.clic,0)+' ven tu oferta y '+pct(H.landing)+' de ellos dejan su contacto');
+    fila('De contacto a venta',pct(P.venta,0),pct(H.llamada*H.cierre,0)+', porque '+pct(H.llamada,0)+' reservan llamada y '+pct(H.cierre,0)+' de ellos compran');
+    L=['Todos los porcentajes de la tabla son criterio nuestro.','El 14% que deja su contacto es algo más del doble de la mediana de las páginas de servicios profesionales, que es 6,1% según el Conversion Benchmark Report de Unbounce.','No hemos encontrado ningún dato público fiable de cuánta gente de un vídeo hace clic en un enlace.'];
+  }else{
+    const P=SUP.directa.prud,H=SUP.directa.alto;
+    $('comoV').textContent='Lo que vendes se compra sin llamada: la gente ve la oferta, entra en la página y paga.';
+    fila('De visita a entrar en la página',pct(P.clic),pct(H.clic));
+    fila('De entrar a comprar',pct(P.compra),pct(H.compra));
+    if(r.vende==='evento')fila('Puede ir ese día y a ese sitio',pct(SUP.puedeIr),pct(SUP.puedeIr));
+    L=['Todos los porcentajes de la tabla son criterio nuestro.','No hemos encontrado ningún dato público fiable de cuánta gente de un vídeo hace clic en un enlace.'];
+    if(r.vende==='evento')L.push('Si casi todo tu público vive lejos de donde haces el evento, la cifra real será más baja.');
+  }
+  if(!n){
+    const f=r.vende==='evento'?SUP.puedeIr:1;
+    fila('Ventas por cada 1.000 visitas',mil(TASA[r.ruta].prud*f),mil(TASA[r.ruta].alto*f));
+    $('comoT').textContent=(r.vende==='evento'?'Nunca contamos más entradas de las que te quedan por vender en todas tus fechas.':'Nunca contamos más ventas de las que nos has dicho que puedes atender al mes.')+' Además, paramos en '+SUP.tope[r.ruta]+' ventas al mes y en un precio de '+fmt(SUP.topePrecio)+'€.';
+  }
+  L.forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.append(li)});
 }
-function cerrarForm(){$('fpop').classList.remove('on');document.body.style.overflow=''}
-$('ctaForm').addEventListener('click',abrirForm);
-$('fpopX').addEventListener('click',cerrarForm);
-$('fpop').addEventListener('click',e=>{if(e.target.id==='fpop')cerrarForm()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')cerrarForm()});
-$('ctaCal').href=utm($('ctaCal').href);
+
+/* ============ DESGLOSE A CAMBIO DEL CONTACTO ============ */
+let RES=null,abierto=false;
+function pintaPuerta(){$('gate').classList.toggle('hide',abierto);$('otra').classList.toggle('hide',abierto);$('desg').classList.toggle('hide',!abierto)}
+function fallo(txt,campo){
+  ['fNom','fCor','fWa','fCan'].forEach(k=>$(k).removeAttribute('aria-invalid'));
+  $('fErr').textContent=txt||'';$('fErr').classList.toggle('hide',!txt);
+  if(campo){if(campo!=='fOk')$(campo).setAttribute('aria-invalid','true');$(campo).focus()}
+}
+/* Pregunta y respuesta en texto: si cambiamos las preguntas, el envío y GoHighLevel no se tocan. */
+function resumen(){
+  const o=[];
+  act().forEach(q=>{
+    if(q.type==='grupo')q.f.forEach(f=>{if(A[f.k]!==undefined)o.push([f.t,f.u?fmt(A[f.k])+(f.u==='€'?'€':' '+f.u):A[f.k]])});
+    else if(q.type==='num')o.push([q.t,fmt(A[q.k])+' '+q.u]);
+    else if(q.type==='multi')o.push([q.t,q.o.filter(x=>A[q.k].includes(x[1])).map(x=>x[0]).join(', ')]);
+    else o.push([q.t,q.o.find(x=>x[1]===A[q.k])[0]]);
+  });
+  return o;
+}
+async function enviar(datos){
+  if(!ENVIO){if(window.AIDO_REAL)throw new Error('sin destino');return}
+  const r=await fetch(ENVIO,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(datos)});
+  if(!r.ok)throw new Error('envío '+r.status);
+}
+$('gate').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const v=k=>$(k).value.trim();
+  if(v('fNom').length<2)return fallo('Escribe tu nombre.','fNom');
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v('fCor')))return fallo('Revisa el correo, parece que falta algo.','fCor');
+  const dig=v('fWa').replace(/\D/g,'');
+  if(dig.length<9||dig.length>15)return fallo('Revisa el WhatsApp. Si no es de España, pon el prefijo.','fWa');
+  if(!$('fOk').checked)return fallo('Marca la casilla para poder escribirte.','fOk');
+  fallo('');
+  const b=$('fGo');b.disabled=true;b.textContent='Un momento…';
+  const origen=Object.fromEntries(new URL($('ctaCal').href).searchParams);
+  try{
+    await enviar({nombre:v('fNom'),correo:v('fCor'),whatsapp:v('fWa'),enlace:v('fCan'),respuestas:resumen(),resultado:RES,utm:origen,acepto:true,web:'',ms:Math.round(performance.now())});
+    abierto=true;pintaPuerta();
+    aidoTrack('generate_lead',{method:'calculadora'});
+    window.fbq&&fbq('track','Lead',{content_name:'calculadora'});
+    $('desg').focus({preventScroll:true});$('desg').scrollIntoView({behavior:'smooth',block:'start'});
+  }catch(err){fallo('No se ha podido enviar. Prueba otra vez en un momento.')}
+  b.disabled=false;b.textContent='Ver mi desglose';
+});
+if(!window.AIDO_REAL)$('prueba').classList.remove('hide');
+$('ctaCal').href=$('ctaCal2').href=utm($('ctaCal').href);
+['ctaCal','ctaCal2'].forEach(k=>$(k).addEventListener('click',()=>aidoTrack('cta_click',{cta:k==='ctaCal'?'llamada tras el desglose':'llamada sin dejar datos'})));
 
 $('go').addEventListener('click',()=>{show('sQ');render();aidoTrack('calculadora_inicio')});
 $('next').addEventListener('click',nextQ);
@@ -456,7 +600,7 @@ $('back').addEventListener('click',()=>{if(i>0){i--;render()}});
 $('again').addEventListener('click',()=>{for(const k in A)delete A[k];i=0;show('sQ');render()});
 
 /* ============ GA4 ============ */
-window.AIDO_GA4='G-4BZ2RZ05YY';
+window.AIDO_GA4=window.AIDO_REAL?'G-4BZ2RZ05YY':'';
 (function(){
   if(!window.AIDO_GA4)return;
   const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+window.AIDO_GA4;document.head.appendChild(s);
