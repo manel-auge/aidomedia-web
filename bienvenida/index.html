@@ -87,12 +87,17 @@ h2{font-size:24px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
   <section class="card">
     <h2>Tus primeros 90 días</h2>
     <ul class="tl">
+      <li><b>Hoy</b><span>Pagas la primera factura y, después, firmas el contrato esa misma semana. Entras en Google Chat y haces los pasos de arriba.</span></li>
       <li><b>Arranque</b><span>Llamada de 45 minutos en tus primeros 10 días. Cerramos tu objetivo, tu estilo y tu día fijo de publicación.</span></li>
-      <li><b>Día 0</b><span>Tenemos tu material y tu guía de estilo aprobada.</span></li>
+      <li><b>Tras la llamada</b><span>Te avisamos por Google Chat de que tu guía de estilo está en tu carpeta. La apruebas por escrito y empezamos por el piloto.</span></li>
+      <li><b>Día 0</b><span>Tenemos tu material y tu guía de estilo aprobada. Los días siguientes se cuentan desde aquí.</span></li>
+      <li><b>Día 8</b><span>Te mandamos el episodio para que lo veas.</span></li>
+      <li><b>Día 10</b><span>Nos mandas tus cambios en una sola lista, o lo apruebas. Tienes 48 horas laborables; si no nos dices nada, queda aprobado.</span></li>
+      <li><b>Día 12</b><span>Tus cambios están hechos.</span></li>
       <li><b>Día 14</b><span>Sale tu primer episodio, en tu primer día fijo desde esa fecha. Es el piloto: con tu sí cerramos el estilo y los demás salen igual.</span></li>
       <li><b>Cada semana</b><span>Un episodio, siempre el mismo día y a la misma hora. Vamos con 3 semanas programadas por delante para no fallar.</span></li>
     </ul>
-    <p class="small" style="margin-top:20px;font-size:16px;color:var(--ink-2)">Te contamos cómo va con un informe por tu canal en estos días:</p>
+    <p class="small" style="margin-top:20px;font-size:16px;color:var(--ink-2)">Te contamos cómo va por tu canal. De cada episodio, un informe a los 5 días y otro al mes de publicarlo. Y, contando desde el día de tu sí, estos:</p>
     <div class="days"><b>Día 15</b><b>Día 30</b><b>Día 45</b><b>Día 60</b><b>Día 90</b></div>
     <p class="small">En el día 90 revisamos los resultados contigo y decidimos qué hacemos después.</p>
   </section>
@@ -100,11 +105,11 @@ h2{font-size:24px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
   <section class="card">
     <h2>Cómo hablamos</h2>
     <ul class="tl">
-      <li><b>Slack</b><span>Es tu canal con el equipo. Ahí va todo lo del podcast, de lunes a viernes. Respondemos en un día laborable.</span></li>
+      <li><b>Google Chat</b><span>Es tu canal con el equipo. Ahí va todo lo del podcast, de lunes a viernes. Respondemos en un día laborable.</span></li>
       <li><b>Correo</b><span>Para el contrato y las facturas.</span></li>
       <li><b>WhatsApp</b><span>Solo para algo puntual.</span></li>
     </ul>
-    <p class="small">Si algo no te deja avanzar, haz una captura y mándala por Slack. Lo miramos contigo.</p>
+    <p class="small">Si algo no te deja avanzar, haz una captura y mándala por Google Chat. Lo miramos contigo.</p>
   </section>
 </main>
 
@@ -122,11 +127,11 @@ const ok=u=>typeof u==='string'&&/^https:\/\//i.test(u.trim());
 
 /* ============ PASOS ============ */
 const PASOS=[
-  {id:'contrato',t:'Firma tu contrato',p:'Te llega por correo esta semana, ya firmado por nosotros. El pago ya está hecho.'},
-  {id:'slack',t:'Entra en tu canal de Slack',p:'La invitación te llega por correo. Ahí hablaremos de todo.'},
+  {id:'contrato',t:'Paga la primera factura y firma el contrato',p:'El enlace de pago va en tu correo de bienvenida. Cuando hayas pagado, firma el contrato esa misma semana: te llega por correo, ya firmado por nosotros.'},
+  {id:'slack',t:'Entra en tu espacio de Google Chat',p:'La invitación te llega por correo. Ahí hablaremos de todo.'},
   {id:'drive',t:'Abre tu carpeta de Drive',p:'El enlace va en el correo. Empieza por el documento BIENVENIDA, que lleva lo mismo que esta página y más detalle.'},
   {id:'accesos',t:'Danos acceso a tus cuentas',p:'YouTube, Spotify y Metricool. Nos invitas tú, como invitado, y nos puedes quitar cuando quieras. Nunca te pediremos una contraseña. Los pasos están en el documento Accesos de tu carpeta.',video:'VIDEO_ACCESOS'},
-  {id:'forms',t:'Rellena el formulario de arranque y el de estilo',p:'El de arranque son las bases de tu podcast y tu negocio. El de estilo son 12 preguntas, casi todas de marcar.',btns:[['Formulario de arranque','FORM_ARRANQUE'],['Formulario de estilo','FORM_ESTILO']]},
+  {id:'forms',t:'Rellena el formulario de arranque y el de estilo',p:'El de arranque son las bases de tu podcast y tu negocio. El de estilo son 13 preguntas, casi todas de marcar.',btns:[['Formulario de arranque','FORM_ARRANQUE'],['Formulario de estilo','FORM_ESTILO']]},
   {id:'llamada',t:'Elige hora para la llamada de arranque',p:'Dura 45 minutos y la hacemos en tus primeros 10 días. Ven con un día de la semana pensado: tu podcast saldrá siempre ese día y a la misma hora.',btns:[['Elegir hora','CALENDARIO_ARRANQUE']]},
   {id:'material',t:'Sube el material',p:'Sube lo que ya tengas grabado a la carpeta de tu episodio, en tu Drive. Cuantos más episodios grabados tengas, antes arrancamos.'}
 ];
