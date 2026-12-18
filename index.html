@@ -1035,6 +1035,17 @@ a.kc:hover{transform:translateY(-3px)}
 .pildora.con-btn small{display:block;margin-top:2px;font-size:10.5px;color:#a1a1a6}
 .pildora.con-btn .btn{padding:0 15px}
 @media(min-width:900px){.km{font-size:17px}.pildora.con-btn{gap:16px}.pildora.con-btn .btn{padding:0 18px}.pildora.con-btn small{font-size:11px}}
+
+/* v15: titular grande como The Selling System y vídeo que crece al deslizar */
+.portada .h1b{font-size:clamp(44px,12vw,64px);line-height:.96;letter-spacing:-.05em;max-width:12ch}
+.platos{transform-origin:50% 0;will-change:transform}
+@media(min-width:600px){.portada .h1b{font-size:clamp(64px,10vw,92px);max-width:13ch}}
+@media(min-width:900px){
+  .portada{padding-top:96px}
+  .portada .h1b{font-size:clamp(76px,7.6vw,124px);max-width:14ch;line-height:.94}
+  .platos{margin-top:40px;max-width:min(1040px,86vw)}
+}
+@media(min-width:900px) and (max-height:760px){.portada .h1b{font-size:clamp(64px,6.4vw,100px)}}
 </style>
 <!-- ===== SEGUIMIENTO: copiado tal cual de template.html (la web publicada) el 18/12/2026 ===== -->
 <!-- ============ META PIXEL: pega tu Pixel ID y se activa solo ============ -->
@@ -1797,6 +1808,26 @@ if(matchMedia('(hover:none)').matches&&'IntersectionObserver' in window){
   alVer([caja],carga,{rootMargin:'900px 0px'});
   $$('[data-cta]').forEach(a=>a.addEventListener('click',carga));
 })();
+})();
+
+/* v15: al deslizar, el vídeo de la portada crece y el titular sube un poco */
+(function(){
+  var pl=document.getElementById('bts'),t=document.getElementById('titular');
+  if(!pl||!t||CAPTURA||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var pend=false;
+  function pinta(){
+    pend=false;
+    var vh=innerHeight,ancho=innerWidth>=900,r=pl.getBoundingClientRect();
+    var p=Math.min(1,Math.max(0,(vh-r.top)/(vh*.85)));
+    var y=Math.min(scrollY,vh);
+    var min=ancho?.62:.86;
+    pl.style.transform='scale('+(min+(1-min)*p).toFixed(4)+')';
+    t.style.translate='0 '+(-y*.12).toFixed(1)+'px';
+    t.style.opacity=Math.max(.25,1-y/(vh*.9)).toFixed(3);
+  }
+  addEventListener('scroll',function(){if(!pend){pend=true;requestAnimationFrame(pinta)}},{passive:true});
+  addEventListener('resize',pinta);
+  setTimeout(pinta,950);
 })();
 </script>
 <script>
