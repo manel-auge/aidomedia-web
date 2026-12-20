@@ -1006,22 +1006,13 @@ a.kc:hover{transform:translateY(-3px)}
 .pildora.con-btn{height:62px}
 .bb-1{display:flex;align-items:baseline;gap:5px;white-space:nowrap}
 .bb-1 small{font-size:11px;color:#a1a1a6}
-.vivo2{display:flex;align-items:center;gap:6px;margin-top:3px;font-size:11px;font-weight:600;color:#30d158}
-.vivo2 i{position:relative;width:7px;height:7px;border-radius:50%;background:#30d158}
-.vivo2 i::after{content:"";position:absolute;inset:0;border-radius:50%;background:#30d158;animation:late 1.8s ease-out infinite}
-.km{display:inline-flex;height:1.2em;overflow:hidden;font-size:16px;line-height:1.2;font-weight:700;letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:var(--humo)}
-.km .col{display:block;width:.62em;height:1.2em}
-.km .col>span{display:block;will-change:transform}
-.km .col i,.km .fijo{display:block;height:1.2em;font-style:normal;text-align:center}
-.km .fijo{width:.62em}
-.km .pt{width:.3em}
+.km{white-space:nowrap;font-size:16px;line-height:1.2;font-weight:700;letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:var(--humo)}
 @media(min-width:900px){
   #resultados::after{height:420px;margin-top:110px;background:linear-gradient(to bottom,#000 0,#0a0a0b 50px,#2c2c2e 150px,#8e8e93 250px,#d7d7dc 325px,#f5f5f7 372px,#fff 420px)}
   #antes-despues{padding-top:40px}
   .pq-g{gap:20px}
   .km{font-size:18px}
 }
-@media(prefers-reduced-motion:reduce){.vivo2 i::after{animation:none}}
 @media(min-width:900px){
   .portada{padding-top:108px}
   .portada .h1b{font-size:clamp(50px,4.5vw,64px)}
@@ -1032,7 +1023,6 @@ a.kc:hover{transform:translateY(-3px)}
 /* v14b: la cifra y «Actualizando» en la misma línea de la barra */
 .pildora.con-btn{gap:10px;padding:0 7px 0 18px}
 .bb-1{align-items:center;gap:8px}
-.vivo2{margin-top:0;font-size:11px;white-space:nowrap}
 .km{font-size:15px}
 .pildora.con-btn small{display:block;margin-top:2px;font-size:10.5px;color:#a1a1a6}
 .pildora.con-btn .btn{padding:0 15px}
@@ -1337,15 +1327,15 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
     </div>
 
     <!-- Los dos vídeos cargan de YouTube mudos (data-yt) y van con un solo reloj. Con máster: poner el .mp4 en data-intro en LOS DOS lados y manda ese. -->
-    <!-- PENDIENTE (decide Manel antes de publicar): las curvas de retención son dibujadas, no salen de Studio. -->
+    <!-- Retención: puntos leídos en YouTube Studio el 20/12/2026, desde la publicación. #06 Lorenzo: 41% a 0:36 y 35% a 1:13. #13 Miguel: 58% a 0:25, 51% a 0:50 y 45% a 1:15. -->
     <div class="mov2" id="sim">
       <div class="mov ant">
         <p class="mov-e">Antes</p>
         <div class="mov-k">
-          <div class="mov-v" data-yt="KAowPHhQ-ls" data-intro=""><img src="/img/elev-antes-4.webp" alt="Miniatura antigua de Elevadoos: Entrevista Javier, sector inmobiliario" width="480" height="270" loading="lazy"></div>
-          <div class="ret"><svg viewBox="0 0 300 120" data-ret="a" role="img" aria-label="Retención del vídeo antiguo: cae rápido en los primeros segundos"></svg></div>
+          <div class="mov-v" data-yt="G0kBLDw-yM4" data-intro=""><img src="/img/elev-antes-6.webp" alt="Miniatura antigua de Elevadoos, episodio 6 con Lorenzo Trader" width="640" height="360" loading="lazy"></div>
+          <div class="ret"><svg viewBox="0 0 300 120" data-ret="a" role="img" aria-label="Retención del vídeo antiguo: 41% a los 36 segundos"></svg></div>
           <div class="mini" aria-hidden="true"><div><span>Tiempo visto</span><b class="m-t">0:00</b></div><div><span>Se quedan</span><b class="m-q">100%</b></div></div>
-          <p class="mov-t">Entrevista Javier - Sector Inmobiliario</p>
+          <p class="mov-t">#06 - Lorenzo Trader - El trading es como el Fútbol</p>
           <p class="mov-i"><img src="/img/logo-elevadoos.webp" alt="" width="22" height="22" loading="lazy">Elevadoos</p>
         </div>
       </div>
@@ -1353,7 +1343,7 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
         <p class="mov-e">Después</p>
         <div class="mov-k">
           <div class="mov-v" data-yt="RpBTf06_stM" data-intro=""><img src="/img/top-elev-4.webp" alt="Miniatura nueva de Elevadoos, episodio 13 con Miguel Berenguer" width="640" height="360" loading="lazy"></div>
-          <div class="ret"><svg viewBox="0 0 300 120" data-ret="d" role="img" aria-label="Retención del vídeo nuevo: se mantiene alta"></svg></div>
+          <div class="ret"><svg viewBox="0 0 300 120" data-ret="d" role="img" aria-label="Retención del vídeo nuevo: 58% a los 25 segundos y 51% a los 50"></svg></div>
           <div class="mini" aria-hidden="true"><div><span>Tiempo visto</span><b class="m-t">0:00</b></div><div><span>Se quedan</span><b class="m-q">100%</b></div></div>
           <p class="mov-t">La FRASE de adulto que frena a tu hijo sin darte cuenta (MIGUEL BERENGUER) | Elevadoos #13</p>
           <p class="mov-i"><img src="/img/logo-elevadoos.webp" alt="" width="22" height="22" loading="lazy">Elevadoos</p>
@@ -1500,7 +1490,7 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
   </div>
 </footer>
 
-<div class="pildora con-btn" id="pildora"><a class="bb-n" href="#resultados" aria-label="Más de 130 millones de visualizaciones en reels"><span class="bb-1" aria-hidden="true"><span class="km" id="km">+129.728.416</span><span class="vivo2" title="En directo"><i></i></span></span><small aria-hidden="true">visualizaciones en reels</small></a><a class="btn" href="#opciones" data-cta>Ver opciones</a></div>
+<div class="pildora con-btn" id="pildora"><a class="bb-n" href="#resultados" aria-label="Más de 130 millones de visualizaciones en reels"><span class="bb-1" aria-hidden="true"><span class="km" id="km">+130 millones</span></span><small aria-hidden="true">visualizaciones en reels</small></a><a class="btn" href="#opciones" data-cta>Ver opciones</a></div>
 
 <dialog class="lupa" id="lupa" aria-label="Captura ampliada"><button type="button" aria-label="Cerrar">×</button><figure><img alt="" id="lupaImg"><figcaption id="lupaPie"></figcaption></figure></dialog>
 
@@ -1624,30 +1614,21 @@ $$('[data-cinta] ul').forEach(ul=>{
    retrasa, el otro espera. Con data-intro (mp4) en los dos lados se usa <video>; si no, la IFrame API de YouTube. */
 (function(){
   const caja=$('#sim');if(!caja)return;
-  const T=[0,5,10,20,30,45,60],A=[100,72,58,46,40,35,32],D=[100,94,89,82,77,72,68];
+  /* puntos medidos en YouTube Studio: [segundo, % que sigue viendo] */
+  const A=[[0,100],[36,41],[73,35]],D=[[0,100],[25,58],[50,51],[75,45]];
   const W=300,H=120,N=150,DUR=60;
-  function curva(ys,semilla,ruido){
-    const n=T.length,dx=[],m=[],tg=new Array(n);
-    for(let i=0;i<n-1;i++){dx[i]=T[i+1]-T[i];m[i]=(ys[i+1]-ys[i])/dx[i]}
-    tg[0]=m[0];tg[n-1]=m[n-2];
-    for(let i=1;i<n-1;i++)tg[i]=m[i-1]*m[i]<=0?0:2*m[i-1]*m[i]/(m[i-1]+m[i]);
-    let s=semilla;const azar=()=>(s=(s*16807)%2147483647)/2147483647;
-    const out=[];let lento=0,bote=0;
+  /* entre dos puntos medidos, caída a ritmo constante; sin ruido ni adornos */
+  function curva(p){
+    const out=[];
     for(let k=0;k<=N;k++){
-      const t=60*k/N;let i=0;while(i<n-2&&t>T[i+1])i++;
-      const h=dx[i],u=(t-T[i])/h,u2=u*u,u3=u2*u;
-      let v=(2*u3-3*u2+1)*ys[i]+(u3-2*u2+u)*h*tg[i]+(-2*u3+3*u2)*ys[i+1]+(u3-u2)*h*tg[i+1];
-      lento=lento*.86+(azar()-.5)*ruido;
-      if(k>12&&azar()<.045)bote=ruido*(1.2+azar());
-      bote*=.55;
-      v+=lento+bote+(azar()-.5)*ruido*.7;
-      out.push(k===0?100:Math.max(2,Math.min(99.5,v)));
+      const t=DUR*k/N;let i=0;while(i<p.length-2&&t>p[i+1][0])i++;
+      const a=p[i],b=p[i+1];out.push(a[1]*Math.pow(b[1]/a[1],(t-a[0])/(b[0]-a[0])));
     }
     return out;
   }
   const X=k=>k/N*W,Y=v=>4+(100-v)/100*(H-8);
   const lados=$$('.mov',caja).map(el=>{
-    const s=$('svg[data-ret]',el),k=s.dataset.ret,c=k==='a'?curva(A,7,2.2):curva(D,23,1.8),id='rc-'+k;
+    const s=$('svg[data-ret]',el),k=s.dataset.ret,c=curva(k==='a'?A:D),id='rc-'+k;
     const d=c.map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join('');
     s.innerHTML='<defs><clipPath id="'+id+'"><rect x="0" y="-6" width="0" height="'+(H+12)+'"/></clipPath></defs>'
       +[0,50,100].map(v=>'<line class="rj" x1="0" x2="'+W+'" y1="'+Y(v)+'" y2="'+Y(v)+'"/>').join('')
@@ -1764,46 +1745,14 @@ if(matchMedia('(hover:none)').matches&&'IntersectionObserver' in window){
   $$('.hace li').forEach(li=>o.observe(li));
 }
 
-/* ---------- barra de abajo: a la vista desde la portada, con el contador que sube de mil en mil ---------- */
+/* ---------- barra de abajo: a la vista desde la portada, con la cifra fija ---------- */
 (function(){
-  const p=$('#pildora'),o=$('#km'),fin=$('#opciones');
+  const p=$('#pildora'),fin=$('#opciones');
   function mira(){
     if(CAPTURA){p.classList.add('sale');return}
     const tope=fin.getBoundingClientRect().top+scrollY-innerHeight*.55;p.classList.toggle('sale',scrollY<tope);
   }
   addEventListener('scroll',mira,{passive:true});mira();
-  if(quieto)return;                       /* con movimiento reducido, la cifra se queda fija */
-  /* todas las cifras se mueven; la suma llega a tirones, como las visitas: pausa corta, salto grande, pausa, salto pequeño */
-  const INI=129728416,META=130000000,txt=o.textContent.trim(),cols=[];
-  o.innerHTML='';let pot=txt.replace(/\D/g,'').length-1;
-  [...txt].forEach(ch=>{
-    const s=document.createElement('span');
-    if(!/\d/.test(ch)){s.className=ch==='.'?'fijo pt':'fijo';s.textContent=ch;o.appendChild(s);return}
-    s.className='col';const t=document.createElement('span');t.innerHTML='01234567890'.split('').map(d=>'<i>'+d+'</i>').join('');s.appendChild(t);o.appendChild(s);cols.push({t,pot:pot--});
-  });
-  function pon(v){
-    cols.forEach(c=>{
-      const u=Math.pow(10,c.pot),d=Math.floor(v/u)%10;let pos=d;
-      if(c.pot===0)pos=v%10;else{const resto=v%u;if(resto>u-1)pos=d+(resto-(u-1))}   /* cada rueda solo gira mientras la de su derecha pasa del 9 al 0 */
-      c.t.style.transform='translateY(-'+(pos*100/11).toFixed(3)+'%)';
-    });
-  }
-  let v=INI;pon(v);
-  const azar=(a,b)=>a+Math.random()*(b-a);
-  function salto(){
-    if(document.hidden){setTimeout(salto,600);return}
-    const rapido=v<META,q=Math.random();
-    /* tamaño del golpe: casi siempre mediano, a veces pequeño y de vez en cuando uno grande; nunca redondo */
-    let suma=rapido?(q<.2?azar(140,900):q<.85?azar(2300,9800):azar(14000,38000)):(q<.6?azar(3,60):azar(80,700));
-    suma=Math.round(suma);if(suma%10===0)suma+=7;
-    const a=v,b=v+suma,t0=performance.now(),dur=rapido?170:260;
-    (function gira(t){
-      const k=Math.min(1,(t-t0)/dur);pon(a+(b-a)*(1-Math.pow(1-k,3)));
-      if(k<1)requestAnimationFrame(gira);
-      else{v=b;pon(v);setTimeout(salto,rapido?(Math.random()<.25?azar(520,980):azar(70,330)):azar(500,2200))}   /* pausas desiguales */
-    })(t0);
-  }
-  setTimeout(salto,500);
 })();
 
 /* ---------- formulario de GoHighLevel: el mismo de la web actual, cargado al acercarse ---------- */
