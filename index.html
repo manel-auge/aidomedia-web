@@ -1079,6 +1079,9 @@ function aidoTrack(ev,params){
   try{
     window.dataLayer=window.dataLayer||[];dataLayer.push(Object.assign({event:ev},params||{}));
     window.gtag&&gtag('event',ev,params||{});
+    /* a Meta, con nombre propio. El evento Lead NO se envía desde aquí: lo manda GoHighLevel por CAPI y saldría doble */
+    const M={cta_click:'VerOpciones',formulario_abierto:'FormularioAbierto',reserva_click:'ReservarLlamada'};
+    M[ev]&&window.fbq&&fbq('trackCustom',M[ev],params||{});
   }catch(e){}
 }
 /* ============ MEDICIÓN GA4 — pega tu ID y se activa sola ============ */
@@ -1804,16 +1807,25 @@ if(matchMedia('(hover:none)').matches&&'IntersectionObserver' in window){
 /* ---------- formulario de GoHighLevel: el mismo de la web actual, cargado al acercarse ---------- */
 (function(){
   const caja=$('#formulario'),FORM='https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3';
-  function carga(){if($('iframe',caja))return;caja.innerHTML='';window.aidoTrack&&aidoTrack('formulario_abierto',{cta:'en la página'});const i=document.createElement('iframe');i.title='Formulario de AIDO MEDIA';i.loading='lazy';i.src=window.aidoUtm?aidoUtm(FORM):FORM;caja.appendChild(i)}
+  function carga(){if($('iframe',caja))return;caja.innerHTML='';const i=document.createElement('iframe');i.title='Formulario de AIDO MEDIA';i.loading='lazy';i.src=window.aidoUtm?aidoUtm(FORM):FORM;caja.appendChild(i)}
   alVer([caja],carga,{rootMargin:'900px 0px'});
   $$('[data-cta]').forEach(a=>a.addEventListener('click',carga));
+  /* «formulario_abierto»: una vez, y solo si el formulario lleva 1 segundo a la vista (cargarlo antes no cuenta) */
+  if(!CAPTURA&&'IntersectionObserver' in window){
+    let reloj=0;
+    const o=new IntersectionObserver(es=>{
+      clearTimeout(reloj);
+      if(es[es.length-1].isIntersecting)reloj=setTimeout(()=>{o.disconnect();window.aidoTrack&&aidoTrack('formulario_abierto',{cta:'en la página'})},1000);
+    },{rootMargin:'0px 0px -80px 0px'});
+    o.observe(caja);
+  }
 })();
 })();
 
 /* v15: al deslizar, el vídeo de la portada crece y el titular sube un poco */
 (function(){
   var pl=document.getElementById('bts'),t=document.getElementById('titular');
-  if(!pl||!t||CAPTURA||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  if(!pl||!t||location.search.includes('captura')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   var pend=false;
   function pinta(){
     pend=false;
@@ -1847,7 +1859,7 @@ window.aidoUtm=function(url){
 document.querySelectorAll('a[href^="https://link.thesellingapp.com"]').forEach(a=>a.href=aidoUtm(a.href));
 /* clics en «Ver opciones» y en «Prefiero reservar la llamada ya», como en la web publicada */
 document.querySelectorAll('[data-cta]').forEach(a=>a.addEventListener('click',()=>aidoTrack('cta_click',{cta:a.textContent.trim().slice(0,40)})));
-document.querySelectorAll('a[href^="https://link.thesellingapp.com/widget/bookings"]').forEach(a=>a.addEventListener('click',()=>aidoTrack('cta_click',{cta:a.textContent.trim().slice(0,40)})));
+document.querySelectorAll('a[href^="https://link.thesellingapp.com/widget/bookings"]').forEach(a=>a.addEventListener('click',()=>aidoTrack('reserva_click',{cta:a.textContent.trim().slice(0,40)})));
 </script>
 </body>
 </html>
