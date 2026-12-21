@@ -1035,6 +1035,15 @@ a.kc:hover{transform:translateY(-3px)}
 @media(min-width:900px) and (max-height:760px){.portada .h1b{font-size:clamp(64px,6.4vw,100px)}}
 /* v16: botón al final de cada sección y formulario en ventana. Pensado primero para el móvil */
 .cta-s{margin-top:44px;text-align:center}
+/* paso de negro a blanco más corto entre la portada y los casos */
+.marcas7{padding-bottom:28px}
+#casos{position:relative;margin-top:-1px;background:linear-gradient(to bottom,#000 0px,#0a0a0b 14px,#2c2c2e 42px,#8e8e93 71px,#d7d7dc 92px,#f5f5f7 106px,#fff 120px)}
+#casos>.wrap{padding-top:136px}
+@media(min-width:900px){
+  .marcas7{padding-bottom:36px}
+  #casos{background:linear-gradient(to bottom,#000 0px,#0a0a0b 18px,#2c2c2e 52px,#8e8e93 88px,#d7d7dc 116px,#f5f5f7 132px,#fff 150px)}
+  #casos>.wrap{padding-top:176px}
+}
 /* sin esto, los textos «.oculto» de las filas que se deslizan ensanchan la página en el móvil y la barra se sale de la pantalla */
 .kg,.ytg,.piezas,.tira,.testis,.tabla-caja{position:relative}
 .cta-s .btn,.cierre .btn{width:100%;max-width:420px;height:58px;font-size:17px}
@@ -1201,7 +1210,7 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
 <section class="banda" id="casos">
   <div class="wrap">
     <div class="cab">
-      <h2 class="h2 sube">130 millones en reels desde septiembre.</h2>
+      <h2 class="h2 sube">+130 millones en reels desde septiembre.</h2>
     </div>
     <!-- FUENTES (quitadas de la página el 18/12, se guardan aquí):
          Sin Jaulas: Gráfica: YouTube Studio, del 1/1 al 17/12/2026. Reels: Metricool, del 1/9 al 17/12/2026.
