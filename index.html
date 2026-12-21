@@ -1035,6 +1035,10 @@ a.kc:hover{transform:translateY(-3px)}
 @media(min-width:900px) and (max-height:760px){.portada .h1b{font-size:clamp(64px,6.4vw,100px)}}
 /* v16: botón al final de cada sección y formulario en ventana. Pensado primero para el móvil */
 .cta-s{margin-top:44px;text-align:center}
+/* líneas entre casos: gruesas en el centro y afiladas en las puntas */
+.k{position:relative;border-top:0}
+.k+.k::before{content:"";position:absolute;top:-2px;left:0;right:0;height:4px;background:#c7c7cc;clip-path:polygon(0 50%,50% 0,100% 50%,50% 100%)}
+@media(min-width:900px){.k+.k::before{top:-2.5px;height:5px}}
 /* paso de negro a blanco más corto entre la portada y los casos */
 .marcas7{padding-bottom:28px}
 #casos{position:relative;margin-top:-1px;background:linear-gradient(to bottom,#000 0px,#0a0a0b 14px,#2c2c2e 42px,#8e8e93 71px,#d7d7dc 92px,#f5f5f7 106px,#fff 120px)}
