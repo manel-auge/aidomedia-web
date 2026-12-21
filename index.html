@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AIDO MEDIA | Podcasts para empresas</title>
-<meta name="description" content="Ejecutamos el sistema que lleva tu podcast a +100.000 visualizaciones. Edición, packaging, reels y publicación para empresarios con podcast.">
+<meta name="description" content="Lleva tu podcast a 100.000 visualizaciones en 91 días. Edición, packaging, reels y publicación para empresarios con podcast.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://aidomedia.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://aidomedia.com/">
 <meta property="og:title" content="AIDO MEDIA | Podcasts para empresas">
-<meta property="og:description" content="Ejecutamos el sistema que lleva tu podcast a +100.000 visualizaciones. Edición, packaging, reels y publicación para empresarios con podcast.">
+<meta property="og:description" content="Lleva tu podcast a 100.000 visualizaciones en 91 días. Edición, packaging, reels y publicación para empresarios con podcast.">
 <meta property="og:image" content="https://aidomedia.com/og.png">
 <meta property="og:locale" content="es_ES">
 <meta property="og:image:alt" content="AIDO MEDIA, podcasts para empresas">
@@ -296,11 +296,6 @@ ul{list-style:none}
 .manel{margin-top:30px;padding:20px 0 0;border-top:1px solid var(--linea);font-size:17px;line-height:1.4;color:var(--gris)}
 .manel b{display:block;font-size:22px;letter-spacing:-.03em;color:var(--tinta)}
 .opc-cal{margin-top:22px;display:inline-block;font-size:15px;font-weight:600;border-bottom:1px solid var(--tinta);padding-bottom:2px}
-.opc-f{background:#fff;border-radius:24px;padding:10px;min-height:1060px;box-shadow:0 30px 80px -40px rgba(0,0,0,.3)}
-/* alto medido con el aviso de verificación de GoHighLevel abierto: con menos, «Enviar» queda cortado */
-.opc-f iframe{display:block;width:100%;height:1040px;border:0;border-radius:16px}
-@media(max-width:640px){.opc-f{min-height:1170px}.opc-f iframe{height:1150px}}
-.opc-f p{padding:40px 20px;text-align:center;color:var(--gris-2);font-size:15px}
 
 /* ---------- faq ---------- */
 .faq{border-bottom:1px solid var(--linea)}
@@ -1038,6 +1033,44 @@ a.kc:hover{transform:translateY(-3px)}
   .platos{margin-top:40px;max-width:min(1040px,86vw)}
 }
 @media(min-width:900px) and (max-height:760px){.portada .h1b{font-size:clamp(64px,6.4vw,100px)}}
+/* v16: botón al final de cada sección y formulario en ventana. Pensado primero para el móvil */
+.cta-s{margin-top:44px;text-align:center}
+/* sin esto, los textos «.oculto» de las filas que se deslizan ensanchan la página en el móvil y la barra se sale de la pantalla */
+.kg,.ytg,.piezas,.tira,.testis,.tabla-caja{position:relative}
+.cta-s .btn,.cierre .btn{width:100%;max-width:420px;height:58px;font-size:17px}
+.cierre{margin-top:44px}
+@media(max-width:599px){
+  .portada{padding-top:92px}
+  .barra .btn{height:42px}
+  .mini span{font-size:11px}
+  .mov-k .mov-i{font-size:12px}
+  .pub-l li{font-size:11px}
+  .pildora.con-btn small{font-size:11px}
+}
+.opc-t .btn.fino{margin-top:14px;height:48px}
+.manel{border-top:0;padding-top:0;margin-top:26px}
+.opc .cta-s{margin-top:28px}
+html.con-hoja,html.con-hoja body{overflow:hidden}
+.hoja{position:fixed;inset:auto 0 0 0;z-index:210;display:flex;flex-direction:column;width:100%;max-width:none;height:calc(100% - 12px);height:calc(100dvh - 12px);max-height:760px;margin:0;border:0;padding:0;background:#fff;color:var(--tinta);border-radius:24px 24px 0 0;overflow:hidden;overscroll-behavior:contain;transform:translateY(100%);visibility:hidden;pointer-events:none;transition:transform .38s var(--ease),opacity .25s,visibility 0s .38s}
+.hoja[open]{transform:none;visibility:visible;pointer-events:auto;transition:transform .38s var(--ease),opacity .25s}
+.hoja::backdrop{background:rgba(0,0,0,.72)}
+.hoja-c{flex:none;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:20px 14px 12px 20px;text-align:left}
+.hoja-c b{display:block;font-size:24px;line-height:1.1;letter-spacing:-.035em}
+.hoja-c span{display:block;margin-top:4px;font-size:14px;line-height:1.35;color:var(--gris)}
+.hoja-x{flex:none;width:44px;height:44px;margin-top:-6px;border-radius:50%;background:var(--humo);color:var(--tinta);font-size:24px;line-height:1}
+.hoja-f{position:relative;flex:1;min-height:0;padding:0 12px env(safe-area-inset-bottom)}
+.hoja-f p{position:absolute;inset:60px 20px auto;text-align:center;color:var(--gris-2);font-size:15px}
+.hoja-f iframe{position:relative;display:block;width:100%;height:100%;border:0}
+@media(min-width:700px){
+  .cta-s{margin-top:64px}
+  .cta-s .btn,.cierre .btn{width:auto;min-width:240px}
+  .hoja{inset:0;margin:auto;width:520px;height:min(760px,calc(100% - 48px));border-radius:26px;transform:translateY(24px);opacity:0}
+  .hoja[open]{opacity:1}
+  .hoja-c{padding:26px 20px 14px 28px}
+  .hoja-c b{font-size:28px}
+  .hoja-f{padding:0 20px 12px}
+}
+@media(prefers-reduced-motion:reduce){.hoja,.hoja[open]{transition:none}}
 </style>
 <!-- ===== SEGUIMIENTO: copiado tal cual de template.html (la web publicada) el 18/12/2026 ===== -->
 <!-- ============ META PIXEL: pega tu Pixel ID y se activa solo ============ -->
@@ -1093,7 +1126,7 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
 <header class="barra" id="barra">
   <div class="wrap">
     <a class="logo" href="#inicio" aria-label="AIDO MEDIA, inicio"><i aria-hidden="true"></i><b>AIDO</b> <span>MEDIA</span></a>
-    <a class="btn" href="#opciones" data-cta>Ver opciones</a>
+    <a class="btn" href="https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3" data-cta data-donde="cabecera">Ver opciones</a>
   </div>
 </header>
 
@@ -1103,7 +1136,7 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
   <canvas id="onda" aria-hidden="true"></canvas>
   <div class="wrap">
     <p class="ante">Para empresarios con podcast</p>
-    <h1 class="h1 h1b" id="titular">Ejecutamos el sistema que lleva tu podcast a +100.000 visualizaciones</h1>
+    <h1 class="h1 h1b" id="titular">Lleva tu podcast a 100.000 visualizaciones en 91 días</h1>
 
     <!-- PORTADA PROVISIONAL, mientras no hay VSL: platós en horizontal, en bucle y mudos. Con «reducir movimiento» se queda el póster. Sin nombres de cliente. -->
     <div class="platos" id="bts" aria-label="Tres platós durante la grabación">
@@ -1123,7 +1156,6 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
       </button>
     </div>
     -->
-    <!-- El botón «Ver opciones» de la portada es el de la barra de abajo, que se ve desde el primer momento. -->
     <div class="acciones">
       <p class="tres-sin">Tú grabas. Del resto nos encargamos nosotros.</p>
     </div>
@@ -1161,6 +1193,7 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
       <li><img src="/img/collab-audax.png" alt="Audax Renovables" width="87" height="26" loading="lazy"></li>
       <li><img src="/img/collab-sirena.png" alt="La Sirena" width="94" height="40" loading="lazy"></li>
     </ul>
+    <div class="cta-s"><a class="btn" href="https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3" data-cta data-donde="portada">Ver opciones</a></div>
   </div>
 </section>
 
@@ -1283,6 +1316,7 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
       <!-- PENDIENTE: confirmar que Elevadoos está en las tres antes de publicar. -->
       <p class="tambien">También en <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg><span class="oculto">Spotify, </span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.34 0A5.328 5.328 0 000 5.34v13.32A5.328 5.328 0 005.34 24h13.32A5.328 5.328 0 0024 18.66V5.34A5.328 5.328 0 0018.66 0zm6.525 2.568c2.336 0 4.448.902 6.056 2.587 1.224 1.272 1.912 2.619 2.264 4.392.12.59.12 2.2.007 2.864a8.506 8.506 0 01-3.24 5.296c-.608.46-2.096 1.261-2.336 1.261-.088 0-.096-.091-.056-.46.072-.592.144-.715.48-.856.536-.224 1.448-.874 2.008-1.435a7.644 7.644 0 002.008-3.536c.208-.824.184-2.656-.048-3.504-.728-2.696-2.928-4.792-5.624-5.352-.784-.16-2.208-.16-3 0-2.728.56-4.984 2.76-5.672 5.528-.184.752-.184 2.584 0 3.336.456 1.832 1.64 3.512 3.192 4.512.304.2.672.408.824.472.336.144.408.264.472.856.04.36.03.464-.056.464-.056 0-.464-.176-.896-.384l-.04-.03c-2.472-1.216-4.056-3.274-4.632-6.012-.144-.706-.168-2.392-.03-3.04.36-1.74 1.048-3.1 2.192-4.304 1.648-1.737 3.768-2.656 6.128-2.656zm.134 2.81c.409.004.803.04 1.106.106 2.784.62 4.76 3.408 4.376 6.174-.152 1.114-.536 2.03-1.216 2.88-.336.43-1.152 1.15-1.296 1.15-.023 0-.048-.272-.048-.603v-.605l.416-.496c1.568-1.878 1.456-4.502-.256-6.224-.664-.67-1.432-1.064-2.424-1.246-.64-.118-.776-.118-1.448-.008-1.02.167-1.81.562-2.512 1.256-1.72 1.704-1.832 4.342-.264 6.222l.413.496v.608c0 .336-.027.608-.06.608-.03 0-.264-.16-.512-.36l-.034-.011c-.832-.664-1.568-1.842-1.872-2.997-.184-.698-.184-2.024.008-2.72.504-1.878 1.888-3.335 3.808-4.019.41-.145 1.133-.22 1.814-.211zm-.13 2.99c.31 0 .62.06.844.178.488.253.888.745 1.04 1.259.464 1.578-1.208 2.96-2.72 2.254h-.015c-.712-.331-1.096-.956-1.104-1.77 0-.733.408-1.371 1.112-1.745.224-.117.534-.176.844-.176zm-.011 4.728c.988-.004 1.706.349 1.97.97.198.464.124 1.932-.218 4.302-.232 1.656-.36 2.074-.68 2.356-.44.39-1.064.498-1.656.288h-.003c-.716-.257-.87-.605-1.164-2.644-.341-2.37-.416-3.838-.218-4.302.262-.616.974-.966 1.97-.97z"/></svg><span class="oculto">Apple Podcasts y </span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.8454 9.4083c-1.3907 1.0194-3.405 1.563-5.1424 1.563a9.333 9.333 0 0 1-6.2768-2.3835c-.1313-.117-.0143-.277.1415-.1846a12.693 12.693 0 0 0 6.285 1.6574c1.5384 0 3.2348-.318 4.7917-.9764.2359-.0985.4328.1538.203.324h-.002zm.5784-.6564c-.1784-.2257-1.1753-.1087-1.6225-.0554-.1374.0164-.158-.1026-.0349-.1867.796-.5558 2.0984-.3958 2.2502-.2092.1539.1867-.041 1.4872-.7856 2.1087-.1149.0964-.2236.0451-.1723-.082.1682-.4165.5436-1.3498.3651-1.5754zm-1.5917-4.1702v-.5394c0-.082.0615-.1375.1374-.1375h2.4348c.078 0 .1395.0554.1395.1354v.4636c0 .078-.0656.1805-.1846.3405L15.0997 6.635c.4677-.0102.9641.0595 1.3887.2974.0964.0534.123.1334.1292.2113v.5744c0 .082-.0882.1723-.1784.123a2.8163 2.8163 0 0 0-2.5723.0062c-.0861.0451-.1743-.0451-.1743-.1251v-.5477c0-.0882.002-.238.0902-.3713l1.4626-2.0881h-1.2718c-.078 0-.1415-.0534-.1436-.1354l.002.002zm4.808-.7466c1.0995 0 1.6944.9395 1.6944 2.1333 0 1.1528-.6564 2.0676-1.6943 2.0676-1.079 0-1.6656-.9395-1.6656-2.1087 0-1.1774.5948-2.0922 1.6656-2.0922zm.0062.7713c-.5456 0-.5805.7384-.5805 1.202 0 .4615-.0061 1.4481.5744 1.4481.5743 0 .601-.7958.601-1.282 0-.318-.0144-.6994-.1108-1.001-.082-.2625-.2482-.3671-.4841-.3671zm-6.008 3.3414c-.0493.041-.1395.0451-.1744.0164-.2543-.1949-.4246-.4923-.4246-.4923-.4061.4123-.6954.5374-1.2225.5374-.6215 0-1.1077-.3835-1.1077-1.1486a1.2512 1.2512 0 0 1 .7897-1.2041c.402-.1764.9641-.2072 1.3928-.2564 0 0 .0349-.4615-.0902-.6297a.521.521 0 0 0-.4164-.1908c-.2728 0-.5395.1477-.5928.4328-.0144.082-.0739.1518-.1395.1436L9.945 5.08a.1292.1292 0 0 1-.1108-.1537c.1641-.8657.9498-1.1282 1.6554-1.1282.361 0 .8307.0964 1.1158.3671.359.3344.3262.7795.3262 1.2677v1.1487c0 .3446.1436.4964.279.681.0471.0677.0574.1477-.002.197-.1519.125-.5703.4881-.5703.4881zm-.7467-1.7969v-.16c-.5353 0-1.1015.115-1.1015.7426 0 .318.1662.5333.4513.5333.2051 0 .3938-.1272.5128-.3344.1436-.2564.1374-.4943.1374-.7815zM2.9278 7.948c-.0472.041-.1375.045-.1723.0163-.2544-.1949-.4246-.4923-.4246-.4923-.4082.4123-.6954.5374-1.2226.5374-.6235 0-1.1076-.3835-1.1076-1.1486a1.2512 1.2512 0 0 1 .7897-1.2041c.402-.1764.964-.2072 1.3928-.2564 0 0 .0348-.4615-.0903-.6297a.521.521 0 0 0-.4164-.1908c-.2748 0-.5395.1477-.5928.4328-.0143.082-.0759.1518-.1395.1436L.2345 5.08a.1292.1292 0 0 1-.1087-.1537c.162-.8657.9497-1.1282 1.6553-1.1282.361 0 .8308.0964 1.1159.3671.359.3344.324.7795.324 1.2677v1.1487c0 .3446.1437.4964.279.681.0472.0677.0575.1477-.002.197-.1518.125-.5702.4881-.5702.4881zm-.7446-1.797v-.16c-.5354 0-1.1015.115-1.1015.7426 0 .318.164.5333.4512.5333.2052 0 .3939-.1272.5128-.3344.1436-.2564.1375-.4943.1375-.7815zm2.9127-.3343v2.002a.1379.1379 0 0 1-.1395.1374H4.218a.1374.1374 0 0 1-.1395-.1374v-3.766a.1379.1379 0 0 1 .1395-.1375h.6913a.1374.1374 0 0 1 .1374.1374v.482h.0143c.1805-.4758.519-.6994.9744-.6994.4636 0 .7528.2236.962.6995a1.0523 1.0523 0 0 1 1.0215-.6995c.3118 0 .6502.1272.8574.4143.236.318.1867.7795.1867 1.1857v2.3855c0 .076-.0636.1354-.1436.1354H8.181a.1374.1374 0 0 1-.1334-.1354v-2.004c0-.16.0144-.558-.0205-.7077-.0554-.2564-.2215-.3282-.4369-.3282a.4923.4923 0 0 0-.441.3118c-.076.1908-.0698.5087-.0698.724v2.0041c0 .076-.0635.1354-.1435.1354h-.7385a.1374.1374 0 0 1-.1333-.1354v-2.004c0-.4226.0677-1.042-.4574-1.042-.5334 0-.5128.603-.5128 1.042h.002zm16.8077 2.002a.1374.1374 0 0 1-.1374.1374h-.7405a.1374.1374 0 0 1-.1374-.1374v-3.766a.1374.1374 0 0 1 .1374-.1375h.683c.0821 0 .1396.0636.1396.1067v.5764h.0143c.2051-.517.4964-.7631 1.0092-.7631.3323 0 .6564.119.8636.4451.1928.3036.1928.8123.1928 1.1774V7.837a.1395.1395 0 0 1-.1415.119h-.7426a.1395.1395 0 0 1-.1313-.119V5.552c0-.763-.2933-.7856-.4635-.7856-.197 0-.357.1538-.4246.2953a1.7025 1.7025 0 0 0-.1231.722l.002 2.0349zM.1914 20.0582c-.1271 0-.1907-.0615-.1907-.1907v-4.4491c0-.1272.0636-.1908.1907-.1908H.616c.0616 0 .1129.0144.1477.039.0349.0246.0595.0738.0718.1436l.0575.3035c.6133-.4184 1.2102-.6276 1.7907-.6276.5948 0 .9969.2256 1.2081.6769.6318-.4513 1.2636-.677 1.8954-.677.441 0 .7794.1231 1.0153.3693.236.2502.3549.603.3549 1.0584v3.3538c0 .1271-.0656.1907-.1928.1907h-.5641c-.1272 0-.1928-.0615-.1928-.1907v-3.085c0-.318-.0616-.5539-.1805-.7057-.1231-.1538-.3139-.2297-.5744-.2297-.4677 0-.9353.1436-1.4092.4307a.997.997 0 0 1 .0103.1416v3.448c0 .1272-.0636.1908-.1908.1908H3.297c-.1272 0-.1908-.0615-.1908-.1907v-3.085c0-.318-.0615-.5539-.1825-.7057-.1231-.1538-.3139-.2297-.5744-.2297-.4861 0-.9517.1395-1.399.4205v3.5999c0 .1271-.0615.1907-.1907.1907H.1914zm9.731.1436c-.4533 0-.8-.1272-1.044-.3815-.242-.2544-.3631-.6133-.3631-1.0769v-3.321c0-.1292.0615-.1927.1908-.1927h.564c.1293 0 .1929.0635.1929.1907v3.0215c0 .3425.0656.5948.201.7569.1333.162.3487.242.642.242.4595 0 .923-.1518 1.3887-.4574v-3.565c0-.1272.0615-.1908.1908-.1908h.564c.1293 0 .1929.0636.1929.1908v4.4511c0 .1252-.0636.1887-.1928.1887h-.4103c-.0636 0-.1149-.0123-.1497-.0369-.0349-.0266-.0575-.0738-.0718-.1436l-.0657-.3323c-.5948.437-1.204.6564-1.8297.6564zm5.4399 0c-.5374 0-1.0195-.0882-1.4461-.2666a.3754.3754 0 0 1-.158-.1047c-.0287-.039-.043-.0984-.043-.1805v-.2687c0-.1148.0369-.1723.1148-.1723.0452 0 .1231.0205.238.0575.4225.1333.8615.199 1.3128.199.3138 0 .5517-.0616.7138-.1806.164-.121.244-.2954.244-.523a.4923.4923 0 0 0-.1476-.3734 1.606 1.606 0 0 0-.5415-.285l-.8144-.3037c-.7097-.2605-1.0625-.7056-1.0625-1.3333 0-.4143.16-.7487.484-1.001.3221-.2543.7447-.3815 1.2677-.3815a3.487 3.487 0 0 1 1.2164.2195c.076.0246.1313.0574.1641.0985.0308.041.0472.1025.0472.1846v.2584c0 .1149-.041.1723-.123.1723a.8615.8615 0 0 1-.2216-.0472 3.5495 3.5495 0 0 0-1.0359-.1538c-.6112 0-.919.2072-.919.6195 0 .164.0514.2953.154.3897.1025.0964.3035.201.603.3159l.7466.2872c.3774.1436.6482.318.8144.519.1661.1989.2482.4574.2482.7753 0 .4513-.1682.8102-.5067 1.0769-.3385.2666-.7877.4-1.3497.4v.002zm3.0645-.1436c-.1272 0-.1928-.0615-.1928-.1907v-4.4491c0-.1272.0656-.1908.1928-.1908h.5641c.1272 0 .1928.0636.1928.1908v4.4511c0 .1251-.0656.1887-.1928.1887h-.564zm.2872-5.688c-.1846 0-.3303-.0513-.437-.1559a.558.558 0 0 1-.1579-.4143c0-.1724.0534-.3098.158-.4144a.5907.5907 0 0 1 .4369-.158c.1846 0 .3282.0534.4349.158.1066.1026.1579.242.1579.4144 0 .1702-.0513.3076-.158.4143-.1046.1026-.2502.1559-.4348.1559zm4.002 5.7926c-.7529 0-1.3293-.2133-1.7272-.642-.4-.4307-.599-1.0502-.599-1.8625 0-.8061.2052-1.4318.6175-1.8728.4102-.441.9948-.6625 1.7476-.6625.3446 0 .683.0615 1.0154.1825.0697.0247.119.0554.1477.0944s.043.1026.043.1908v.2564c0 .1271-.041.1907-.123.1907-.0329 0-.082-.0082-.1539-.0287a2.8307 2.8307 0 0 0-.7959-.1128c-.5353 0-.923.1333-1.1589.404s-.3528.6996-.3528 1.2924v.123c0 .5764.119 1.001.359 1.2718.24.2687.6174.404 1.1343.404.2666 0 .5538-.043.8615-.1332.0718-.0206.119-.0288.1436-.0288.082 0 .1251.0636.1251.1908v.2585c0 .082-.0123.1435-.039.1805-.0246.0369-.0759.0718-.1518.1025-.3138.1354-.6769.201-1.0933.201z"/></svg><span class="oculto">Amazon Music</span></p>
     </article>
+    <div class="cta-s"><a class="btn oscuro" href="https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3" data-cta data-donde="casos">Ver opciones</a></div>
   </div>
 </section>
 
@@ -1302,6 +1336,7 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
     <a class="reel" href="https://www.instagram.com/reel/DdLuznhAX07/" target="_blank" rel="noopener"><img src="/img/reel-n07.webp" alt="" width="360" height="640" loading="lazy"><div><b>950K</b><span>Sin Jaulas</span></div></a>
     <a class="reel" href="https://www.instagram.com/reel/Dc0jxT-jxrE/" target="_blank" rel="noopener"><img src="/img/reel-n08.webp" alt="" width="360" height="640" loading="lazy"><div><b>740K</b><span>Sin Jaulas</span></div></a>
   </div>
+  <div class="wrap"><div class="cta-s"><a class="btn" href="https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3" data-cta data-donde="reels">Ver opciones</a></div></div>
 </section>
 
 <!-- ============ 5. TESTIMONIOS: sección quitada hasta tener los vídeos. Para volver a ponerla, descomentar el bloque y poner la ruta de cada .mp4 en data-video.
@@ -1363,6 +1398,7 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
         <div><p>Ahora</p><a class="kc" style="--bg:#f5f3e6" href="https://www.youtube.com/watch?v=5qkkLg85jnI" target="_blank" rel="noopener"><span class="kc-m"><img src="/img/r12-loopfit.webp" alt="Miniatura nueva de Elevadoos" width="640" height="360" loading="lazy"></span><strong>Crearon una IA que mira tu armario y te dice qué PONERTE (LOOPFIT) | Elevadoos #10</strong></a></div>
       </div>
     </div>
+    <div class="cta-s"><a class="btn oscuro" href="https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3" data-cta data-donde="antes y despues">Ver opciones</a></div>
   </div>
 </section>
 
@@ -1418,6 +1454,7 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
         <tr><td>Datos de cada episodio</td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td class="yo"><span class="si" style="--i:7" role="img" aria-label="Sí">✓</span></td></tr>
       </tbody>
     </table>
+    <div class="cta-s"><a class="btn oscuro" href="https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3" data-cta data-donde="que hacemos">Ver opciones</a></div>
   </div>
 </section>
 
@@ -1441,25 +1478,26 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
         </ul>
       </div>
     </div>
+    <div class="cta-s"><a class="btn" href="https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3" data-cta data-donde="para quien">Ver opciones</a></div>
   </div>
 </section>
 
-<!-- ============ 9. VER OPCIONES (formulario de GoHighLevel) ============ -->
+<!-- ============ 9. CÓMO EMPEZAMOS ============ -->
 <section class="banda humo" id="opciones">
   <div class="wrap">
     <div class="opc">
       <div class="opc-t">
-        <h2 class="h2 sube">Ver opciones.</h2>
+        <h2 class="h2 sube">Cómo empezamos.</h2>
         <ol class="tres">
           <li>Nos cuentas tu podcast.</li>
           <li>Hablamos 30 minutos.</li>
           <li>Arrancamos.</li>
         </ol>
+        <div class="cta-s"><a class="btn oscuro" href="https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3" data-cta data-donde="como empezamos">Ver opciones</a></div>
         <!-- HUECO: foto de Manel -->
         <p class="manel"><b>Te responde Manel.</b>No hay comerciales.</p>
         <a class="btn fino" href="https://link.thesellingapp.com/widget/bookings/consulta-gratuita-aido-media?utm_source=landing&utm_medium=web&utm_campaign=podcast_premium" target="_blank" rel="noopener">Prefiero reservar la llamada ya</a>
       </div>
-      <div class="opc-f" id="formulario"><p>Cargando el formulario</p></div>
     </div>
   </div>
 </section>
@@ -1478,7 +1516,7 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
       <details class="faq"><summary>¿De quién es el material?<i aria-hidden="true"></i></summary><p>Tuyo, también si un día dejas de trabajar con nosotros.</p></details>
       <details class="faq"><summary>Ya tengo editor, ¿qué cambia?<i aria-hidden="true"></i></summary><p>Además de editar, hacemos el packaging y los reels, publicamos y miramos los datos.</p></details>
     </div>
-    <div class="cierre"><a class="btn oscuro" href="#opciones" data-cta>Ver opciones</a></div>
+    <div class="cierre"><a class="btn oscuro" href="https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3" data-cta data-donde="preguntas">Ver opciones</a></div>
   </div>
 </section>
 </main>
@@ -1490,7 +1528,13 @@ if(/^(localhost$|127\.)/.test(location.hostname))window.AIDO_GA4='';  /* en loca
   </div>
 </footer>
 
-<div class="pildora con-btn" id="pildora"><a class="bb-n" href="#resultados" aria-label="Más de 130 millones de visualizaciones en reels"><span class="bb-1" aria-hidden="true"><span class="km" id="km">+130 millones</span></span><small aria-hidden="true">visualizaciones en reels</small></a><a class="btn" href="#opciones" data-cta>Ver opciones</a></div>
+<div class="pildora con-btn" id="pildora"><a class="bb-n" href="#resultados" aria-label="Más de 130 millones de visualizaciones en reels"><span class="bb-1" aria-hidden="true"><span class="km" id="km">+130 millones</span></span><small aria-hidden="true">visualizaciones en reels</small></a><a class="btn" href="https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3" data-cta data-donde="barra">Ver opciones</a></div>
+
+<!-- ============ FORMULARIO (GoHighLevel) EN VENTANA: lo abre cualquier botón con data-cta ============ -->
+<dialog class="hoja" id="hoja" aria-labelledby="hojaT">
+  <div class="hoja-c"><div><b id="hojaT">Cuéntanos tu podcast.</b><span>Te responde Manel. No hay comerciales.</span></div><button class="hoja-x" type="button" aria-label="Cerrar">×</button></div>
+  <div class="hoja-f" id="formulario"><p>Cargando el formulario</p></div>
+</dialog>
 
 <dialog class="lupa" id="lupa" aria-label="Captura ampliada"><button type="button" aria-label="Cerrar">×</button><figure><img alt="" id="lupaImg"><figcaption id="lupaPie"></figcaption></figure></dialog>
 
@@ -1745,31 +1789,33 @@ if(matchMedia('(hover:none)').matches&&'IntersectionObserver' in window){
   $$('.hace li').forEach(li=>o.observe(li));
 }
 
-/* ---------- barra de abajo: a la vista desde la portada, con la cifra fija ---------- */
-(function(){
-  const p=$('#pildora'),fin=$('#opciones');
-  function mira(){
-    if(CAPTURA){p.classList.add('sale');return}
-    const tope=fin.getBoundingClientRect().top+scrollY-innerHeight*.55;p.classList.toggle('sale',scrollY<tope);
-  }
-  addEventListener('scroll',mira,{passive:true});mira();
-})();
+/* ---------- barra de abajo: siempre a la vista ---------- */
+$('#pildora').classList.add('sale');
 
-/* ---------- formulario de GoHighLevel: el mismo de la web actual, cargado al acercarse ---------- */
+/* ---------- formulario de GoHighLevel en ventana: se carga con el primer gesto y lo abre cualquier «Ver opciones» ---------- */
 (function(){
-  const caja=$('#formulario'),FORM='https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3';
-  function carga(){if($('iframe',caja))return;caja.innerHTML='';const i=document.createElement('iframe');i.title='Formulario de AIDO MEDIA';i.loading='lazy';i.src=window.aidoUtm?aidoUtm(FORM):FORM;caja.appendChild(i)}
-  alVer([caja],carga,{rootMargin:'900px 0px'});
-  $$('[data-cta]').forEach(a=>a.addEventListener('click',carga));
-  /* «formulario_abierto»: una vez, y solo si el formulario lleva 1 segundo a la vista (cargarlo antes no cuenta) */
-  if(!CAPTURA&&'IntersectionObserver' in window){
-    let reloj=0;
-    const o=new IntersectionObserver(es=>{
-      clearTimeout(reloj);
-      if(es[es.length-1].isIntersecting)reloj=setTimeout(()=>{o.disconnect();window.aidoTrack&&aidoTrack('formulario_abierto',{cta:'en la página'})},1000);
-    },{rootMargin:'0px 0px -80px 0px'});
-    o.observe(caja);
+  const h=$('#hoja'),caja=$('#formulario'),FORM='https://link.thesellingapp.com/widget/form/ocLFcSqO21uVEvovt3M3';
+  let reloj=0,medido=false,listo=false;
+  /* sin <dialog> (móviles muy antiguos) el botón lleva directamente al formulario */
+  if(!h.showModal){h.style.display='none';return}
+  function mide(){
+    clearTimeout(reloj);
+    /* «formulario_abierto»: una vez, y solo si el formulario cargado lleva 1 segundo a la vista */
+    if(!medido&&!CAPTURA&&h.open&&listo)reloj=setTimeout(()=>{if(!h.open)return;medido=true;window.aidoTrack&&aidoTrack('formulario_abierto',{cta:'ventana'})},1000);
   }
+  function carga(){
+    if($('iframe',caja))return;
+    const i=document.createElement('iframe');i.title='Formulario de AIDO MEDIA';
+    i.addEventListener('load',()=>{listo=true;const p=$('p',caja);if(p)p.hidden=true;mide()});
+    i.src=window.aidoUtm?aidoUtm(FORM):FORM;caja.appendChild(i);
+  }
+  function abre(){carga();if(h.open)return;h.showModal();document.documentElement.classList.add('con-hoja');mide()}
+  h.addEventListener('close',()=>{clearTimeout(reloj);document.documentElement.classList.remove('con-hoja')});
+  h.addEventListener('click',e=>{if(e.target===h)h.close()});
+  $('.hoja-x',h).addEventListener('click',()=>h.close());
+  $$('[data-cta]').forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();abre()}));
+  if(!CAPTURA)['scroll','pointerdown','touchstart','keydown'].forEach(t=>addEventListener(t,carga,{once:true,passive:true}));
+  if(location.hash==='#formulario')addEventListener('load',abre);
 })();
 })();
 
@@ -1809,7 +1855,7 @@ window.aidoUtm=function(url){
 };
 document.querySelectorAll('a[href^="https://link.thesellingapp.com"]').forEach(a=>a.href=aidoUtm(a.href));
 /* clics en «Ver opciones» y en «Prefiero reservar la llamada ya», como en la web publicada */
-document.querySelectorAll('[data-cta]').forEach(a=>a.addEventListener('click',()=>aidoTrack('cta_click',{cta:a.textContent.trim().slice(0,40)})));
+document.querySelectorAll('[data-cta]').forEach(a=>a.addEventListener('click',()=>aidoTrack('cta_click',{cta:a.textContent.trim().slice(0,40),donde:a.dataset.donde||''})));
 document.querySelectorAll('a[href^="https://link.thesellingapp.com/widget/bookings"]').forEach(a=>a.addEventListener('click',()=>aidoTrack('reserva_click',{cta:a.textContent.trim().slice(0,40)})));
 </script>
 </body>
